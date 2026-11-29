@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"4648dce578290c375f7d82638b2d076079644277316b4c8132970e51e7ca260b\"",
+  "etag": "W/\"8b5aba2cd7501a714d919ad5ee3b01324f6f6c00d4eb2112828cda642d3f0b28\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -782,6 +782,15 @@
       "name": "Zephyr",
       "url": "https://github.com/Juwan-Hwang/Zephyr",
       "description": "A modern, lightweight, and secure Mihomo (Clash Meta) GUI client built with Tauri.",
+      "section": [
+        "Applications"
+      ]
+    },
+    {
+      "key": "https://github.com/Zfinix/another",
+      "name": "Zfinix/another",
+      "url": "https://github.com/Zfinix/another",
+      "description": "Desktop app built with Tauri that mirrors and controls Android phones from macOS, Linux and Windows, with a local MCP server that lets AI agents drive the phone",
       "section": [
         "Applications"
       ]
@@ -3257,6 +3266,16 @@
       ]
     },
     {
+      "key": "https://github.com/nilres/OpenECraft",
+      "name": "nilres/OpenECraft",
+      "url": "https://github.com/nilres/OpenECraft",
+      "description": "Electrical CAE editor: device-oriented schematics, live reports and panel layout in 3D, with a command line and an MCP server; native and WebAssembly with egui",
+      "section": [
+        "Applications",
+        "Industrial automation"
+      ]
+    },
+    {
       "key": "https://github.com/slowtec/tokio-modbus",
       "name": "slowtec/tokio-modbus",
       "url": "https://github.com/slowtec/tokio-modbus",
@@ -5287,6 +5306,16 @@
       ]
     },
     {
+      "key": "https://github.com/huangy7/lokii",
+      "name": "huangy7/lokii",
+      "url": "https://github.com/huangy7/lokii",
+      "description": "Sub-millisecond instant file search tool for macOS powered by a Rust memory index engine and Swift AppKit UI",
+      "section": [
+        "Applications",
+        "System tools"
+      ]
+    },
+    {
       "key": "https://github.com/hyperb1iss/unifly",
       "name": "hyperb1iss/unifly",
       "url": "https://github.com/hyperb1iss/unifly",
@@ -6731,6 +6760,16 @@
       "name": "pastel",
       "url": "https://github.com/sharkdp/pastel",
       "description": "Helps working with colors: generate, mix, random color.",
+      "section": [
+        "Applications",
+        "Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/qianyiai/KuroCat",
+      "name": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "description": "Cross-platform 3D/2D transparent desktop typing cat and AI companion built with Tauri v2, featuring OS-level password privacy guard, OBS alpha overlay, and a built-in MCP server.",
       "section": [
         "Applications",
         "Utilities"

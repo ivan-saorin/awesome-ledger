@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"b00867769b4155377c0805e1df4c863afa6e8b8cf6063782e6b11212ec971bc6\"",
+  "etag": "W/\"6aae9c0662c563b48a071834891790e671655cdd030f4584be23e469aafc0fbf\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -161,6 +161,15 @@
       "name": "dakera-go",
       "url": "https://github.com/dakera-ai/dakera-go",
       "description": "Official Go client SDK for the Dakera self-hosted agent memory server, providing typed interfaces for memory store/recall, session management, namespace operations, and decay configuration.",
+      "section": [
+        "Artificial Intelligence"
+      ]
+    },
+    {
+      "key": "https://github.com/GeiserX/genieacs-mcp",
+      "name": "genieacs-mcp",
+      "url": "https://github.com/GeiserX/genieacs-mcp",
+      "description": "MCP server that lets AI assistants search and manage TR-069 routers, ONTs and other CPE devices through GenieACS.",
       "section": [
         "Artificial Intelligence"
       ]
@@ -10515,7 +10524,7 @@
       "key": "https://github.com/kolesa-team/go-webp",
       "name": "go-webp",
       "url": "https://github.com/kolesa-team/go-webp",
-      "description": "Library for encode and decode webp pictures, using libwebp.",
+      "description": "Pure Go WebP encoder and decoder (lossy, lossless, alpha) with SIMD for amd64 and arm64.",
       "section": [
         "Images"
       ]

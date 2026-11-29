@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"8a5ac004be90bea5c3744191a7f1882d442ce18446f6ceb3ed2b61ea50d22471\"",
+  "etag": "W/\"8349f6fcd962de30b172a9465a713e9e358cdf37bc7efb095742c3f9f3edf2f0\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -51,6 +51,16 @@
       "name": "Meet Magento Florida",
       "url": "https://meetmagentofl.com/",
       "description": "🫡 - Meet Magento event series — Florida.",
+      "section": [
+        "Events: Meet the community",
+        "Meet Magento"
+      ]
+    },
+    {
+      "key": "https://meetmagento.in",
+      "name": "Meet Magento India",
+      "url": "https://www.meetmagento.in/",
+      "description": "🫡 - Meet Magento event series — India.",
       "section": [
         "Events: Meet the community",
         "Meet Magento"
@@ -137,16 +147,6 @@
       ]
     },
     {
-      "key": "https://meetmagento.in",
-      "name": "Meet Magento India",
-      "url": "https://www.meetmagento.in/",
-      "description": "Meet Magento event series — India.",
-      "section": [
-        "Events: Meet the community",
-        "Meet Magento"
-      ]
-    },
-    {
       "key": "https://meetmagento.sg",
       "name": "Meet Magento Singapore",
       "url": "https://meetmagento.sg/",
@@ -193,15 +193,6 @@
       ]
     },
     {
-      "key": "https://github.com/scandipwa/scandipwa",
-      "name": "ScandiPWA",
-      "url": "https://github.com/scandipwa/scandipwa",
-      "description": "React/Redux PWA theme for Magento 2.3+.",
-      "section": [
-        "Front-ends"
-      ]
-    },
-    {
       "key": "https://breezefront.com/themes",
       "name": "Breeze Evolution",
       "url": "https://breezefront.com/themes",
@@ -215,6 +206,15 @@
       "name": "Hyvä",
       "url": "https://hyva.io/",
       "description": "Luma replacement using TailwindCSS and AlpineJS. Commercial license. Active compatibility-module ecosystem.",
+      "section": [
+        "Front-ends"
+      ]
+    },
+    {
+      "key": "https://github.com/scandipwa/scandipwa",
+      "name": "ScandiPWA",
+      "url": "https://github.com/scandipwa/scandipwa",
+      "description": "React/Redux PWA theme for Magento 2.3+.",
       "section": [
         "Front-ends"
       ]
@@ -382,6 +382,15 @@
       ]
     },
     {
+      "key": "https://github.com/faradey/madock",
+      "name": "madock",
+      "url": "https://github.com/faradey/madock",
+      "description": "Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site.",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
       "key": "https://mage2gen.com",
       "name": "Mage2Gen",
       "url": "https://mage2gen.com/",
@@ -412,7 +421,7 @@
       "key": "https://magento.watch",
       "name": "magento.watch",
       "url": "https://magento.watch",
-      "description": "Release dates, end-of-life dates and system requirements for every Magento, Adobe Commerce and Mage-OS version, with a free JSON API.",
+      "description": "Release dates, end-of-life dates and system requirements for every Magento, Adobe Commerce and Mage-OS version, plus security bulletins with fixed-in versions, Quality Patches and upstream fixes per release. Free JSON API and MCP server.",
       "section": [
         "Tools"
       ]
@@ -493,16 +502,6 @@
       ]
     },
     {
-      "key": "https://github.com/semaio/Magento2-ConfigImportExport",
-      "name": "Config ImportExport",
-      "url": "https://github.com/semaio/Magento2-ConfigImportExport",
-      "description": "🫡 - CLI-based config management.",
-      "section": [
-        "Open Source Extensions",
-        "Development Utilities"
-      ]
-    },
-    {
       "key": "https://github.com/bitExpert/phpstan-magento",
       "name": "bitExpert/phpstan-magento",
       "url": "https://github.com/bitExpert/phpstan-magento",
@@ -527,6 +526,16 @@
       "name": "Whoops Exceptions",
       "url": "https://github.com/yireo/Yireo_Whoops",
       "description": "🫡 - PHP Exceptions for Cool Kids in Magento 2.",
+      "section": [
+        "Open Source Extensions",
+        "Development Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/run-as-root/magento2-prometheus-exporter",
+      "name": "Magento 2 Prometheus Exporter",
+      "url": "https://github.com/run-as-root/magento2-prometheus-exporter",
+      "description": "🫡 - Prometheus Exporter for common Magento data.",
       "section": [
         "Open Source Extensions",
         "Development Utilities"
@@ -593,10 +602,10 @@
       ]
     },
     {
-      "key": "https://github.com/run-as-root/magento2-prometheus-exporter",
-      "name": "Magento 2 Prometheus Exporter",
-      "url": "https://github.com/run-as-root/magento2-prometheus-exporter",
-      "description": "Prometheus Exporter for common Magento data.",
+      "key": "https://github.com/semaio/Magento2-ConfigImportExport",
+      "name": "Config ImportExport",
+      "url": "https://github.com/semaio/Magento2-ConfigImportExport",
+      "description": "CLI-based config management.",
       "section": [
         "Open Source Extensions",
         "Development Utilities"
@@ -663,10 +672,20 @@
       ]
     },
     {
+      "key": "https://github.com/crealoz/easyaudit-cli",
+      "name": "easyaudit-cli",
+      "url": "https://github.com/crealoz/easyaudit-cli",
+      "description": "🫡 - Static analysis CLI tool for Magento 2 codebases - detects anti-patterns, code quality issues, and architectural problems. SARIF output for CI/CD integration.",
+      "section": [
+        "Open Source Extensions",
+        "Deployment"
+      ]
+    },
+    {
       "key": "https://github.com/deployphp/deployer/blob/master/recipe/magento2.php",
       "name": "Deployer Magento2 Recipe",
       "url": "https://github.com/deployphp/deployer/blob/master/recipe/magento2.php",
-      "description": "🫡 - Magento 2 deployment recipe for deployer.",
+      "description": "Magento 2 deployment recipe for deployer.",
       "section": [
         "Open Source Extensions",
         "Deployment"
@@ -677,16 +696,6 @@
       "name": "Github Actions for Magento2",
       "url": "https://github.com/extdn/github-actions-m2",
       "description": "GitHub Actions for Magento 2 Extensions.",
-      "section": [
-        "Open Source Extensions",
-        "Deployment"
-      ]
-    },
-    {
-      "key": "https://github.com/crealoz/easyaudit-cli",
-      "name": "easyaudit-cli",
-      "url": "https://github.com/crealoz/easyaudit-cli",
-      "description": "Static analysis CLI tool for Magento 2 codebases - detects anti-patterns, code quality issues, and architectural problems. SARIF output for CI/CD integration.",
       "section": [
         "Open Source Extensions",
         "Deployment"
@@ -946,7 +955,7 @@
       "key": "https://github.com/magefan/module-blog",
       "name": "Magento 2 Blog Extension by Magefan",
       "url": "https://github.com/magefan/module-blog",
-      "description": "🔥 - Free Blog module for Magento 2 with unlimited blog posts and categories, SEO friendly, lazy load and AMP support.",
+      "description": "🔥 🫡 - Free Blog module for Magento 2 with unlimited blog posts and categories, SEO friendly, lazy load and AMP support.",
       "section": [
         "Open Source Extensions",
         "CMS"
@@ -1083,10 +1092,10 @@
       ]
     },
     {
-      "key": "https://github.com/experius/Magento-2-Module-PageNotFound",
-      "name": "PageNotFound",
-      "url": "https://github.com/experius/Magento-2-Module-PageNotFound",
-      "description": "🫡 - Saves upcoming 404s in your database with the possibility to create a redirect.",
+      "key": "https://github.com/yireo/Yireo_CheckoutTester2",
+      "name": "Checkout Tester",
+      "url": "https://github.com/yireo/Yireo_CheckoutTester2",
+      "description": "🫡 - Extension to quickly test Checkout changes.",
       "section": [
         "Open Source Extensions",
         "Adminhtml / Backend"
@@ -1153,16 +1162,6 @@
       ]
     },
     {
-      "key": "https://github.com/yireo/Yireo_CheckoutTester2",
-      "name": "Checkout Tester",
-      "url": "https://github.com/yireo/Yireo_CheckoutTester2",
-      "description": "Extension to quickly test Checkout changes.",
-      "section": [
-        "Open Source Extensions",
-        "Adminhtml / Backend"
-      ]
-    },
-    {
       "key": "https://github.com/magepal/magento2-preview-checkout-success-page",
       "name": "Preview Checkout Success Page",
       "url": "https://github.com/magepal/magento2-preview-checkout-success-page",
@@ -1177,6 +1176,16 @@
       "name": "Guest to Customer",
       "url": "https://github.com/magepal/magento2-guest-to-customer",
       "description": "Quickly and easily convert existing guest checkout customers to registered customers.",
+      "section": [
+        "Open Source Extensions",
+        "Adminhtml / Backend"
+      ]
+    },
+    {
+      "key": "https://github.com/experius/Magento-2-Module-PageNotFound",
+      "name": "PageNotFound",
+      "url": "https://github.com/experius/Magento-2-Module-PageNotFound",
+      "description": "Saves upcoming 404s in your database with the possibility to create a redirect.",
       "section": [
         "Open Source Extensions",
         "Adminhtml / Backend"
@@ -1363,16 +1372,6 @@
       ]
     },
     {
-      "key": "https://github.com/scandipwa/base-theme",
-      "name": "ScandiPWA Theme",
-      "url": "https://github.com/scandipwa/base-theme",
-      "description": "🔥 - Magento 2.3+ PWA theme based on React and Redux.",
-      "section": [
-        "Open Source Extensions",
-        "Progressive Web Application"
-      ]
-    },
-    {
       "key": "https://github.com/graphcommerce-org/graphcommerce",
       "name": "graphcommerce",
       "url": "https://github.com/graphcommerce-org/graphcommerce",
@@ -1407,6 +1406,16 @@
       "name": "magento2-default-theme-csp",
       "url": "https://github.com/hyva-themes/magento2-default-theme-csp",
       "description": "A strict CSP compatible Magento theme built with Tailwind and Alpine.js",
+      "section": [
+        "Open Source Extensions",
+        "Progressive Web Application"
+      ]
+    },
+    {
+      "key": "https://github.com/scandipwa/base-theme",
+      "name": "ScandiPWA Theme",
+      "url": "https://github.com/scandipwa/base-theme",
+      "description": "🔥 - Magento 2.3+ PWA theme based on React and Redux.",
       "section": [
         "Open Source Extensions",
         "Progressive Web Application"
@@ -1977,15 +1986,6 @@
       ]
     },
     {
-      "key": "https://abovethefray.com",
-      "name": "Noah Oken-Berg",
-      "url": "https://www.abovethefray.com",
-      "description": "Chair of the Magento Association Board of Directors; CEO of Above The Fray; focused on community governance and sustainable ecosystem growth.",
-      "section": [
-        "Influencing People"
-      ]
-    },
-    {
       "key": "https://github.com/peterjaap",
       "name": "Peter Jaap Blaakmeer",
       "url": "https://github.com/peterjaap",
@@ -2044,6 +2044,15 @@
       "name": "Willem Wigman",
       "url": "https://www.hyva.io/blog/author/willemwigman",
       "description": "Founder and CEO of Hyva Themes; creator of the Hyva frontend framework for Magento 2; released Hyva as open source in November 2025.",
+      "section": [
+        "Influencing People"
+      ]
+    },
+    {
+      "key": "https://abovethefray.com",
+      "name": "Noah Oken-Berg",
+      "url": "https://www.abovethefray.com",
+      "description": "Chair of the Magento Association Board of Directors; CEO of Above The Fray; focused on community governance and sustainable ecosystem growth.",
       "section": [
         "Influencing People"
       ]
