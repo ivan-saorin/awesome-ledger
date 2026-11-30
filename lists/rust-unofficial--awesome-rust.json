@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"8b5aba2cd7501a714d919ad5ee3b01324f6f6c00d4eb2112828cda642d3f0b28\"",
+  "etag": "W/\"54b175acb53e23e6ddf3e12f6e44d0b2045c5b69c68ac75c8b3cfdb0beb6015a\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -8724,10 +8724,30 @@
       ]
     },
     {
+      "key": "https://github.com/alienplatform/alien",
+      "name": "alienplatform/alien",
+      "url": "https://github.com/alienplatform/alien",
+      "description": "Deploy and operate software in customers' AWS, Google Cloud, Azure and on-prem environments, with updates, logs and remote commands over an outbound-only connection",
+      "section": [
+        "Development tools",
+        "Deployment"
+      ]
+    },
+    {
       "key": "https://github.com/emk/rust-musl-builder",
       "name": "emk/rust-musl-builder",
       "url": "https://github.com/emk/rust-musl-builder",
       "description": "Docker images for compiling static Rust binaries using musl-libc and musl-gcc, with static versions of useful C libraries",
+      "section": [
+        "Development tools",
+        "Deployment"
+      ]
+    },
+    {
+      "key": "https://github.com/immanuwell/dockerfile-roast",
+      "name": "immanuwell/dockerfile-roast",
+      "url": "https://github.com/immanuwell/dockerfile-roast",
+      "description": "[dockerfile-roast] - Dockerfile linter with 80+ rules, opinionated diagnostics, and a span-aware parser for heredocs and BuildKit syntax.",
       "section": [
         "Development tools",
         "Deployment"
@@ -10405,6 +10425,17 @@
         "Libraries",
         "Artificial Intelligence",
         "Google Gemini"
+      ]
+    },
+    {
+      "key": "https://github.com/AlixANNERAUD/nanoglia",
+      "name": "AlixANNERAUD/nanoglia",
+      "url": "https://github.com/AlixANNERAUD/nanoglia",
+      "description": "[nanoglia] - no_std TinyML inference engine: runs TensorFlow Lite models loaded at run time on microcontrollers, with CMSIS-NN and ESP-NN accelerated kernels and no heap required.",
+      "section": [
+        "Libraries",
+        "Artificial Intelligence",
+        "Machine learning"
       ]
     },
     {

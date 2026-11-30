@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"4417816704ae588bf8c81b6f563f9c7db09932d04a56a4faec54b39153ad9bd4\"",
+  "etag": "W/\"8c1312c59881d987f953d28e8b1c9a4e7c13ce22ace5c411c5bc5f6471284577\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -98,6 +98,16 @@
       "name": "ANY.RUN",
       "url": "https://app.any.run/",
       "description": "An interactive cloud-based malware analysis platform with support for Android application analysis. Limited free plan available.",
+      "section": [
+        "Tools",
+        "Online Analyzers"
+      ]
+    },
+    {
+      "key": "https://tajapps.com/unmask",
+      "name": "Privara Unmask",
+      "url": "https://tajapps.com/unmask/",
+      "description": "Online Android malware sandbox that detonates APKs on a sandboxed Android 17 phone and recovers the C2 server, with STIX/CSV/PDF reports, an API and an MCP connector. Not free (pay per result, free trial).",
       "section": [
         "Tools",
         "Online Analyzers"
@@ -2028,6 +2038,26 @@
       "name": "Dalvik opcodes",
       "url": "http://pallergabor.uw.hu/androidblog/dalvik_opcodes.html",
       "description": "",
+      "section": [
+        "Tools",
+        "Misc Tools"
+      ]
+    },
+    {
+      "key": "https://gitlab.com/YKupriyanov/BakaBlocker",
+      "name": "BakaBlocker",
+      "url": "https://gitlab.com/YKupriyanov/BakaBlocker",
+      "description": "Open-source autonomous on-device Android debloater and 24/7 OEM spyware/telemetry shield (Background Jail) using a local Wireless ADB bridge without PC or Root.",
+      "section": [
+        "Tools",
+        "Misc Tools"
+      ]
+    },
+    {
+      "key": "https://gitlab.com/YKupriyanov/NullMessenger",
+      "name": "Null Messenger",
+      "url": "https://gitlab.com/YKupriyanov/NullMessenger",
+      "description": "Open-source serverless, zero-storage RAM-only (4 KB mlock) ephemeral P2P messenger for Android over the BitTorrent Mainline DHT (BEP-44) with a built-in C++ OpenGL RAM keyboard, 20s message ash burn, 60s room coordinate teleportation, and 0.1ms accelerometer snatch-wipe.",
       "section": [
         "Tools",
         "Misc Tools"
