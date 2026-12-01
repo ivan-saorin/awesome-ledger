@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"4ec5753b43aab993435421c20a31a20715fed3605b7603b9549c407c0a529a0f\"",
+  "etag": "W/\"0db1e5743e24fdc958c8fc0b024edeab07eeb3371ed1c88b9baa1bf254e7de77\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1453,6 +1453,15 @@
       ]
     },
     {
+      "key": "https://github.com/designsecurity/progpilot",
+      "name": "Progpilot",
+      "url": "https://github.com/designsecurity/progpilot",
+      "description": "A static analysis tool for security purposes.",
+      "section": [
+        "Programming Languages"
+      ]
+    },
+    {
       "key": "https://psalm.dev",
       "name": "Psalm",
       "url": "https://psalm.dev",
@@ -2290,15 +2299,6 @@
       ]
     },
     {
-      "key": "https://github.com/channable/dbcritic",
-      "name": "dbcritic",
-      "url": "https://github.com/channable/dbcritic",
-      "description": "dbcritic finds problems in a database schema, such as a missing primary key constraint in a table.",
-      "section": [
-        "Programming Languages"
-      ]
-    },
-    {
       "key": "https://holistic.dev",
       "name": "holistic",
       "url": "https://holistic.dev/",
@@ -2938,15 +2938,6 @@
       ]
     },
     {
-      "key": "https://github.com/dotnet/format",
-      "name": "dotnet-format",
-      "url": "https://github.com/dotnet/format",
-      "description": "A code formatter for .NET. Preferences will be read from an .editorconfig file, if present, otherwise a default set of preferences will be used. At this time dotnet-format is able to format C# and Visual Basic projects with a subset of supported .editorconfig options.",
-      "section": [
-        "Multiple languages"
-      ]
-    },
-    {
       "key": "https://embold.io",
       "name": "Embold",
       "url": "https://embold.io",
@@ -3428,15 +3419,6 @@
       "name": "RIPS",
       "url": "https://www.ripstech.com",
       "description": "copyright: — A static source code analyser for vulnerabilities in PHP scripts.",
-      "section": [
-        "Multiple languages"
-      ]
-    },
-    {
-      "key": "https://github.com/dotnet/roslyn-analyzers",
-      "name": "Roslyn Analyzers",
-      "url": "https://github.com/dotnet/roslyn-analyzers",
-      "description": "Roslyn-based implementation of FxCop analyzers.",
       "section": [
         "Multiple languages"
       ]
@@ -4067,6 +4049,15 @@
       "name": "cookstyle",
       "url": "https://docs.chef.io/workstation/cookstyle/",
       "description": "Cookstyle is a linting tool based on the RuboCop Ruby linting tool for Chef cookbooks.",
+      "section": [
+        "Other"
+      ]
+    },
+    {
+      "key": "https://foodcritic.io",
+      "name": "foodcritic",
+      "url": "http://www.foodcritic.io",
+      "description": "A lint tool that checks Chef cookbooks for common problems.",
       "section": [
         "Other"
       ]

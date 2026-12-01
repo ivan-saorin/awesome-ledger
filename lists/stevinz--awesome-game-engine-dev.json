@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"5e4d0c41d757f306711e5c1ad9e3223383cd8b03b2efc211ccab6635a7442131\"",
+  "etag": "W/\"fbbc49b6b6344922b6fb52c6c5ec33bdc7de285b101e906ff2779ed80dbcdb19\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -451,6 +451,26 @@
       "section": [
         "Game Engines",
         "Specialty"
+      ]
+    },
+    {
+      "key": "https://arcade.makecode.com",
+      "name": "Microsoft MakeCode Arcade",
+      "url": "https://arcade.makecode.com/",
+      "description": "Block-based retro game development.",
+      "section": [
+        "Game Engines",
+        "Visual Programming"
+      ]
+    },
+    {
+      "key": "https://github.com/scratchfoundation/scratch-editor",
+      "name": "Scratch",
+      "url": "https://github.com/scratchfoundation/scratch-editor",
+      "description": "Block-based programming for games and animations. [Website]",
+      "section": [
+        "Game Engines",
+        "Visual Programming"
       ]
     },
     {
@@ -1184,6 +1204,16 @@
       ]
     },
     {
+      "key": "https://gamemath.com",
+      "name": "3D Math Primer for Graphics and Game Development",
+      "url": "https://gamemath.com/",
+      "description": "Vectors, matrices, geometry and more.",
+      "section": [
+        "Learning",
+        "Math"
+      ]
+    },
+    {
       "key": "https://bigocheatsheet.com",
       "name": "Big-O Cheat Sheet",
       "url": "https://www.bigocheatsheet.com",
@@ -1238,6 +1268,26 @@
       "name": "Learn to Program",
       "url": "https://github.com/karlhorky/learn-to-program",
       "description": "Educational resources to learn to program.",
+      "section": [
+        "Learning",
+        "Programming"
+      ]
+    },
+    {
+      "key": "https://learnxinyminutes.com",
+      "name": "Learn X in Y Minutes",
+      "url": "https://learnxinyminutes.com/",
+      "description": "Quick, code-based introductions to programming languages.",
+      "section": [
+        "Learning",
+        "Programming"
+      ]
+    },
+    {
+      "key": "https://refactoring.guru",
+      "name": "Refactoring and Design Patterns",
+      "url": "https://refactoring.guru/",
+      "description": "Illustrated guides to design patterns and refactoring.",
       "section": [
         "Learning",
         "Programming"
@@ -1334,6 +1384,16 @@
       ]
     },
     {
+      "key": "https://github.com/freeglut/freeglut",
+      "name": "freeglut",
+      "url": "https://github.com/freeglut/freeglut",
+      "description": "Open source implementation of the OpenGL Utility Toolkit (GLUT).",
+      "section": [
+        "Libraries",
+        "C"
+      ]
+    },
+    {
       "key": "https://github.com/glfw/glfw",
       "name": "glfw",
       "url": "https://github.com/glfw/glfw",
@@ -1348,6 +1408,16 @@
       "name": "MiniFB",
       "url": "https://github.com/emoon/minifb",
       "description": "Creates a cross-platform frame buffer for drawing pixels.",
+      "section": [
+        "Libraries",
+        "C"
+      ]
+    },
+    {
+      "key": "https://github.com/ColleagueRiley/RGFW",
+      "name": "RGFW",
+      "url": "https://github.com/ColleagueRiley/RGFW",
+      "description": "Single-header library for cross-platform windowing and input.",
       "section": [
         "Libraries",
         "C"
@@ -1754,6 +1824,16 @@
       ]
     },
     {
+      "key": "https://github.com/jpbruyere/vkvg",
+      "name": "vkvg",
+      "url": "https://github.com/jpbruyere/vkvg",
+      "description": "Vulkan-based 2D vector graphics library with a Cairo-like API.",
+      "section": [
+        "Libraries",
+        "C"
+      ]
+    },
+    {
       "key": "https://github.com/floooh/sokol/blob/master/sokol_gfx.h",
       "name": "Sokol Gfx",
       "url": "https://github.com/floooh/sokol/blob/master/sokol_gfx.h",
@@ -2074,6 +2154,36 @@
       ]
     },
     {
+      "key": "https://stackoverflow.com/questions/388242",
+      "name": "C++ Book Guide",
+      "url": "https://stackoverflow.com/questions/388242",
+      "description": "Community-curated list of recommended C++ books.",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
+      "key": "https://hackingcpp.com/index",
+      "name": "C++ Cheat Sheets and Beginner's Guide",
+      "url": "https://hackingcpp.com/index",
+      "description": "Visual guides to C++ and its standard library.",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
+      "key": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "name": "C++ Core Guidelines",
+      "url": "https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines",
+      "description": "Best practices for modern C++.",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
       "key": "https://caiorss.github.io/C-Cpp-Notes/index.html",
       "name": "C++ Papyrus",
       "url": "https://caiorss.github.io/C-Cpp-Notes/index.html",
@@ -2104,6 +2214,26 @@
       ]
     },
     {
+      "key": "https://studyplan.dev",
+      "name": "Modern C++ Tutorials",
+      "url": "https://www.studyplan.dev/",
+      "description": "Beginner to advanced C++ courses with practical examples.",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
+      "key": "https://cliutils.gitlab.io/modern-cmake",
+      "name": "Modern CMake",
+      "url": "https://cliutils.gitlab.io/modern-cmake",
+      "description": "Guide to building and managing C++ projects with CMake.",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
       "key": "https://github.com/AnthonyCalandra/modern-cpp-features",
       "name": "Modern Cpp Features",
       "url": "https://github.com/AnthonyCalandra/modern-cpp-features",
@@ -2128,6 +2258,16 @@
       "name": "Cross Window",
       "url": "https://github.com/alaingalvan/CrossWindow",
       "description": "Platform library for managing windows and other OS tasks.",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
+      "key": "https://github.com/openframeworks/openFrameworks",
+      "name": "openFrameworks",
+      "url": "https://github.com/openframeworks/openFrameworks",
+      "description": "Cross-platform toolkit for creative coding.",
       "section": [
         "Libraries",
         "C++"
@@ -2364,6 +2504,16 @@
       ]
     },
     {
+      "key": "https://bitbucket.org/cafu/cafu",
+      "name": "Cafu Engine",
+      "url": "https://bitbucket.org/cafu/cafu",
+      "description": "Cross-platform 3D engine with Lua scripting. [Website]",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
       "key": "https://github.com/crownengine/crown",
       "name": "Crown Engine",
       "url": "https://github.com/crownengine/crown",
@@ -2534,6 +2684,16 @@
       ]
     },
     {
+      "key": "https://github.com/antopilo/Nuake",
+      "name": "Nuake",
+      "url": "https://github.com/antopilo/Nuake",
+      "description": "Quake-inspired 3D engine with TrenchBroom integration.",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
       "key": "https://github.com/ObEngine/ObEngine",
       "name": "ÖbEngine",
       "url": "https://github.com/ObEngine/ObEngine",
@@ -2618,6 +2778,16 @@
       "name": "Acid",
       "url": "https://github.com/EQMG/Acid",
       "description": "Modern C++17 and structured to be fast, simple, and modular.",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
+      "key": "https://github.com/GameFoundry/B3DFramework",
+      "name": "B3D Framework",
+      "url": "https://github.com/GameFoundry/B3DFramework",
+      "description": "Modular 3D framework with ECS and Vulkan rendering.",
       "section": [
         "Libraries",
         "C++"
@@ -3168,6 +3338,16 @@
       "name": "Magnum Engine",
       "url": "https://github.com/mosra/magnum",
       "description": "Modular C++11 graphics middleware for games and apps.",
+      "section": [
+        "Libraries",
+        "C++"
+      ]
+    },
+    {
+      "key": "https://github.com/NVIDIA-RTX/NRI",
+      "name": "NRI",
+      "url": "https://github.com/NVIDIA-RTX/NRI",
+      "description": "Low-level RHI for D3D11/12, Vulkan, WebGPU, and Metal with high-level extensions.",
       "section": [
         "Libraries",
         "C++"
@@ -4117,7 +4297,7 @@
       "key": "https://github.com/isadorasophia/murder",
       "name": "Murder",
       "url": "https://github.com/isadorasophia/murder",
-      "description": "Pixel-art, ECS game engine built on MonoGame. [Docs]",
+      "description": "Pixel-art, ECS game engine built on MonoGame.",
       "section": [
         "Libraries",
         "C#"
@@ -4228,6 +4408,16 @@
       "name": "OpenTK",
       "url": "https://github.com/opentk/opentk",
       "description": "Open Toolkit, C# bindings for OpenGL. [LearnOpenTK]",
+      "section": [
+        "Libraries",
+        "C#"
+      ]
+    },
+    {
+      "key": "https://github.com/dotnet/Silk.NET",
+      "name": "Silk.NET",
+      "url": "https://github.com/dotnet/Silk.NET",
+      "description": ".NET bindings for OpenGL, Vulkan, DirectX, WebGPU and more.",
       "section": [
         "Libraries",
         "C#"
@@ -5038,16 +5228,6 @@
       "name": "SteamWrap",
       "url": "https://github.com/larsiusprime/SteamWrap",
       "description": "Haxe native extension for the Steam API.",
-      "section": [
-        "Libraries",
-        "Haxe"
-      ]
-    },
-    {
-      "key": "https://github.com/nickmain/haxe-blockly",
-      "name": "Haxe-Blockly",
-      "url": "https://github.com/nickmain/haxe-blockly",
-      "description": "Haxe wrapper for Blockly",
       "section": [
         "Libraries",
         "Haxe"
@@ -7124,6 +7304,16 @@
       ]
     },
     {
+      "key": "https://github.com/raspberrypifoundation/blockly",
+      "name": "Blockly",
+      "url": "https://github.com/raspberrypifoundation/blockly",
+      "description": "Library for block-based visual programming editors. [Website]",
+      "section": [
+        "Libraries",
+        "JavaScript"
+      ]
+    },
+    {
       "key": "https://github.com/alibaba/butterfly",
       "name": "Butterfly",
       "url": "https://github.com/alibaba/butterfly",
@@ -8954,9 +9144,9 @@
       ]
     },
     {
-      "key": "https://clockworkchilli.com/blog/8_a_fire_shader_in_glsl_for_your_webgl_games",
+      "key": "https://web.archive.org/web/20260516171955/https://clockworkchilli.com/blog/8_a_fire_shader_in_glsl_for_your_webgl_games",
       "name": "Fire Shader in GLSL",
-      "url": "https://clockworkchilli.com/blog/8_a_fire_shader_in_glsl_for_your_webgl_games",
+      "url": "https://web.archive.org/web/20260516171955/https://clockworkchilli.com/blog/8_a_fire_shader_in_glsl_for_your_webgl_games",
       "description": "Fire intro shader using noise textures and masking.",
       "section": [
         "Specialty Topics",
@@ -10134,6 +10324,16 @@
       ]
     },
     {
+      "key": "https://game-icons.net",
+      "name": "Game-icons.net",
+      "url": "https://game-icons.net/",
+      "description": "SVG and PNG game icons, free with attribution.",
+      "section": [
+        "Video Game Assets",
+        "Graphic Assets"
+      ]
+    },
+    {
       "key": "https://kenney.nl/assets",
       "name": "Kenny",
       "url": "https://www.kenney.nl/assets",
@@ -10148,6 +10348,16 @@
       "name": "Open Game Art",
       "url": "https://opengameart.org",
       "description": "Portal for free / public domain game art online.",
+      "section": [
+        "Video Game Assets",
+        "Graphic Assets"
+      ]
+    },
+    {
+      "key": "https://pixabay.com",
+      "name": "Pixabay",
+      "url": "https://pixabay.com/",
+      "description": "Free stock photos, illustrations and vector graphics.",
       "section": [
         "Video Game Assets",
         "Graphic Assets"
@@ -10178,6 +10388,16 @@
       "name": "Pmndrs Materials",
       "url": "https://github.com/pmndrs/market-assets/tree/main/files/materials",
       "description": "Collection of public domain materials.",
+      "section": [
+        "Video Game Assets",
+        "Material Assets"
+      ]
+    },
+    {
+      "key": "https://polyhaven.com",
+      "name": "Poly Haven",
+      "url": "https://polyhaven.com/",
+      "description": "CC0 PBR textures, HDRIs and 3D models.",
       "section": [
         "Video Game Assets",
         "Material Assets"

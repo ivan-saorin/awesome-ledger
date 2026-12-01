@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"c33f0b0ca52c04ed483bb362058f0778f1edff7052903be4c15342aa7d07b65d\"",
+  "etag": "W/\"01c50179efc4dcb4beb2778176e9ab909120a0e692034e089302ec358e545780\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -374,6 +374,16 @@
       ]
     },
     {
+      "key": "https://github.com/cri-middleware/SSPlayerForWgpu",
+      "name": "SpriteStudio Player for wgpu",
+      "url": "https://github.com/cri-middleware/SSPlayerForWgpu",
+      "description": "Rust player for SpriteStudio animations, shipped to the browser as a WebAssembly package that renders with WebGPU (an npm package and a <ss-player-webgpu> element). SpriteStudio is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations.",
+      "section": [
+        "Projects",
+        "Libraries"
+      ]
+    },
+    {
       "key": "https://mbebenita.github.io/WasmExplorer",
       "name": "Wasm Explorer",
       "url": "https://mbebenita.github.io/WasmExplorer/",
@@ -428,6 +438,16 @@
       "name": "ConvertX",
       "url": "https://convertx.site",
       "description": "Free in-browser video-to-audio converter that extracts high-quality 320kbps MP3 or lossless 16-bit WAV entirely client-side with WebAssembly; no upload, no sign-up.",
+      "section": [
+        "Projects",
+        "Tools"
+      ]
+    },
+    {
+      "key": "https://kblimit.com",
+      "name": "KBLimit",
+      "url": "https://kblimit.com/",
+      "description": "Free browser-local image compressor, HEIC converter (via locally bundled libheif-js WebAssembly), and binary EXIF metadata scrubber targeting exact KB limits with zero server uploads.",
       "section": [
         "Projects",
         "Tools"

@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"e766b11ad464a717741261af18c9c117c81b4a41c9f4aada08d12ff5fd74efea\"",
+  "etag": "W/\"7e1ee2ed16b95a5e1d906149720dec076e40999f098b610e402d78ba738fd4c7\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -68,6 +68,16 @@
       "name": "Open Source Ecology",
       "url": "https://www.opensourceecology.org/",
       "description": "Industrial machines made open.",
+      "section": [
+        "Projects",
+        "Automation, Manufacturing, and Robotics"
+      ]
+    },
+    {
+      "key": "https://github.com/openAMRobot",
+      "name": "OpenAMRobot",
+      "url": "https://github.com/openAMRobot",
+      "description": "General-purpose dual-arm mobile manipulator for embodied AI, with CAD, electronics, firmware and ROS 2 software.",
       "section": [
         "Projects",
         "Automation, Manufacturing, and Robotics"
@@ -414,6 +424,16 @@
       ]
     },
     {
+      "key": "https://github.com/daniil43ru/esp32-acir-meter",
+      "name": "ESP32 ACIR Meter",
+      "url": "https://github.com/daniil43ru/esp32-acir-meter",
+      "description": "Open-hardware AC internal-resistance meter for 18650/21700 cells: Kelvin four-wire sensing and lock-in detection on an ESP32, ~0.98 mOhm per ADC LSB. Design stage, hardware verification wanted.",
+      "section": [
+        "Projects",
+        "Scientific Instruments"
+      ]
+    },
+    {
       "key": "https://github.com/ElmerCSC/elmerfem",
       "name": "Elmer",
       "url": "https://github.com/ElmerCSC/elmerfem",
@@ -464,10 +484,30 @@
       ]
     },
     {
+      "key": "https://github.com/emirmrkaljevic/mesh2cad",
+      "name": "mesh2cad",
+      "url": "https://github.com/emirmrkaljevic/mesh2cad",
+      "description": "A command line tool that converts STL meshes of simple mechanical parts into STEP files and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.",
+      "section": [
+        "Design Tools",
+        "Mechanical and Electrical"
+      ]
+    },
+    {
       "key": "https://ngspice.sourceforge.io/download.html",
       "name": "Ngspice",
       "url": "https://ngspice.sourceforge.io/download.html",
       "description": "A mixed-signal electronic circuit simulator.",
+      "section": [
+        "Design Tools",
+        "Mechanical and Electrical"
+      ]
+    },
+    {
+      "key": "https://github.com/aazriel/pcbtracemill",
+      "name": "PCB TraceMill",
+      "url": "https://github.com/aazriel/pcbtracemill",
+      "description": "A program for milling printed circuit boards on a hobby CNC router, turning Gerber and drill files into G-code with a 3D preview and auto-levelling.",
       "section": [
         "Design Tools",
         "Mechanical and Electrical"

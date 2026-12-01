@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"1a32553c0f5a2af12f822efd6e80deee3fe343e3c83bbbc919af82e4a4e000a0\"",
+  "etag": "W/\"3fe76c2e633ed4e3bc0661108f4f0c37c175341dcf191cb8998f27f63e8ecb9b\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -602,6 +602,15 @@
       "name": "Netforge.ai",
       "url": "https://netforge.ai",
       "description": "Network design tool that turns a topology drawing into a ready-to-run Ansible project: inventory grouped by platform, per-device host_vars, per-platform group_vars and a playbook per platform.",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/claude42/tangsible",
+      "name": "Tangsible",
+      "url": "https://github.com/claude42/tangsible",
+      "description": "An interactive workbench for Ansible to run and debug playbooks, inspect variables and their origins, render Jinja2 templates, manage vaulted variables, build execution environments - and more.",
       "section": [
         "Tools"
       ]

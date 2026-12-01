@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"6aae9c0662c563b48a071834891790e671655cdd030f4584be23e469aafc0fbf\"",
+  "etag": "W/\"24fc172b39edc78d69b74e8e19b1e1423ef54e66e6de601b8932c2eb00ed3f3d\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -8154,6 +8154,15 @@
       ]
     },
     {
+      "key": "https://github.com/Sriram-PR/go-ignore",
+      "name": "go-ignore",
+      "url": "https://github.com/Sriram-PR/go-ignore",
+      "description": "Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore.",
+      "section": [
+        "File Handling"
+      ]
+    },
+    {
       "key": "https://github.com/SebastiaanKlippert/go-wkhtmltopdf",
       "name": "go-wkhtmltopdf",
       "url": "https://github.com/SebastiaanKlippert/go-wkhtmltopdf",
@@ -8968,6 +8977,15 @@
       "name": "go-sdl2",
       "url": "https://github.com/veandco/go-sdl2",
       "description": "Go bindings for the Simple DirectMedia Layer.",
+      "section": [
+        "Game Development"
+      ]
+    },
+    {
+      "key": "https://github.com/Zyko0/go-sdl3",
+      "name": "go-sdl3",
+      "url": "https://github.com/Zyko0/go-sdl3",
+      "description": "Go bindings for SDL3.",
       "section": [
         "Game Development"
       ]
@@ -22526,6 +22544,15 @@
       ]
     },
     {
+      "key": "https://github.com/olgasafonova/miro-cli",
+      "name": "miro-cli",
+      "url": "https://github.com/olgasafonova/miro-cli",
+      "description": "CLI for the Miro REST API with JSON output, dry-run mode, and a local SQLite mirror for offline board search.",
+      "section": [
+        "Utilities"
+      ]
+    },
+    {
       "key": "https://github.com/StabbyCutyou/moldova",
       "name": "moldova",
       "url": "https://github.com/StabbyCutyou/moldova",
@@ -24187,6 +24214,17 @@
       "name": "go-fault",
       "url": "https://github.com/github/go-fault",
       "description": "Fault injection middleware for Go.",
+      "section": [
+        "Web Frameworks",
+        "Middlewares",
+        "Actual middlewares"
+      ]
+    },
+    {
+      "key": "https://github.com/AliRizaAynaci/gorl",
+      "name": "gorl",
+      "url": "https://github.com/AliRizaAynaci/gorl",
+      "description": "Modular rate limiter with in-memory and atomic Redis Lua backends, four algorithms, and HTTP/Gin/Fiber/Echo middleware.",
       "section": [
         "Web Frameworks",
         "Middlewares",

@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"40f4b10ffe9af7ad61cda816d214ead0b855da5c7827e5461e5b15499b8e01be\"",
+  "etag": "W/\"5ccc3c9055ea708b776be140c9f4d8761456931b256ac0263cea5beb999fbb5e\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -298,6 +298,26 @@
       "name": "Bardkit",
       "url": "https://github.com/darkdarkcocoa/bardkit",
       "description": "A sample-free plucked-string instrument for multiplayer games, with a four-voice pool and per-listener distance gain.",
+      "section": [
+        "Packages",
+        "Libraries"
+      ]
+    },
+    {
+      "key": "https://github.com/dlepaux/realtime-bpm-analyzer",
+      "name": "realtime-bpm-analyzer",
+      "url": "https://github.com/dlepaux/realtime-bpm-analyzer",
+      "description": "BPM detection in an AudioWorklet, live from a microphone or stream, or offline from a file.",
+      "section": [
+        "Packages",
+        "Libraries"
+      ]
+    },
+    {
+      "key": "https://wavesurfer-doomfire.ebaker.me.uk",
+      "name": "DoomFire for wavesurfer.js",
+      "url": "https://wavesurfer-doomfire.ebaker.me.uk/",
+      "description": "A wavesurfer.js plugin that runs the PlayStation DOOM fire over a waveform, lit by the audio.",
       "section": [
         "Packages",
         "Libraries"
@@ -764,6 +784,96 @@
       ]
     },
     {
+      "key": "https://toaster.locust.lol",
+      "name": "Toaster",
+      "url": "https://toaster.locust.lol",
+      "description": "Github - Listens to whatever's playing and writes it out as live Strudel code (kick, hats, bass, chords) with audio-reactive visuals behind it, all in the browser. Also on Windows and macOS.",
+      "section": [
+        "Packages",
+        "Apps"
+      ]
+    },
+    {
+      "key": "https://github.com/SimZhou/vscode-audiolens",
+      "name": "AudioLens",
+      "url": "https://github.com/SimZhou/vscode-audiolens",
+      "description": "VS Code audio viewer with Web Audio playback, per-channel waveforms, spectrograms, and selection analysis.",
+      "section": [
+        "Packages",
+        "Apps"
+      ]
+    },
+    {
+      "key": "https://stanczykwyatt.github.io/tonecap",
+      "name": "Tonecap",
+      "url": "https://stanczykwyatt.github.io/tonecap/",
+      "description": "Github - Mechanical keyboard sound designer that synthesizes every sound in Web Audio, with no recordings: presets, A/B comparison, WAV export and shareable links.",
+      "section": [
+        "Packages",
+        "Apps"
+      ]
+    },
+    {
+      "key": "https://stackapella.com",
+      "name": "Stackapella",
+      "url": "https://stackapella.com/",
+      "description": "Github - Learn harmony one part at a time and stack your own voice into a cappella arrangements, with live pitch detection in the browser. Also 17 free browser tools such as a tuner, drone and pitch pipe.",
+      "section": [
+        "Packages",
+        "Apps"
+      ]
+    },
+    {
+      "key": "https://friendship-mixtape.vercel.app",
+      "name": "Friendship Mixtape",
+      "url": "https://friendship-mixtape.vercel.app/",
+      "description": "Github - Turns two names into a birthday song with oscillators, chords, reverb and a formant-synthesized singing voice, plus a downloadable video card.",
+      "section": [
+        "Packages",
+        "Apps"
+      ]
+    },
+    {
+      "key": "https://github.com/srain0626/fretmaster-studio",
+      "name": "FretMaster Studio",
+      "url": "https://github.com/srain0626/fretmaster-studio",
+      "description": "Open-source electric guitar learning studio using an AudioWorklet YIN pitch tracker and Web Audio synth backing tracks for real-time feedback.",
+      "section": [
+        "Packages",
+        "Apps"
+      ]
+    },
+    {
+      "key": "https://guitaroke.app",
+      "name": "Guitaroke",
+      "url": "https://guitaroke.app/",
+      "description": "Guitar amp simulator, pedalboard and tuner in a browser tab, with cabinet impulse responses loaded from WAV. Takes the guitar out of a song so you can play along.",
+      "section": [
+        "Packages",
+        "Apps"
+      ]
+    },
+    {
+      "key": "https://sound-x-ai.vercel.app",
+      "name": "Sound × AI",
+      "url": "https://sound-x-ai.vercel.app",
+      "description": "Github - Techno groove machine that plays recordings of real drum machines through a custom Web Audio engine, with offline export to WAV, AIFF and FLAC, stems, MIDI and Ableton Live sets, plus Web MIDI out with clock.",
+      "section": [
+        "Packages",
+        "Apps"
+      ]
+    },
+    {
+      "key": "https://frettle.gruvw.com",
+      "name": "Frettle",
+      "url": "https://frettle.gruvw.com",
+      "description": "Github - Chords and scales visualizer for guitar, bass, ukulele, mandolin, banjo and piano. Includes capo-relative notes, alternate tunings, and a built-in tuner and metronome.",
+      "section": [
+        "Packages",
+        "Apps"
+      ]
+    },
+    {
       "key": "https://github.com/mmckegg/web-audio-school",
       "name": "WebAudio School",
       "url": "https://github.com/mmckegg/web-audio-school",
@@ -848,6 +958,16 @@
       "name": "Music Theory for Programmers",
       "url": "https://runjs.app/blog/music-theory-for-programmers",
       "description": "Music theory derived from scratch in JavaScript, with runnable Web Audio examples.",
+      "section": [
+        "Resources",
+        "Tutorials"
+      ]
+    },
+    {
+      "key": "https://github.com/JonasJoe233/endless-loop-music",
+      "name": "endless-loop-music",
+      "url": "https://github.com/JonasJoe233/endless-loop-music",
+      "description": "How Balatro keeps a short loop from sounding like a loop, rebuilt in Web Audio from the game's source, with a pointer pitch-bend demo and a zero-dependency module. Live demo.",
       "section": [
         "Resources",
         "Tutorials"

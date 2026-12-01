@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"60ae2752798bd14c307b53c89e8f1dab474426c9e1cf001273580e27b12778c4\"",
+  "etag": "W/\"91f5df1859b69e0ef694fe7593b35fd1b30ea4e62c5ff0206c2e2d36e616ff6c\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -62,6 +62,15 @@
       "name": "Kendo UI",
       "url": "https://www.telerik.com/kendo-ui",
       "description": "Premium charting library with native UI components available for Angular, React, and Vue.",
+      "section": [
+        "Commercial Libraries"
+      ]
+    },
+    {
+      "key": "https://github.com/revolist/charts",
+      "name": "RevoGrid Charts",
+      "url": "https://github.com/revolist/charts",
+      "description": "Interactive JavaScript charts for reports and dashboards, with zoom, annotations, and export. Commercial with a 30-day trial.",
       "section": [
         "Commercial Libraries"
       ]
@@ -157,6 +166,15 @@
       ]
     },
     {
+      "key": "https://github.com/rekurt/depth",
+      "name": "Depth",
+      "url": "https://github.com/rekurt/depth",
+      "description": "Framework-agnostic canvas charts for cumulative order-book depth.",
+      "section": [
+        "Free and Open Source Libraries"
+      ]
+    },
+    {
       "key": "https://github.com/danvk/dygraphs",
       "name": "dygraphs",
       "url": "https://github.com/danvk/dygraphs",
@@ -233,6 +251,15 @@
       "name": "QuickChart",
       "url": "https://github.com/typpo/quickchart",
       "description": "Web API that renders static chart images.",
+      "section": [
+        "Free and Open Source Libraries"
+      ]
+    },
+    {
+      "key": "https://github.com/quotelinks/stock-charts",
+      "name": "Quotelinks Stock Charts",
+      "url": "https://github.com/quotelinks/stock-charts",
+      "description": "Zero-dependency SVG stock charts (analyst targets, ratings, price, dividends, EPS) rendered from your JSON.",
       "section": [
         "Free and Open Source Libraries"
       ]
@@ -415,6 +442,16 @@
       "section": [
         "Framework-Specific Libraries",
         "Lit-html"
+      ]
+    },
+    {
+      "key": "https://github.com/chartslibraryui/chartslibraryui",
+      "name": "ChartslibraryUI",
+      "url": "https://github.com/chartslibraryui/chartslibraryui",
+      "description": "Dashboard-ready React chart components (line, bar, waterfall, cohort heatmap, funnel and more) with one consistent style, each a single dependency-free TypeScript file added with the shadcn CLI.",
+      "section": [
+        "Framework-Specific Libraries",
+        "React"
       ]
     },
     {

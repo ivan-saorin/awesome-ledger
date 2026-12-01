@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"1a35d2009d3821ea293f9e72b6cde589056a1d8828cede5814f12f2204284f03\"",
+  "etag": "W/\"373bb99cda887696111bee1a7f910ef02dacb153609b70cc46b2d9d34126b6d0\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -182,6 +182,15 @@
       ]
     },
     {
+      "key": "https://github.com/agergec/panes-in-sync.wezterm",
+      "name": "agergec/panes-in-sync.wezterm",
+      "url": "https://github.com/agergec/panes-in-sync.wezterm",
+      "description": "Synchronized input to all panes of a tab, a pane mover, tmux-style layouts and gathering or disbanding tabs.",
+      "section": [
+        "Panes"
+      ]
+    },
+    {
       "key": "https://github.com/bad-noodles/stack.wez",
       "name": "bad-noodles/stack.wez",
       "url": "https://github.com/bad-noodles/stack.wez",
@@ -281,6 +290,15 @@
       ]
     },
     {
+      "key": "https://github.com/sravioli/harbor.wz",
+      "name": "sravioli/harbor.wz",
+      "url": "https://github.com/sravioli/harbor.wz",
+      "description": "Workspace picker with session save and restore for tabs, windows, splits, and scrollback.",
+      "section": [
+        "Session"
+      ]
+    },
+    {
       "key": "https://github.com/adriankarlen/bar.wezterm",
       "name": "adriankarlen/bar.wezterm",
       "url": "https://github.com/adriankarlen/bar.wezterm",
@@ -330,6 +348,15 @@
       "name": "pro-vi/wezterm-attention",
       "url": "https://github.com/pro-vi/wezterm-attention",
       "description": "Turns your tab bar into a notification system with colored tab indicators.",
+      "section": [
+        "Tab bar"
+      ]
+    },
+    {
+      "key": "https://github.com/sravioli/mosaic.wz",
+      "name": "sravioli/mosaic.wz",
+      "url": "https://github.com/sravioli/mosaic.wz",
+      "description": "Status bar engine that fits modules into the free tab bar columns, with eight presets.",
       "section": [
         "Tab bar"
       ]
@@ -519,6 +546,33 @@
       "name": "usrivastava92/widgets.wez",
       "url": "https://github.com/usrivastava92/widgets.wez",
       "description": "Cross-platform status bar widgets for CPU, RAM, battery, network, and disk on macOS, Linux, and Windows.",
+      "section": [
+        "Utility"
+      ]
+    },
+    {
+      "key": "https://github.com/sravioli/beacon.wz",
+      "name": "sravioli/beacon.wz",
+      "url": "https://github.com/sravioli/beacon.wz",
+      "description": "Non-blocking update notifications for Git-tracked configurations.",
+      "section": [
+        "Utility"
+      ]
+    },
+    {
+      "key": "https://github.com/sravioli/stargaze.wz",
+      "name": "sravioli/stargaze.wz",
+      "url": "https://github.com/sravioli/stargaze.wz",
+      "description": "Stars the GitHub repositories of your installed plugins.",
+      "section": [
+        "Utility"
+      ]
+    },
+    {
+      "key": "https://github.com/sravioli/warden.wz",
+      "name": "sravioli/warden.wz",
+      "url": "https://github.com/sravioli/warden.wz",
+      "description": "Schema validation and normalization for configuration tables.",
       "section": [
         "Utility"
       ]

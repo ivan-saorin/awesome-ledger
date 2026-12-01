@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"54b175acb53e23e6ddf3e12f6e44d0b2045c5b69c68ac75c8b3cfdb0beb6015a\"",
+  "etag": "W/\"925ac354eef56e053bcef76d84035c71a698c1759457f9c9d2bde33c46faf767\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1770,6 +1770,16 @@
       "name": "ModernRelay/omnigraph",
       "url": "https://github.com/ModernRelay/omnigraph",
       "description": "Typed property graph database that stores graphs on object storage (S3-compatible or local disk) in the Lance format, with Git-style branches and merges, schemas enforced on every write, and graph traversal, vector search and full-text search in one query.",
+      "section": [
+        "Applications",
+        "Database"
+      ]
+    },
+    {
+      "key": "https://github.com/mosaico-labs/mosaico",
+      "name": "mosaico-labs/mosaico",
+      "url": "https://github.com/mosaico-labs/mosaico",
+      "description": "Data platform for robotics and physical AI that turns sensor logs into a typed, queryable archive with zero-copy, random access to individual signals.",
       "section": [
         "Applications",
         "Database"
@@ -4616,6 +4626,16 @@
       ]
     },
     {
+      "key": "https://github.com/endoze/nysm",
+      "name": "endoze/nysm",
+      "url": "https://github.com/endoze/nysm",
+      "description": "[nysm] - Command line tool for managing secrets in AWS Secrets Manager, Google Cloud Secret Manager, Doppler, and GitHub Actions, editing them in your editor as JSON, YAML, or plain text",
+      "section": [
+        "Applications",
+        "Security tools"
+      ]
+    },
+    {
       "key": "https://github.com/entropic-security/xgadget",
       "name": "entropic-security/xgadget",
       "url": "https://github.com/entropic-security/xgadget",
@@ -4906,6 +4926,16 @@
       ]
     },
     {
+      "key": "https://github.com/shinycake/quill",
+      "name": "shinycake/quill",
+      "url": "https://github.com/shinycake/quill",
+      "description": "Unofficial Telegram desktop client for macOS, Windows and Linux, built with GPUI and TDLib",
+      "section": [
+        "Applications",
+        "Social networks"
+      ]
+    },
+    {
       "key": "https://github.com/FedericoBruzzone/tgt",
       "name": "tgt",
       "url": "https://github.com/FedericoBruzzone/tgt",
@@ -4950,6 +4980,16 @@
       "name": "ajeetdsouza/zoxide",
       "url": "https://github.com/ajeetdsouza/zoxide/",
       "description": "A fast alternative to cd that learns your habits",
+      "section": [
+        "Applications",
+        "System tools"
+      ]
+    },
+    {
+      "key": "https://github.com/AlexSergey/fresher",
+      "name": "AlexSergey/fresher",
+      "url": "https://github.com/AlexSergey/fresher",
+      "description": "Disk cleaner for macOS (Tauri) that explains each category in plain English with a danger level, moves removals to the Trash and makes no network requests",
       "section": [
         "Applications",
         "System tools"
@@ -6526,6 +6566,16 @@
       ]
     },
     {
+      "key": "https://github.com/endoze/valheim-mod-manager",
+      "name": "endoze/valheim-mod-manager",
+      "url": "https://github.com/endoze/valheim-mod-manager",
+      "description": "[valheim-mod-manager] - Command line mod manager for Valheim that installs mods and their dependencies from Thunderstore",
+      "section": [
+        "Applications",
+        "Utilities"
+      ]
+    },
+    {
       "key": "https://github.com/Eoin-McMahon/Blindfold",
       "name": "Eoin-McMahon/Blindfold",
       "url": "https://github.com/Eoin-McMahon/Blindfold",
@@ -6620,6 +6670,16 @@
       "name": "ja7ad/hydra",
       "url": "https://github.com/ja7ad/hydra",
       "description": "An open-source, high-performance download manager and accelerator that splits every file across parallel connections and mirror sources. Featuring dynamic range stealing and real-time stall recovery for Windows, macOS, and Linux.",
+      "section": [
+        "Applications",
+        "Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/Kosthi/ipatool-rs",
+      "name": "Kosthi/ipatool-rs",
+      "url": "https://github.com/Kosthi/ipatool-rs",
+      "description": "[ipatool-rs] - A terminal UI and CLI for searching, purchasing, and downloading iOS App Store IPA files, including older app versions.",
       "section": [
         "Applications",
         "Utilities"
@@ -7981,6 +8041,15 @@
       ]
     },
     {
+      "key": "https://github.com/gug007/lpm",
+      "name": "gug007/lpm",
+      "url": "https://github.com/gug007/lpm",
+      "description": "Desktop app and CLI that start, stop and duplicate local dev projects, with a built-in terminal for running coding agents such as Claude Code and Codex beside each project's services",
+      "section": [
+        "Development tools"
+      ]
+    },
+    {
       "key": "https://github.com/gvcgo/version-manager",
       "name": "gvcgo/version-manager",
       "url": "https://github.com/gvcgo/version-manager",
@@ -8039,6 +8108,15 @@
       "name": "just",
       "url": "https://github.com/casey/just",
       "description": "A handy command runner for project-specific tasks",
+      "section": [
+        "Development tools"
+      ]
+    },
+    {
+      "key": "https://github.com/koorchik/swarmy",
+      "name": "koorchik/swarmy",
+      "url": "https://github.com/koorchik/swarmy",
+      "description": "[swarmy] - A real-time terminal dashboard for coding agents (Claude Code, Codex, Antigravity): every agent and subagent live, spend at API prices and weekly limits per project",
       "section": [
         "Development tools"
       ]
@@ -11308,6 +11386,16 @@
       ]
     },
     {
+      "key": "https://github.com/VoxRT/LinnetTTS",
+      "name": "VoxRT/LinnetTTS",
+      "url": "https://github.com/VoxRT/LinnetTTS",
+      "description": "Streaming on-device neural text-to-speech, 41M params, Rust runtime, Android/iOS/Linux/Python bindings",
+      "section": [
+        "Libraries",
+        "Audio and Music"
+      ]
+    },
+    {
       "key": "https://github.com/constantoine/totp-rs",
       "name": "constantoine/totp-rs",
       "url": "https://github.com/constantoine/totp-rs",
@@ -14558,6 +14646,16 @@
       ]
     },
     {
+      "key": "https://github.com/endoze/send_with_us",
+      "name": "endoze/send_with_us",
+      "url": "https://github.com/endoze/send_with_us",
+      "description": "[send_with_us] - Async client for the SendWithUs transactional email API",
+      "section": [
+        "Libraries",
+        "Email"
+      ]
+    },
+    {
       "key": "https://github.com/gsquire/sendgrid-rs",
       "name": "gsquire/sendgrid-rs",
       "url": "https://github.com/gsquire/sendgrid-rs",
@@ -14682,6 +14780,16 @@
       "name": "tweedegolf/mailcrab",
       "url": "https://github.com/tweedegolf/mailcrab",
       "description": "Email test server for development.",
+      "section": [
+        "Libraries",
+        "Email"
+      ]
+    },
+    {
+      "key": "https://github.com/zerobounce/zerobounce-rust-api",
+      "name": "zerobounce/zerobounce-rust-api",
+      "url": "https://github.com/zerobounce/zerobounce-rust-api",
+      "description": "[zero-bounce] - Client for the ZeroBounce email validation, scoring and email finder API",
       "section": [
         "Libraries",
         "Email"
@@ -19042,6 +19150,16 @@
       "name": "edezhic/prest",
       "url": "https://github.com/edezhic/prest",
       "description": "[prest] - Progressive RESTful framework aimed to simplify fullstack development",
+      "section": [
+        "Libraries",
+        "Web programming"
+      ]
+    },
+    {
+      "key": "https://github.com/endoze/axum-frontend",
+      "name": "endoze/axum-frontend",
+      "url": "https://github.com/endoze/axum-frontend",
+      "description": "[axum-frontend] - Serve a Vite frontend from axum: embed the built SPA in the binary, serve it from a directory, or reverse-proxy the dev server",
       "section": [
         "Libraries",
         "Web programming"

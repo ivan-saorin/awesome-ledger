@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"bf098b42413f52bad423ce2574a3fb2bee44356925aa42b49a73be207118d71d\"",
+  "etag": "W/\"591be64bd9192cff527e81b9e99a2c3e6f744b520620ccbe79d551b3ebd9da05\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -148,16 +148,6 @@
       "name": "Openhook",
       "url": "https://github.com/openhook-dev/openhook-inbox",
       "description": "Open-source webhook inbox for capturing callbacks and inspecting request headers and bodies through a browser, REST API, or MCP.",
-      "section": [
-        "Software",
-        "API Testing"
-      ]
-    },
-    {
-      "key": "https://spiderhash.io",
-      "name": "Spiderhash",
-      "url": "https://spiderhash.io/",
-      "description": "Webhook debugging and request inspection tool for testing callback payloads, headers, and delivery behavior.",
       "section": [
         "Software",
         "API Testing"
@@ -1274,6 +1264,16 @@
       ]
     },
     {
+      "key": "https://twd.dev",
+      "name": "TWD",
+      "url": "https://twd.dev",
+      "description": "Open-source (MIT) in-browser test runner that runs frontend tests inside your real dev app, with a live sidebar and built-in API mocking. Works with React, Vue, Angular, Solid and more, and a CLI runs the same tests headlessly in CI.",
+      "section": [
+        "Software",
+        "UI & End-to-End Testing"
+      ]
+    },
+    {
       "key": "https://github.com/xseman/coverage",
       "name": "coverage",
       "url": "https://github.com/xseman/coverage",
@@ -2372,6 +2372,15 @@
       "name": "FrontRow",
       "url": "https://github.com/majdukovic/frontrow",
       "description": "Open source React Native mobile app built as a hands on training surface for QA automation. Cross platform testIDs work across Maestro, Appium, Espresso and XCUITest, and a deep QA Debug Menu lets trainees force the failure modes that actually bite in production (4xx, 5xx, timeouts, offline, denied permissions, declined IAP, expired tokens) without flaky backends.",
+      "section": [
+        "Training (Includes developer training for automation testers)"
+      ]
+    },
+    {
+      "key": "https://qa-ace.com/en",
+      "name": "QA-ace",
+      "url": "https://qa-ace.com/en",
+      "description": "Free glossary covering multiple ISTQB certifications, certification guides, and an interactive exam simulator.",
       "section": [
         "Training (Includes developer training for automation testers)"
       ]

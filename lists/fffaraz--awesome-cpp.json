@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"7520108f1769190610f930e3f75d4e798b9ae972bde94583f716c2b867007c37\"",
+  "etag": "W/\"9169c81c2f118c01c1e5c388989b55550c2b4cbf4274c0dc4349f65b229fb488\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -6227,6 +6227,15 @@
       "name": "ONNX runtime",
       "url": "https://github.com/microsoft/onnxruntime",
       "description": "C and C++ library for training and inference ONNX models. ONNX is a standard that AI models can be converted into, regardless of the library they are trained with. [MIT] website",
+      "section": [
+        "Machine Learning"
+      ]
+    },
+    {
+      "key": "https://github.com/Artelnics/opennn",
+      "name": "OpenNN",
+      "url": "https://github.com/Artelnics/opennn",
+      "description": "High-performance C++20 neural network library with dense, CNN, LSTM and Transformer models and CPU/CUDA execution. [AGPL-3.0-only/Commercial] website",
       "section": [
         "Machine Learning"
       ]
