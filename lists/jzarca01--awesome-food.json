@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"906261f856f4ddc2b94ee1ec776922729cc6bc60434b4633611bec99f6ece87f\"",
+  "etag": "W/\"88e75e59010eea3ed8cb97831d9bb50cb77e23f2b155ec607d816aed8d8dc905\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -593,6 +593,15 @@
       "name": "TableJourney",
       "url": "https://tablejourney.com/agents/",
       "description": "Free REST API and remote MCP server with verified restaurants, markets and street food in 206 cities, each with provenance (source URL, date checked, open status) and opening hours, plus food festival dates. No key needed.",
+      "section": [
+        "API for Food services"
+      ]
+    },
+    {
+      "key": "https://restosignals.com/docs",
+      "name": "RestoSignals",
+      "url": "https://restosignals.com/docs",
+      "description": "REST API and remote MCP server for US restaurants and bars 1-6 months before they open, built from public liquor-license, food-permit and business filings and scored 0-100, plus a liquor-license lookup. Free tier.",
       "section": [
         "API for Food services"
       ]

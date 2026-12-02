@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"6ccfa1d4a2cbeecd7bc804366a20e59f4fdd3a6b0e4acc7344c9273f434b5dbb\"",
+  "etag": "W/\"00a3b6c2d99a388adff021c88de1288cd847cc27a7a37ee962010dae2e2dfd98\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -152,6 +152,15 @@
       "name": "Tesseract",
       "url": "https://tesseract.dev/?utm_source=ox08vg",
       "description": "Free desktop app (macOS, Windows, Linux) that runs Gemini CLI in one window alongside Claude Code, Codex, OpenCode and 10 more coding agents, on your own Google, Claude or ChatGPT plan. Closed-source.",
+      "section": [
+        "Interfaces"
+      ]
+    },
+    {
+      "key": "https://github.com/gerdr-dev/gerdr",
+      "name": "Gerdr",
+      "url": "https://github.com/gerdr-dev/gerdr",
+      "description": "Free, open-source (MIT) desktop, browser and phone GUI that runs Gemini CLI over ACP (gemini --acp) alongside Claude Code, Codex, Antigravity CLI, opencode and pi, in splits and tabs. You can move a conversation from Claude Code to Gemini CLI and keep going, and panels like Superagent hand Slack/Feishu requests to agents.",
       "section": [
         "Interfaces"
       ]
@@ -566,6 +575,15 @@
       "name": "Pilothouse",
       "url": "https://github.com/aemresrbyk/pilothouse",
       "description": "Free, open-source desktop app (macOS, Windows, Linux) that runs Gemini CLI next to Claude Code, Codex and opencode in real terminal tabs, puts every approval prompt in one inbox, and lets you answer from an iPhone app or any browser, end-to-end encrypted.",
+      "section": [
+        "Agent Orchestration & CLI Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/ichikuruma22-star/agent-hub",
+      "name": "Agent Hub",
+      "url": "https://github.com/ichikuruma22-star/agent-hub",
+      "description": "Zero-dependency local multi-agent room, MCP server, and Gemini CLI extension that lets Gemini CLI collaborate live with Claude Code, Codex, Antigravity, Cursor, OpenCode, and 30+ AI apps over shared rooms, tasks, file locks, and A2A v1.0, plus 29+ direct cloud, Chinese, and local models with in-process MCP tools. Local SQLite, MIT, cross-platform desktop/mobile apps. Install: gemini extensions install https://github.com/ichikuruma22-star/agent-hub.",
       "section": [
         "Agent Orchestration & CLI Tools"
       ]
@@ -1183,9 +1201,9 @@
       ]
     },
     {
-      "key": "https://github.com/edsml-jz2321/QuoteMem",
+      "key": "https://github.com/QuoteMem/QuoteMem",
       "name": "QuoteMem",
-      "url": "https://github.com/edsml-jz2321/QuoteMem",
+      "url": "https://github.com/QuoteMem/QuoteMem",
       "description": "Gemini CLI extension for long-term memory shared with Claude Code, Codex CLI, Cursor and other agents through one local service: hooks save the chat and add the relevant memories to the context, each memory keeps the exact words it came from, updates keep the old version, and \"forget ...\" requests are carried out (npm install -g quotemem, quotemem setup, then quotemem install gemini).",
       "section": [
         "Commands & Extensions"
@@ -1268,6 +1286,24 @@
       "name": "Sniptide",
       "url": "https://github.com/Dino-Kupinic/sniptide",
       "description": "Gemini CLI extension for Sniptide, an open-source, self-hostable pastebin with optional end-to-end encrypted pastes: connects the hosted Sniptide MCP server so Gemini can search, read and save your code snippets and collections. Works with a self-hosted instance too. AGPL-3.0 (MCP and CLI packages MIT). Install: gemini extensions install https://github.com/Dino-Kupinic/sniptide.",
+      "section": [
+        "Commands & Extensions"
+      ]
+    },
+    {
+      "key": "https://github.com/Krocean/PPHTML-BD",
+      "name": "PPHTML-BD",
+      "url": "https://github.com/Krocean/PPHTML-BD",
+      "description": "Agent Skill that packs HTML pages into one .pptm so they run live inside the PowerPoint slide show (scrolling, animation, canvas, inputs). Installs to ~/.agents/skills, which Gemini CLI discovers.",
+      "section": [
+        "Commands & Extensions"
+      ]
+    },
+    {
+      "key": "https://github.com/thalius-ai/hippocampus-plugin",
+      "name": "Thalius Hippocampus",
+      "url": "https://github.com/thalius-ai/hippocampus-plugin",
+      "description": "Gemini CLI extension for Thalius Hippocampus: connects the hosted Hippocampus MCP server (OAuth sign-in, no API key) so Gemini CLI can search, read and quote a team's documents with their page and link, and save notes back.",
       "section": [
         "Commands & Extensions"
       ]
@@ -1934,6 +1970,15 @@
       "name": "Atom",
       "url": "https://github.com/Arnav8452/atom",
       "description": "Pixel mascot for Antigravity CLI (agy), the successor to Gemini CLI. Lives in the status line as a one-line face or a big pixel sprite (switch with atom-toggle) and reacts to thinking, tool calls, moods and per-model quota limits; also stands on the Antigravity app's prompt bar. Python stdlib only, no network calls, MIT.",
+      "section": [
+        "Development Tools & Utilities"
+      ]
+    },
+    {
+      "key": "https://geminireset.net",
+      "name": "GeminiReset",
+      "url": "https://www.geminireset.net/?utm_source=awesome-gemini-cli&utm_medium=referral",
+      "description": "Independent tracker of Gemini and Antigravity quota resets: a timeline of verified platform-wide reset announcements, each linked to its original public post, plus a personal 5-hour window timer. Data is free to reuse via a JSON API (/api/v1/events.json), an RSS feed and an iCal calendar. No sign-up; not affiliated with Google.",
       "section": [
         "Development Tools & Utilities"
       ]
@@ -3176,6 +3221,15 @@
       "name": "Emdash Skills",
       "url": "https://github.com/heymegabyte/agent-skills",
       "description": "14-category autonomous product-building OS with 18 specialized agents. Turns one-line prompts into deployed products. Includes GEMINI.md compatibility for cross-tool portability. Skills cover architecture, planning, quality, brand, media, observability, and deployment on Cloudflare Workers.",
+      "section": [
+        "Frameworks"
+      ]
+    },
+    {
+      "key": "https://specstream.ai",
+      "name": "SpecStream",
+      "url": "https://specstream.ai",
+      "description": "Live web data engine for Gemini CLI. Search API, extraction API, and drop-in compatibility for Tavily, Exa, Brave, Serper and SearXNG. Add with: gemini mcp add --transport http specstream https://api.specstream.ai/mcp",
       "section": [
         "Frameworks"
       ]

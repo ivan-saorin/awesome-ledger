@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"3aa97cad8dca1af80e4f46bd22cc9de1c35e002eea5bf34588096ea2d59a01f4\"",
+  "etag": "W/\"145ded155ce33e47128d89c990bffb2c464f899667ee7c896f4deda3e399bcc7\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -4641,6 +4641,15 @@
       ]
     },
     {
+      "key": "https://github.com/fru-dev3/glyph",
+      "name": "glyph",
+      "url": "https://github.com/fru-dev3/glyph",
+      "description": "Wraps claude, codex, agy and other AI coding agent CLIs so every session is named with a label, the project, the agent, the machine and the start time, and the same name goes on the terminal title and tmux window.",
+      "section": [
+        "Plugins"
+      ]
+    },
+    {
       "key": "https://github.com/bbenne10/goenv",
       "name": "goenv (bbenne10)",
       "url": "https://github.com/bbenne10/goenv",
@@ -9231,6 +9240,15 @@
       ]
     },
     {
+      "key": "https://github.com/ProDevs-Kol/zsh-talk2term",
+      "name": "talk2term",
+      "url": "https://github.com/ProDevs-Kol/zsh-talk2term",
+      "description": "Use plain English in your terminal — and let AI convert it to safe, executable shell commands.",
+      "section": [
+        "Plugins"
+      ]
+    },
+    {
       "key": "https://github.com/knid/tasko",
       "name": "tasko",
       "url": "https://github.com/knid/tasko",
@@ -12264,6 +12282,15 @@
       ]
     },
     {
+      "key": "https://github.com/tanaydin/zsh-help-complete",
+      "name": "help-complete",
+      "url": "https://github.com/tanaydin/zsh-help-complete",
+      "description": "Completes options for commands that have no ZSH completion of their own by parsing their --help output, with a timeout, a denylist and a cache.",
+      "section": [
+        "Completions"
+      ]
+    },
+    {
       "key": "https://github.com/belegaps/omz-hledger-plugin",
       "name": "hledger",
       "url": "https://github.com/belegaps/omz-hledger-plugin",
@@ -13681,6 +13708,15 @@
       "name": "alesrosina",
       "url": "https://github.com/alesrosina/oh-my-zsh-alesrosina-theme",
       "description": "Includes decorators for git information, current directory and the last command's return status.",
+      "section": [
+        "Themes"
+      ]
+    },
+    {
+      "key": "https://github.com/ljgonzalez1/alev-zsh",
+      "name": "alev",
+      "url": "https://github.com/ljgonzalez1/alev-zsh",
+      "description": "Based on alepimentel's ale theme. Includes decorators for user@hostname, current directory, git information, last command exit code, status indicators for root and ssh connection, and active virtual environments.",
       "section": [
         "Themes"
       ]
@@ -17371,15 +17407,6 @@
       "name": "jnooree",
       "url": "https://github.com/jnooree/jnooree-zsh-theme",
       "description": "Minimalist theme with colors adapted from the robbyrussell theme. Includes decorators for git status, whether running as non-default user and current working directory.",
-      "section": [
-        "Themes"
-      ]
-    },
-    {
-      "key": "https://github.com/joje6/joje.zsh-theme",
-      "name": "joje",
-      "url": "https://github.com/joje6/joje.zsh-theme",
-      "description": "Includes decorators for git status and current directory.",
       "section": [
         "Themes"
       ]
@@ -21466,6 +21493,15 @@
       "name": "starboy",
       "url": "https://github.com/prdpx7/Starboy",
       "description": "A simple theme.",
+      "section": [
+        "Themes"
+      ]
+    },
+    {
+      "key": "https://github.com/hong4rc/starchip",
+      "name": "starchip",
+      "url": "https://github.com/hong4rc/starchip",
+      "description": "Written in Rust. Fast- it shows at once and never makes you wait for git: the directory and branch draw in about 2 ms, and the git status and tool versions fill in a moment later from a background process. A theme is a short file, and your own config only lists what you change.",
       "section": [
         "Themes"
       ]

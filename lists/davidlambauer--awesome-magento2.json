@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"db44b019a8d7f5cc83a8202c8b9582085a9a48f002645c448f1d237a79b3340a\"",
+  "etag": "W/\"96dde6d9faceb94b5583909f05d16753d57f9848eafc83403b605fe036000097\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -319,6 +319,15 @@
       ]
     },
     {
+      "key": "https://github.com/graycoreio/magento2-devcontainer",
+      "name": "magento2-devcontainer",
+      "url": "https://github.com/graycoreio/magento2-devcontainer",
+      "description": "🫡 - Devcontainer for Magento 2 development.",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
       "key": "https://github.com/magespecialist/mage-chrome-toolbar",
       "name": "Mage Chrome Toolbar",
       "url": "https://github.com/magespecialist/mage-chrome-toolbar",
@@ -476,6 +485,26 @@
       "name": "Magento Cache Clean",
       "url": "https://github.com/mage2tv/magento-cache-clean",
       "description": "🔥 - A faster drop-in replacement for bin/magento cache:clean with file watcher by Vinai Kopp.",
+      "section": [
+        "Open Source Extensions",
+        "Development Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/olegkoval/magento2-regenerate_url_rewrites",
+      "name": "magento2-regenerate_url_rewrites",
+      "url": "https://github.com/olegkoval/magento2-regenerate_url_rewrites",
+      "description": "🫡 - Console command to regenerate the URL rewrites of products and categories.",
+      "section": [
+        "Open Source Extensions",
+        "Development Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/elgentos/magento2-regenerate-catalog-urls",
+      "name": "magento2-regenerate-catalog-urls",
+      "url": "https://github.com/elgentos/magento2-regenerate-catalog-urls",
+      "description": "🫡 - Console commands to regenerate product and category URL rewrites and category URL paths.",
       "section": [
         "Open Source Extensions",
         "Development Utilities"
@@ -642,6 +671,16 @@
       ]
     },
     {
+      "key": "https://github.com/magebitcom/magento2-mcp-module",
+      "name": "Magento 2 MCP Module",
+      "url": "https://github.com/magebitcom/magento2-mcp-module",
+      "description": "Extensible MCP server module that lets MCP-compatible AI agents work with a store.",
+      "section": [
+        "Open Source Extensions",
+        "Development Utilities"
+      ]
+    },
+    {
       "key": "https://model-generator.com",
       "name": "Magento 2 Model Generator / CRUD Generator",
       "url": "https://www.model-generator.com/",
@@ -726,6 +765,16 @@
       "name": "tr_TR",
       "url": "https://github.com/hidonet/magento2-language-tr_tr",
       "description": "🫡 - Turkish Language Package.",
+      "section": [
+        "Open Source Extensions",
+        "Localization"
+      ]
+    },
+    {
+      "key": "https://github.com/mageme/module-eu-withdrawal",
+      "name": "module-eu-withdrawal",
+      "url": "https://github.com/mageme/module-eu-withdrawal",
+      "description": "🫡 - EU withdrawal button (Widerrufsbutton) required by Directive (EU) 2023/2673, with audit trail and confirmation receipt. Hyvä-compatible.",
       "section": [
         "Open Source Extensions",
         "Localization"
@@ -1012,6 +1061,26 @@
       ]
     },
     {
+      "key": "https://github.com/angeo-dev/module-llms-txt",
+      "name": "Angeo LLMs.txt",
+      "url": "https://github.com/angeo-dev/module-llms-txt",
+      "description": "Generates llms.txt, llms-full.txt and JSONL files so AI crawlers can read the catalog.",
+      "section": [
+        "Open Source Extensions",
+        "CMS"
+      ]
+    },
+    {
+      "key": "https://github.com/CoullWorks/magento2-catalog-infinite-scroll",
+      "name": "magento2-catalog-infinite-scroll",
+      "url": "https://github.com/CoullWorks/magento2-catalog-infinite-scroll",
+      "description": "AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.",
+      "section": [
+        "Open Source Extensions",
+        "CMS"
+      ]
+    },
+    {
       "key": "https://github.com/magepal/magento2-google-tag-manager",
       "name": "Google Tag Manager",
       "url": "https://github.com/magepal/magento2-google-tag-manager",
@@ -1046,6 +1115,46 @@
       "name": "module-blog",
       "url": "https://github.com/mage-os-lab/module-blog",
       "description": "🫡 - Blog module for Mage-OS / Magento 2 with posts, categories, tags, authors, scheduled publishing, SEO, RSS, sitemap, 6 widgets, and a full GraphQL API. Luma + Hyvä.",
+      "section": [
+        "Open Source Extensions",
+        "Marketing"
+      ]
+    },
+    {
+      "key": "https://github.com/mage-os/module-rma",
+      "name": "Mage-OS RMA",
+      "url": "https://github.com/mage-os/module-rma",
+      "description": "🫡 - Return Merchandise Authorization (RMA) for Mage-OS and Magento Open Source.",
+      "section": [
+        "Open Source Extensions",
+        "Marketing"
+      ]
+    },
+    {
+      "key": "https://github.com/run-as-root/ACP-for-Magento-2",
+      "name": "ACP-for-Magento-2",
+      "url": "https://github.com/run-as-root/ACP-for-Magento-2",
+      "description": "Agentic Commerce Protocol integration, with a product feed for AI shopping agents.",
+      "section": [
+        "Open Source Extensions",
+        "Marketing"
+      ]
+    },
+    {
+      "key": "https://github.com/mage-os/module-shopping-feed",
+      "name": "Mage-OS Shopping Feed",
+      "url": "https://github.com/mage-os/module-shopping-feed",
+      "description": "Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling.",
+      "section": [
+        "Open Source Extensions",
+        "Marketing"
+      ]
+    },
+    {
+      "key": "https://github.com/mageplaza/magento-2-smtp",
+      "name": "Mageplaza SMTP",
+      "url": "https://github.com/mageplaza/magento-2-smtp",
+      "description": "Send transactional emails through a custom SMTP server, with an email log.",
       "section": [
         "Open Source Extensions",
         "Marketing"
@@ -1212,6 +1321,36 @@
       ]
     },
     {
+      "key": "https://github.com/LBannenberg/magento2-composer-dashboard",
+      "name": "magento2-composer-dashboard",
+      "url": "https://github.com/LBannenberg/magento2-composer-dashboard",
+      "description": "Admin dashboard showing installed Composer packages and available updates.",
+      "section": [
+        "Open Source Extensions",
+        "Adminhtml / Backend"
+      ]
+    },
+    {
+      "key": "https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync",
+      "name": "EU Tax Rate Sync",
+      "url": "https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync",
+      "description": "Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.",
+      "section": [
+        "Open Source Extensions",
+        "Adminhtml / Backend"
+      ]
+    },
+    {
+      "key": "https://github.com/mago-assistant/mago",
+      "name": "Mago",
+      "url": "https://github.com/mago-assistant/mago",
+      "description": "AI admin assistant that answers questions about the store and changes settings after confirmation.",
+      "section": [
+        "Open Source Extensions",
+        "Adminhtml / Backend"
+      ]
+    },
+    {
       "key": "https://github.com/shkoliar/magento-grid-colors",
       "name": "shkoliar/magento-grid-colors",
       "url": "https://github.com/shkoliar/magento-grid-colors",
@@ -1249,6 +1388,16 @@
       "section": [
         "Open Source Extensions",
         "Adminhtml / Backend"
+      ]
+    },
+    {
+      "key": "https://github.com/SamJUK/m2-meta-security-patches",
+      "name": "m2-meta-security-patches",
+      "url": "https://github.com/SamJUK/m2-meta-security-patches",
+      "description": "Composer meta-package that applies the critical and isolated security patches Adobe releases.",
+      "section": [
+        "Open Source Extensions",
+        "Security"
       ]
     },
     {
@@ -1292,10 +1441,40 @@
       ]
     },
     {
+      "key": "https://github.com/magenx/Magento-nginx-config",
+      "name": "Magento-nginx-config",
+      "url": "https://github.com/magenx/Magento-nginx-config",
+      "description": "🔥 - Optimised Nginx configuration for Magento 2.",
+      "section": [
+        "Open Source Extensions",
+        "Infrastructure"
+      ]
+    },
+    {
       "key": "https://github.com/Ethan3600/magento2-CronjobManager",
       "name": "Ethan3600/magento2-CronjobManager",
       "url": "https://github.com/Ethan3600/magento2-CronjobManager",
       "description": "🔥 - Cron Job Manager for Magento 2.",
+      "section": [
+        "Open Source Extensions",
+        "Infrastructure"
+      ]
+    },
+    {
+      "key": "https://github.com/magento/inventory",
+      "name": "Magento Inventory (MSI)",
+      "url": "https://github.com/magento/inventory",
+      "description": "🫡 - Source of the Multi-Source Inventory modules.",
+      "section": [
+        "Open Source Extensions",
+        "Infrastructure"
+      ]
+    },
+    {
+      "key": "https://github.com/yireo/Yireo_Webp2",
+      "name": "Yireo_Webp2",
+      "url": "https://github.com/yireo/Yireo_Webp2",
+      "description": "🫡 - Adds WebP image support to Magento 2.",
       "section": [
         "Open Source Extensions",
         "Infrastructure"
@@ -1362,6 +1541,16 @@
       ]
     },
     {
+      "key": "https://github.com/ddtcorex/govard",
+      "name": "Govard",
+      "url": "https://github.com/ddtcorex/govard",
+      "description": "Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.",
+      "section": [
+        "Open Source Extensions",
+        "Infrastructure"
+      ]
+    },
+    {
       "key": "https://magicento.com",
       "name": "Magicento",
       "url": "http://magicento.com/",
@@ -1406,6 +1595,16 @@
       "name": "magento2-default-theme-csp",
       "url": "https://github.com/hyva-themes/magento2-default-theme-csp",
       "description": "A strict CSP compatible Magento theme built with Tailwind and Alpine.js",
+      "section": [
+        "Open Source Extensions",
+        "Progressive Web Application"
+      ]
+    },
+    {
+      "key": "https://github.com/scandiweb/satoshi-hyva",
+      "name": "Satoshi for Hyvä",
+      "url": "https://github.com/scandiweb/satoshi-hyva",
+      "description": "Open-source storefront theme built on top of Hyvä.",
       "section": [
         "Open Source Extensions",
         "Progressive Web Application"
@@ -1815,6 +2014,15 @@
       ]
     },
     {
+      "key": "https://github.com/mage-os/mageos-magento2",
+      "name": "Mage-OS",
+      "url": "https://github.com/mage-os/mageos-magento2",
+      "description": "🫡 - Independent, community-driven distribution of Magento Open Source.",
+      "section": [
+        "Platforms"
+      ]
+    },
+    {
       "key": "https://github.com/magento/magento2",
       "name": "Magento GitHub Repository",
       "url": "https://github.com/magento/magento2",
@@ -2049,15 +2257,6 @@
       ]
     },
     {
-      "key": "https://abovethefray.com",
-      "name": "Noah Oken-Berg",
-      "url": "https://www.abovethefray.com",
-      "description": "Chair of the Magento Association Board of Directors; CEO of Above The Fray; focused on community governance and sustainable ecosystem growth.",
-      "section": [
-        "Influencing People"
-      ]
-    },
-    {
       "key": "https://github.com/ziadoz/awesome-php",
       "name": "Awesome PHP",
       "url": "https://github.com/ziadoz/awesome-php",
@@ -2071,6 +2270,15 @@
       "name": "Mageres",
       "url": "https://github.com/aleron75/mageres",
       "description": "Alessandro Ronchi's list of resources for Magento 1 and Magento 2.",
+      "section": [
+        "Other Magento 2 related Awesome Lists"
+      ]
+    },
+    {
+      "key": "https://github.com/MagePsycho/awesome-magento-ai",
+      "name": "Awesome Magento AI",
+      "url": "https://github.com/MagePsycho/awesome-magento-ai",
+      "description": "A curated list of AI tools for Magento 2, Adobe Commerce and Mage-OS.",
       "section": [
         "Other Magento 2 related Awesome Lists"
       ]

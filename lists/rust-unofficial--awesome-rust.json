@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"925ac354eef56e053bcef76d84035c71a698c1759457f9c9d2bde33c46faf767\"",
+  "etag": "W/\"426ee31c6d44f833b9da54898444228e51de146153309db66bd59f19d2d07f4a\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -4630,6 +4630,16 @@
       "name": "endoze/nysm",
       "url": "https://github.com/endoze/nysm",
       "description": "[nysm] - Command line tool for managing secrets in AWS Secrets Manager, Google Cloud Secret Manager, Doppler, and GitHub Actions, editing them in your editor as JSON, YAML, or plain text",
+      "section": [
+        "Applications",
+        "Security tools"
+      ]
+    },
+    {
+      "key": "https://github.com/endoze/street-cred",
+      "name": "endoze/street-cred",
+      "url": "https://github.com/endoze/street-cred",
+      "description": "[street-cred] - Command line tool and library for managing encrypted secrets files for your applications",
       "section": [
         "Applications",
         "Security tools"
@@ -19166,6 +19176,16 @@
       ]
     },
     {
+      "key": "https://github.com/endoze/axum-rails-cookie",
+      "name": "endoze/axum-rails-cookie",
+      "url": "https://github.com/endoze/axum-rails-cookie",
+      "description": "[axum-rails-cookie] - Extract and decrypt Rails session cookies in axum apps",
+      "section": [
+        "Libraries",
+        "Web programming"
+      ]
+    },
+    {
       "key": "https://github.com/Goldziher/spikard",
       "name": "Goldziher/spikard",
       "url": "https://github.com/Goldziher/spikard",
@@ -19206,9 +19226,9 @@
       ]
     },
     {
-      "key": "https://git.sr.ht/~pyrossh/rust-embed",
+      "key": "https://pyrossh.dev/repos/rust-embed",
       "name": "pyrossh/rust-embed",
-      "url": "https://git.sr.ht/~pyrossh/rust-embed",
+      "url": "https://pyrossh.dev/repos/rust-embed",
       "description": "[rust-embed] - A macro to embed static assets into the rust binary",
       "section": [
         "Libraries",
