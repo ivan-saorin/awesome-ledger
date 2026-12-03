@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"b8d4d967bdbe4cf680bc16d96cad20e5e2f8f8f8ac68034fb07d11d805d875ca\"",
+  "etag": "W/\"812848bffe25d92de04f9827a98d6df18c458ab4270c33a05ab3ed4444f0d2b8\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -852,6 +852,17 @@
       "name": "Croquis",
       "url": "https://github.com/julian-city/croquis",
       "description": "An open-source R package and Shiny web application for transit sketch planning and GTFS production and editing. Users can upload an existing GTFS file or rapidly create one from scratch on an interactive map interface.",
+      "section": [
+        "Producing Data",
+        "GTFS",
+        "GTFS Data Collection and Maintenance Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/plan4better/goat",
+      "name": "GOAT",
+      "url": "https://github.com/plan4better/goat",
+      "description": "Open-source WebGIS that computes public transport quality classes (ÖV-Güteklassen), transit catchment areas and other accessibility indicators from GTFS, alongside walking and cycling accessibility. It also has a GTFS data explorer, for viewing feed statistics and editing GTFS data for transport planning. Hosted version at goat.plan4better.de.",
       "section": [
         "Producing Data",
         "GTFS",
@@ -3132,6 +3143,17 @@
       ]
     },
     {
+      "key": "https://dovebus.it",
+      "name": "DoveBus",
+      "url": "https://dovebus.it",
+      "description": "Realtime map of every Autolinee Toscane bus in Tuscany, Italy, built on Regione Toscana's GTFS and GTFS-Realtime feeds. Shows each trip's delay and how old each position is. Open-source (AGPL-3.0) on GitHub, including the API behind the map.",
+      "section": [
+        "Using Data",
+        "Consumer Apps",
+        "Web Apps (open source)"
+      ]
+    },
+    {
       "key": "https://transitscreen.com",
       "name": "TransitScreen",
       "url": "http://transitscreen.com/",
@@ -3268,6 +3290,17 @@
       "name": "haltestelle.net",
       "url": "https://haltestelle.net",
       "description": "Live departure boards for every stop in Germany's VRR and VRS transit networks (Rhine-Ruhr / Rhine-Sieg, NRW), powered by the TRIAS realtime interface. Also shows live vehicle positions along each line and real-time elevator/escalator status — runs entirely in the browser, no app needed.",
+      "section": [
+        "Using Data",
+        "Consumer Apps",
+        "Web Apps (closed source)"
+      ]
+    },
+    {
+      "key": "https://punkto.sk",
+      "name": "Punkto",
+      "url": "https://punkto.sk/",
+      "description": "Timetables and journey planner for public transport in Slovakia: city transit in 51 towns, ŽSR trains and regional buses, with departure boards for every stop and station, direct connections between towns and fares. Web app and iOS app.",
       "section": [
         "Using Data",
         "Consumer Apps",
@@ -3579,6 +3612,16 @@
       "name": "KPublicTransport",
       "url": "https://invent.kde.org/libraries/kpublictransport",
       "description": "A C++ library for accessing realtime public transport data and for performing public transport journey queries.",
+      "section": [
+        "Using Data",
+        "SDKs"
+      ]
+    },
+    {
+      "key": "https://github.com/ghcpuman902/tfl-ts",
+      "name": "tfl-ts",
+      "url": "https://github.com/ghcpuman902/tfl-ts",
+      "description": "Typed TypeScript client for the Transport for London (TfL) Unified API, with zero runtime dependencies, offline station sequences and a CLI.",
       "section": [
         "Using Data",
         "SDKs"
@@ -4879,6 +4922,17 @@
         "Resources",
         "Research and Commentary",
         "Community-maintained lists"
+      ]
+    },
+    {
+      "key": "https://awesome.napcore.eu",
+      "name": "Awesome NAPCORE Tools",
+      "url": "https://awesome.napcore.eu/",
+      "description": "Curated tools for European mobility data standards (DATEX II, NeTEx, SIRI, Transmodel, mobilityDCAT-AP), maintained by NAPCORE for National Access Points. Overlaps this list for NeTEx, SIRI and GTFS tools such as MOTIS, Transitous and OpenTripPlanner.",
+      "section": [
+        "Resources",
+        "Research and Commentary",
+        "Related lists"
       ]
     },
     {

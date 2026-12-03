@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"9de06fab64aff0ede18b0ee7e9be6a035e64098364865dff34a1945fce21f846\"",
+  "etag": "W/\"a961bd32aa39666987831909ef2553575110950f42ad931e233da1dcb4d27e46\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -518,6 +518,16 @@
       "name": "100x Engineer Skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "description": "Skill and CLI that makes a coding agent state formal properties before building, checks them, and records second-model review evidence before the work can be called done.",
+      "section": [
+        "Software",
+        "AI & LLM Testing"
+      ]
+    },
+    {
+      "key": "https://github.com/stepan4002/plumbcheck",
+      "name": "PlumbCheck",
+      "url": "https://github.com/stepan4002/plumbcheck",
+      "description": "Open-source unit tests for AI agents' tool calls: replays tool responses from fixtures, fails on forbidden or unapproved calls, adds prompt-injection variants, and reports as JUnit/HTML in CI (JS, Python, MCP, GitHub Action).",
       "section": [
         "Software",
         "AI & LLM Testing"
@@ -1848,16 +1858,6 @@
       "name": "RatedWithAI",
       "url": "https://ratedwithai.com",
       "description": "AI-powered website accessibility scanner that checks for ADA and WCAG 2.2 compliance with instant actionable audits.",
-      "section": [
-        "Software",
-        "Accessibility & Usability Testing"
-      ]
-    },
-    {
-      "key": "https://sitepunchlist.com",
-      "name": "Site Punchlist",
-      "url": "https://sitepunchlist.com",
-      "description": "Crawls a whole site with axe-core and groups repeated findings by the shared component causing them, so one fix covers every page it appears on. Publishes which WCAG 2.2 criteria automation can and cannot reach. Free five-page scan, no account.",
       "section": [
         "Software",
         "Accessibility & Usability Testing"

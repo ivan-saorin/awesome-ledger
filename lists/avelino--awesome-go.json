@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"02bb7c6e9645b14838974f653a46c6ea1439e6f1bbe55417d5e3c8bfdd87b59b\"",
+  "etag": "W/\"73261f9fcd329b159ede1fdb452ebf58824fe9d18d38e99540ef7a9f7567ae9e\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -9027,15 +9027,6 @@
       ]
     },
     {
-      "key": "https://github.com/xtaci/gonet",
-      "name": "gonet",
-      "url": "https://github.com/xtaci/gonet",
-      "description": "Game server skeleton implemented with golang.",
-      "section": [
-        "Game Development"
-      ]
-    },
-    {
       "key": "https://github.com/xiaonanln/goworld",
       "name": "goworld",
       "url": "https://github.com/xiaonanln/goworld",
@@ -9049,6 +9040,15 @@
       "name": "grid",
       "url": "https://github.com/s0rg/grid",
       "description": "Generic 2D grid with ray-casting, shadow-casting and path finding.",
+      "section": [
+        "Game Development"
+      ]
+    },
+    {
+      "key": "https://github.com/gravitton/hexagon",
+      "name": "hexagon",
+      "url": "https://github.com/gravitton/hexagon",
+      "description": "Hexagonal grid math: coordinates, ranges, lines and field of view.",
       "section": [
         "Game Development"
       ]
@@ -27600,6 +27600,16 @@
       "name": "nes",
       "url": "https://github.com/fogleman/nes",
       "description": "Nintendo Entertainment System (NES) emulator written in Go.",
+      "section": [
+        "Software Packages",
+        "Other Software"
+      ]
+    },
+    {
+      "key": "https://github.com/heymaikol/network-doctor",
+      "name": "network-doctor",
+      "url": "https://github.com/heymaikol/network-doctor",
+      "description": "Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures.",
       "section": [
         "Software Packages",
         "Other Software"

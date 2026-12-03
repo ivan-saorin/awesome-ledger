@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"01c50179efc4dcb4beb2778176e9ab909120a0e692034e089302ec358e545780\"",
+  "etag": "W/\"25b92a42d34c294efa547703200de4f12946fc50733b32785cd89bccb5562c69\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -448,6 +448,16 @@
       "name": "KBLimit",
       "url": "https://kblimit.com/",
       "description": "Free browser-local image compressor, HEIC converter (via locally bundled libheif-js WebAssembly), and binary EXIF metadata scrubber targeting exact KB limits with zero server uploads.",
+      "section": [
+        "Projects",
+        "Tools"
+      ]
+    },
+    {
+      "key": "https://free-image-compressor.web-free.site",
+      "name": "Free Image Compressor",
+      "url": "https://free-image-compressor.web-free.site/",
+      "description": "Batch image compressor and converter running client-side with jSquash WebAssembly codecs (MozJPEG, WebP, AVIF, JPEG XL, OxiPNG), with resizing and ZIP download; images are not uploaded.",
       "section": [
         "Projects",
         "Tools"

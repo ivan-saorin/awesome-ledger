@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"12c3f0f6916995ea89ae0d0567a00c628707a7e26f13b51dc650eb08299e6ebc\"",
+  "etag": "W/\"0193ae2aa76b074eaf19cf76b3a334c92667409eeaae67a0a78e486535fe0f78\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -2231,6 +2231,16 @@
       "name": "dgs-extended-formatters",
       "url": "https://github.com/setchy/dgs-extended-formatters",
       "description": "An experimental set of DGS Directives for common formatting use-cases.",
+      "section": [
+        "Implementations",
+        "Java"
+      ]
+    },
+    {
+      "key": "https://github.com/SoftInstigate/restheart",
+      "name": "RESTHeart",
+      "url": "https://github.com/SoftInstigate/restheart",
+      "description": "Java framework for backends that serves GraphQL APIs on MongoDB declared without code, with fields mapped to queries and aggregations, and runs your own services as plugins.",
       "section": [
         "Implementations",
         "Java"

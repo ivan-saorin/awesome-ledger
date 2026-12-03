@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"0db1e5743e24fdc958c8fc0b024edeab07eeb3371ed1c88b9baa1bf254e7de77\"",
+  "etag": "W/\"2e3cd60ceb190284c79186d777a2dbe3aa11374731495ce4abf25276e88789fd\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1579,15 +1579,6 @@
       ]
     },
     {
-      "key": "https://deal.readthedocs.io",
-      "name": "deal",
-      "url": "https://deal.readthedocs.io/",
-      "description": "Design by contract for Python. Write bug-free code. By adding a few decorators to your code, you get for free tests, static analysis, formal verification, and much more.",
-      "section": [
-        "Programming Languages"
-      ]
-    },
-    {
       "key": "https://github.com/dlint-py/dlint",
       "name": "Dlint",
       "url": "https://github.com/dlint-py/dlint",
@@ -2557,6 +2548,15 @@
       "description": "WebAssembly Language Tools aims to provide and improve the editing experience of WebAssembly Text Format. It also provides an out-of-the-box formatter (a.k.a. pretty printer) for WebAssembly Text Format.",
       "section": [
         "Programming Languages"
+      ]
+    },
+    {
+      "key": "https://getaiguard.dev",
+      "name": "AI Guard",
+      "url": "https://getaiguard.dev",
+      "description": "ESLint plugin and CLI for problems common in AI-generated JavaScript and TypeScript, such as floating promises, empty catch blocks, hardcoded secrets, SQL built from strings, routes without auth middleware, placeholder implementations and tests that cannot fail. Also reports changes that weaken checks, such as skipped tests or lowered coverage, and outputs SARIF for GitHub Code Scanning. Rules also run in Oxlint.",
+      "section": [
+        "Multiple languages"
       ]
     },
     {
@@ -4049,15 +4049,6 @@
       "name": "cookstyle",
       "url": "https://docs.chef.io/workstation/cookstyle/",
       "description": "Cookstyle is a linting tool based on the RuboCop Ruby linting tool for Chef cookbooks.",
-      "section": [
-        "Other"
-      ]
-    },
-    {
-      "key": "https://foodcritic.io",
-      "name": "foodcritic",
-      "url": "http://www.foodcritic.io",
-      "description": "A lint tool that checks Chef cookbooks for common problems.",
       "section": [
         "Other"
       ]

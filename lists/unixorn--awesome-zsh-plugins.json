@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"145ded155ce33e47128d89c990bffb2c464f899667ee7c896f4deda3e399bcc7\"",
+  "etag": "W/\"ab94878043b2499c2778d34b9003e3cca65bdfa8851daa91f48611e325b81376\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -208,6 +208,16 @@
       "name": "KronuZSH",
       "url": "https://github.com/Kronuz/KronuZSH",
       "description": "An opinionated, complete ZSH configuration—not a plugin intended to be sourced into an existing framework. It installs the standard ZSH runcoms and owns the shell options, history, completion, keybindings, plugins, and prompt they load.",
+      "section": [
+        "Setups",
+        "Raw ZSH"
+      ]
+    },
+    {
+      "key": "https://github.com/Ralpberry-Labs/zsh-productivity",
+      "name": "ZSH Productivity Guide: Aliases, Functions, Plugins, Prompt and History (with a Ready .zshrc)",
+      "url": "https://github.com/Ralpberry-Labs/zsh-productivity",
+      "description": "zsh-productivity is a practical guide to making the Z shell (ZSH) fast and pleasant, plus a ready-to-use .zshrc that starts in about 20 ms without any framework. It covers the options that matter, shared and searchable history, smart tab completion, key bindings, aliases (including ZSH-only global and suffix aliases), a set of tested shell functions, the best ZSH plugins and plugin managers, prompt choices like Starship, glob qualifiers and parameter expansion tricks, modern CLI tools (fzf, zoxide, eza, bat, atuin), and how to profile a slow shell.",
       "section": [
         "Setups",
         "Raw ZSH"
@@ -6823,6 +6833,15 @@
       "name": "ollama",
       "url": "https://github.com/plutowang/zsh-ollama-command",
       "description": "Integrates the OLLAMA AI model with fzf to provide intelligent command suggestions based on user input requirements.",
+      "section": [
+        "Plugins"
+      ]
+    },
+    {
+      "key": "https://github.com/sternenfluss/omp-zsh",
+      "name": "omp",
+      "url": "https://github.com/sternenfluss/omp-zsh",
+      "description": "command integration and session-aware Starship prompt indicator for Oh My Pi. Includes fzf pickers, inline tool approvals and a session-aware starship prompt indicator.",
       "section": [
         "Plugins"
       ]
@@ -17191,6 +17210,15 @@
       "name": "imp",
       "url": "https://github.com/igormp/Imp",
       "description": "Based on zork and optimized for dark backgrounds.",
+      "section": [
+        "Themes"
+      ]
+    },
+    {
+      "key": "https://github.com/Hardcore-lab/zsh-theme-warhammer40k",
+      "name": "Imperium",
+      "url": "https://github.com/Hardcore-lab/zsh-theme-warhammer40k",
+      "description": "Warhammer 40,000-inspired two-line ZSH theme with decorators for git status, command timing, exit-code alerts, and a compact prompt in terminal history.",
       "section": [
         "Themes"
       ]

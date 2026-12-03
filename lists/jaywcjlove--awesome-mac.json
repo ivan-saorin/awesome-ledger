@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"a6e67773132f2c2fedd85463d45aabc61f3cbd9b5f70b8b2d38c549ef66bfa14\"",
+  "etag": "W/\"3f3163092d0c2b7d4a9283f3369f9e206b7e573d3b83e629bbd057e37eb578b6\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1844,6 +1844,16 @@
       ]
     },
     {
+      "key": "https://github.com/cresohq/cresoedit",
+      "name": "CresoEdit",
+      "url": "https://github.com/cresohq/cresoedit",
+      "description": "Native GPU-rendered code editor built in Rust with integrated Git, terminal, and coding-agent chat.",
+      "section": [
+        "Developer Tools",
+        "IDEs"
+      ]
+    },
+    {
       "key": "https://decoide.org",
       "name": "Deco IDE",
       "url": "https://www.decoide.org",
@@ -2058,6 +2068,16 @@
       "name": "Nimbalyst",
       "url": "https://nimbalyst.com/",
       "description": "A visual workspace for managing AI coding sessions, tasks, and project files.",
+      "section": [
+        "Developer Tools",
+        "IDEs"
+      ]
+    },
+    {
+      "key": "https://github.com/0xTaoZ/onebrain-rooms",
+      "name": "OneBrain Rooms",
+      "url": "https://github.com/0xTaoZ/onebrain-rooms",
+      "description": "Open-source, local-first workspace for coding agents (Claude Code, Codex, Gemini) with cross-model review, shared git-tracked Markdown memory, and per-agent incremental reading on existing CLI subscriptions.",
       "section": [
         "Developer Tools",
         "IDEs"
@@ -2418,6 +2438,16 @@
       "name": "DiffMerge",
       "url": "https://sourcegear.com/diffmerge/",
       "description": "Application to visually compare and merge files.",
+      "section": [
+        "Developer Tools",
+        "Developer Utilities"
+      ]
+    },
+    {
+      "key": "https://easyalias.org",
+      "name": "EasyAlias",
+      "url": "https://easyalias.org",
+      "description": "Open-source manager for shell aliases and multi-step terminal automations with schedules and global hotkeys.",
       "section": [
         "Developer Tools",
         "Developer Utilities"
@@ -3674,6 +3704,16 @@
       ]
     },
     {
+      "key": "https://getgita.app",
+      "name": "gitā",
+      "url": "https://getgita.app/",
+      "description": "Free, open-source native macOS Git client built around repository history with GitHub PRs, Vercel deploys, worktrees, and AI coding agent tracking.",
+      "section": [
+        "Developer Tools",
+        "Version Control"
+      ]
+    },
+    {
       "key": "https://gitfox.app",
       "name": "Gitfox",
       "url": "https://www.gitfox.app",
@@ -4527,6 +4567,15 @@
       "name": "Awal Terminal",
       "url": "https://github.com/AwalTerminal/Awal-terminal",
       "description": "AI-native terminal emulator with multi-provider profiles and voice input.",
+      "section": [
+        "Terminal Apps"
+      ]
+    },
+    {
+      "key": "https://c2dterminal.com",
+      "name": "C2D Terminal",
+      "url": "https://c2dterminal.com",
+      "description": "Native macOS workspace where Claude Code runs in real terminals beside an editor, file explorer and Git panel.",
       "section": [
         "Terminal Apps"
       ]
@@ -5573,9 +5622,9 @@
       ]
     },
     {
-      "key": "https://github.com/tw4/lumela",
+      "key": "https://github.com/mert-turkoglu/lumela",
       "name": "Lumela",
-      "url": "https://github.com/tw4/lumela",
+      "url": "https://github.com/mert-turkoglu/lumela",
       "description": "Cross-platform screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then beautifies the shot.",
       "section": [
         "Design and Product",
@@ -5677,6 +5726,16 @@
       "name": "Skitch",
       "url": "https://evernote.com/skitch/",
       "description": "Screen capture application with a powerful annotation capabilities.",
+      "section": [
+        "Design and Product",
+        "Screenshot Tools"
+      ]
+    },
+    {
+      "key": "https://snapapp.im",
+      "name": "SnapApp",
+      "url": "https://snapapp.im/",
+      "description": "Free snipping tool modeled on the Windows Snipping Tool, with an editor for arrows, shapes, text and highlights (blur, redaction and OCR in Pro). ![App Store][app-store Icon] ![Native App][Native Icon]",
       "section": [
         "Design and Product",
         "Screenshot Tools"
@@ -9757,6 +9816,15 @@
       ]
     },
     {
+      "key": "https://github.com/DamienDrash/sayglyph",
+      "name": "Sayglyph",
+      "url": "https://github.com/DamienDrash/sayglyph",
+      "description": "Free push-to-talk dictation in 99 languages: Whisper and a local LLM remove fillers and self-corrections in the tone of the app you are in, nothing leaves your Mac; with CLI and MCP server.",
+      "section": [
+        "Voice-to-Text"
+      ]
+    },
+    {
       "key": "https://spokenly.app",
       "name": "Spokenly",
       "url": "https://spokenly.app/",
@@ -10094,6 +10162,15 @@
       "name": "Tabbit",
       "url": "https://tabbitbrowser.com/",
       "description": "An AI-native browser that understands your context, chats with webpages, and automates tasks.",
+      "section": [
+        "Browsers"
+      ]
+    },
+    {
+      "key": "https://tarnbrowser.com",
+      "name": "Tarn",
+      "url": "https://tarnbrowser.com/",
+      "description": "Open-source browser with vertical tabs, spaces backed by profiles, Split View and built-in ad and tracker blocking, on the system WebKit with Chromium optional per tab.",
       "section": [
         "Browsers"
       ]
@@ -12911,6 +12988,16 @@
       ]
     },
     {
+      "key": "https://cublet.cc",
+      "name": "Cublet",
+      "url": "https://cublet.cc/",
+      "description": "Open-source macOS disk space analyzer with proportional treemap, scan-to-scan Growth diffs, and a local stdio MCP server for authorized Rust/Go build cache cleanup.",
+      "section": [
+        "Utilities",
+        "Cleanup and Uninstall"
+      ]
+    },
+    {
       "key": "https://daisydiskapp.com",
       "name": "DaisyDisk",
       "url": "https://daisydiskapp.com/",
@@ -13185,6 +13272,16 @@
       "name": "RefreshYourMac",
       "url": "https://refreshyourmac.com/",
       "description": "Mac cleaner that rates every category Safe to Remove, Review, Move to Backup or Protected, and shows what left it behind before anything is deleted.",
+      "section": [
+        "Utilities",
+        "Cleanup and Uninstall"
+      ]
+    },
+    {
+      "key": "https://sectr.one",
+      "name": "Sectr",
+      "url": "https://sectr.one/",
+      "description": "Source-available disk space analyzer with a clickable sunburst map, week-to-week growth tracking, and a review-first cleaner for developer and AI leftovers.",
       "section": [
         "Utilities",
         "Cleanup and Uninstall"
@@ -14985,6 +15082,16 @@
       "name": "UMST",
       "url": "https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/",
       "description": "Desktop calendar widget that brings together Google, iCloud, Outlook, Apple Reminders, Canvas and other LMS deadlines, Todoist, Asana and Trello, with menu bar quick add.",
+      "section": [
+        "Utilities",
+        "Productivity"
+      ]
+    },
+    {
+      "key": "https://yorben.me/veil",
+      "name": "Veil",
+      "url": "https://yorben.me/veil/",
+      "description": "Focus tool that freezes the whole screen over, except the one or two apps you're working in.",
       "section": [
         "Utilities",
         "Productivity"
