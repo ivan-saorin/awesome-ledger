@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"3651afb3fa0e25688bf30797a23dcad6700a6460201cfe21f4b10ac9ddad1caf\"",
+  "etag": "W/\"b2b3a4ccd508ce37835754e2bb40640de0b207edf664a6819cacad265d6be403\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -137,6 +137,15 @@
       "name": "LCS Recomp",
       "url": "https://github.com/elmasas/lcs-recomp",
       "description": "GTA: Liberty City Stories (PSP) recomp to Windows.",
+      "section": [
+        "Action"
+      ]
+    },
+    {
+      "key": "https://github.com/turican0/MagicBalls",
+      "name": "Magic Balls",
+      "url": "https://github.com/turican0/MagicBalls",
+      "description": "Rewrite game Magic Carpet 2 with Engine GODOT and REMC2 engine REMC2",
       "section": [
         "Action"
       ]
@@ -403,6 +412,15 @@
       ]
     },
     {
+      "key": "https://github.com/007hacky007/horke-leto-remastered",
+      "name": "Horké léto Remastered",
+      "url": "https://github.com/007hacky007/horke-leto-remastered",
+      "description": "Engine reimplementation of the Czech adventure Horké léto (1998) for macOS and Windows, with redrawn scenes. Requires the original CD.",
+      "section": [
+        "Adventure"
+      ]
+    },
+    {
       "key": "https://github.com/artemnikonov/hpengine",
       "name": "HPEngine",
       "url": "https://github.com/artemnikonov/hpengine",
@@ -601,6 +619,15 @@
       ]
     },
     {
+      "key": "https://github.com/007hacky007/kdo-chce-bit-milionare",
+      "name": "Kdo chce bít milionáře",
+      "url": "https://github.com/007hacky007/kdo-chce-bit-milionare",
+      "description": "Engine reimplementation in Rust of Who Wants to Beat Up a Millionaire (2000, Czech release) for macOS and Windows. Requires the original CD.",
+      "section": [
+        "Arcade"
+      ]
+    },
+    {
       "key": "https://github.com/IbsYoussef/Maze-Runner-FPS",
       "name": "Maze-Runner-FPS",
       "url": "https://github.com/IbsYoussef/Maze-Runner-FPS",
@@ -722,6 +749,15 @@
       "name": "Taisei",
       "url": "https://github.com/taisei-project/taisei",
       "description": "Fan-made, open-source clone of the Touhou series. :flower_playing_cards:",
+      "section": [
+        "Arcade"
+      ]
+    },
+    {
+      "key": "https://github.com/007hacky007/thats-you-desktop",
+      "name": "That's You!",
+      "url": "https://github.com/007hacky007/thats-you-desktop",
+      "description": "The PS4 PlayLink party game rebuilt as a native Mac and PC game from your own copy; phones join through a web page instead of the discontinued app.",
       "section": [
         "Arcade"
       ]
@@ -1222,6 +1258,15 @@
       ]
     },
     {
+      "key": "https://github.com/nzp-team/vril-engine",
+      "name": "vril-engoine",
+      "url": "https://github.com/nzp-team/vril-engine",
+      "description": "The Nazi Zombies: Portable engine. Powered by Vril'Ya technology.",
+      "section": [
+        "FPS"
+      ]
+    },
+    {
       "key": "https://github.com/themuffinator/Oblivion-Reconstructed",
       "name": "Oblivion-Reconstructed",
       "url": "https://github.com/themuffinator/Oblivion-Reconstructed",
@@ -1334,6 +1379,33 @@
       "name": "qk1",
       "url": "https://github.com/qwx9/qk1",
       "description": "quake 1 and quakeworld port for plan9.",
+      "section": [
+        "FPS"
+      ]
+    },
+    {
+      "key": "https://github.com/MashedD/q2pro",
+      "name": "q2pro",
+      "url": "https://github.com/MashedD/q2pro",
+      "description": "An enhanced Quake 2 client and server for Windows and Linux, built for smooth play, low input lag and modern systems while staying compatible with existing servers, mods and demos.",
+      "section": [
+        "FPS"
+      ]
+    },
+    {
+      "key": "https://github.com/skullernet/q2pro-ng",
+      "name": "q2pro-ng",
+      "url": "https://github.com/skullernet/q2pro-ng",
+      "description": "Experimental client and server for Quake II Enhanced. The goal is to improve the engine further than KEX port did: put game code into QVM sandbox, add proper client game module, and clean up network protocol by dropping legacy features.",
+      "section": [
+        "FPS"
+      ]
+    },
+    {
+      "key": "https://github.com/Paril/q2repro",
+      "name": "q2repro",
+      "url": "https://github.com/Paril/q2repro",
+      "description": "Q2REPRO is a fork of Q2PRO designed to be a drop-in replacement of the Kex Quake II re-release engine.",
       "section": [
         "FPS"
       ]
@@ -1541,6 +1613,15 @@
       "name": "UZDoom",
       "url": "https://github.com/UZDoom/UZDoom",
       "description": "Modder-friendly OpenGL and Vulkan source port based on the DOOM engine. :flower_playing_cards:",
+      "section": [
+        "FPS"
+      ]
+    },
+    {
+      "key": "https://github.com/dusy-qw/unezquake-source",
+      "name": "unezquake",
+      "url": "https://github.com/dusy-qw/unezquake-source",
+      "description": "unezQuake is a fork of the ezQuake client that aims to bring more permissive standards and fun features to Quakeworld to help the game evolve in a positive way.",
       "section": [
         "FPS"
       ]
@@ -2266,6 +2347,15 @@
       ]
     },
     {
+      "key": "https://github.com/wagenheimer/kings-valley-2",
+      "name": "King's Valley II",
+      "url": "https://github.com/wagenheimer/kings-valley-2",
+      "description": "C# reconstruction of the 1988 Konami MSX puzzle platformer, with local cartridge extraction, MSX1 and MSX2 presentations, the Edit Contest challenges and a level editor.",
+      "section": [
+        "Platformer"
+      ]
+    },
+    {
       "key": "https://github.com/b3dgs/lionheart-remake",
       "name": "Lionheart Remake",
       "url": "https://github.com/b3dgs/lionheart-remake",
@@ -2437,6 +2527,33 @@
       ]
     },
     {
+      "key": "https://github.com/007hacky007/need-for-speed-4-macos-arm64",
+      "name": "NFS High Stakes for Apple Silicon",
+      "url": "https://github.com/007hacky007/need-for-speed-4-macos-arm64",
+      "description": "Recomp of Need for Speed: High Stakes (PC) to native macOS on Apple Silicon. Builds from your own game copy.",
+      "section": [
+        "Racing"
+      ]
+    },
+    {
+      "key": "https://github.com/007hacky007/nfs-most-wanted-macos-arm64",
+      "name": "NFS Most Wanted for Apple Silicon",
+      "url": "https://github.com/007hacky007/nfs-most-wanted-macos-arm64",
+      "description": "Recomp of Need for Speed: Most Wanted (2005, PC) to native macOS on Apple Silicon. Builds from your own game copy.",
+      "section": [
+        "Racing"
+      ]
+    },
+    {
+      "key": "https://github.com/007hacky007/nfs-porsche-macos-arm64",
+      "name": "NFS Porsche Unleashed for Apple Silicon",
+      "url": "https://github.com/007hacky007/nfs-porsche-macos-arm64",
+      "description": "Recomp of Need for Speed: Porsche Unleashed (PC) to native macOS on Apple Silicon. Builds from your own game copy.",
+      "section": [
+        "Racing"
+      ]
+    },
+    {
       "key": "https://github.com/rob518183/Open76",
       "name": "Open76",
       "url": "https://github.com/rob518183/Open76",
@@ -2576,6 +2693,15 @@
       "name": "Street Rod",
       "url": "https://github.com/kylofon/street-rod-sdl3",
       "description": "Recomp of Street Rod.",
+      "section": [
+        "Racing"
+      ]
+    },
+    {
+      "key": "https://github.com/007hacky007/street-rod-remastered",
+      "name": "Street Rod Remastered",
+      "url": "https://github.com/007hacky007/street-rod-remastered",
+      "description": "Fork of Street Rod Enhanced that adds Street Rod 2, every picture redrawn at 4x and the music played by a band.",
       "section": [
         "Racing"
       ]
@@ -2869,6 +2995,15 @@
       ]
     },
     {
+      "key": "https://github.com/007hacky007/gearhead-garage-macos-arm64",
+      "name": "Gearhead Garage for Apple Silicon",
+      "url": "https://github.com/007hacky007/gearhead-garage-macos-arm64",
+      "description": "Recomp of Snap-on Gearhead Garage (1999, PC) to native macOS on Apple Silicon. Builds from your own game copy.",
+      "section": [
+        "Simulator"
+      ]
+    },
+    {
       "key": "https://github.com/PlasticCog/Gunboat",
       "name": "Gunboat",
       "url": "https://github.com/PlasticCog/Gunboat",
@@ -3035,6 +3170,15 @@
       "name": "Beyond-All-Reason",
       "url": "https://github.com/beyond-all-reason/Beyond-All-Reason",
       "description": "Open source RTS game built on top of the Recoil RTS Engine",
+      "section": [
+        "Strategy"
+      ]
+    },
+    {
+      "key": "https://github.com/007hacky007/black-and-white-2",
+      "name": "Black & White 2 for Apple Silicon",
+      "url": "https://github.com/007hacky007/black-and-white-2",
+      "description": "Recomp of Black & White 2 (2005, PC) to native macOS on Apple Silicon. Builds from your own game discs.",
       "section": [
         "Strategy"
       ]
@@ -3395,6 +3539,15 @@
       "name": "Mad TV online",
       "url": "https://madtvgame-tribute.com",
       "description": "Recomp and enhancement/fixes to the German DOS game Mad TV. No github available yet, but playable online. Mad TV is a unique game that was quite buggy, and this recomp includes many fixes.",
+      "section": [
+        "Strategy"
+      ]
+    },
+    {
+      "key": "https://github.com/007hacky007/mad-tv-upscaled",
+      "name": "Mad TV Upscaled",
+      "url": "https://github.com/007hacky007/mad-tv-upscaled",
+      "description": "Recomp of Mad TV (DOS, 1991) to macOS and Windows, with every picture upscaled 6x. Requires the original game files.",
       "section": [
         "Strategy"
       ]

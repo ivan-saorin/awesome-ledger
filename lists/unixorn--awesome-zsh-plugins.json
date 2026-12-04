@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"ab94878043b2499c2778d34b9003e3cca65bdfa8851daa91f48611e325b81376\"",
+  "etag": "W/\"79db6bba08a374bc162dffadcfd0077a6e258279baa12cb16c2a963965b2db05\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -198,6 +198,16 @@
       "name": "omz-plus",
       "url": "https://github.com/mattmc3/omz-plus",
       "description": "pre-processes the builtin Oh-My-Zsh variables you're already using. By sourcing OMZ Plus! right before you source Oh-My-Zsh, it detects git-hosted plugins, handles cloning and symlinking, and then scrubs those variables back to the basics so that they are ready for oh-my-zsh to use",
+      "section": [
+        "Setups",
+        "oh-my-zsh"
+      ]
+    },
+    {
+      "key": "https://github.com/Hype-Cloud/sexy-shell-config",
+      "name": "Sexy Shell Config",
+      "url": "https://github.com/Hype-Cloud/sexy-shell-config",
+      "description": "One-command ZSH setup for Apple Silicon macOS, Ubuntu, Debian and WSL2, including Oh My Zsh, Powerlevel10k, Fastfetch, automatic dependency installation, built-in help and configuration backup and restore.",
       "section": [
         "Setups",
         "oh-my-zsh"
@@ -1078,9 +1088,9 @@
       ]
     },
     {
-      "key": "https://github.com/michaelsousajr/zsh-arc-search",
+      "key": "https://github.com/0mykull/zsh-arc-search",
       "name": "arc-search",
-      "url": "https://github.com/michaelsousajr/zsh-arc-search",
+      "url": "https://github.com/0mykull/zsh-arc-search",
       "description": "Enables quick searches using Arc browser directly from your terminal. Features URL encoding for search terms.",
       "section": [
         "Plugins"
@@ -8845,6 +8855,15 @@
       ]
     },
     {
+      "key": "https://github.com/shisan12323/zsh-socialmediascraper",
+      "name": "SocialMediaScraper",
+      "url": "https://github.com/shisan12323/zsh-socialmediascraper",
+      "description": "Adds offline social-data request planning from JSON files and cached operation ID completion for ZSH.",
+      "section": [
+        "Plugins"
+      ]
+    },
+    {
       "key": "https://github.com/zlsun/solarized-man",
       "name": "solarized-man",
       "url": "https://github.com/zlsun/solarized-man",
@@ -11135,6 +11154,15 @@
       "name": "zservice-py3http",
       "url": "https://github.com/z-shell/zservice-py3http",
       "description": "Serve a given directory with Python 3's http server from the standard library.",
+      "section": [
+        "Plugins"
+      ]
+    },
+    {
+      "key": "https://github.com/0mykull/zshcp",
+      "name": "zshcp",
+      "url": "https://github.com/0mykull/zshcp",
+      "description": "A lightweight and intuitive clipboard management plugin for ZSH that enhances your command-line workflow with easy copy-paste operations.",
       "section": [
         "Plugins"
       ]
@@ -17359,15 +17387,6 @@
       ]
     },
     {
-      "key": "https://github.com/jhammerberg/jax-theme",
-      "name": "jax",
-      "url": "https://github.com/jhammerberg/jax-theme",
-      "description": "Reminiscent of Powerline. Includes decorators for current directory and current user.",
-      "section": [
-        "Themes"
-      ]
-    },
-    {
       "key": "https://github.com/jclementex/jc-zsh-theme",
       "name": "jc",
       "url": "https://github.com/jclementex/jc-zsh-theme",
@@ -18826,15 +18845,6 @@
       ]
     },
     {
-      "key": "https://github.com/MaxUlysse/myzsh",
-      "name": "myzsh",
-      "url": "https://github.com/MaxUlysse/myzsh",
-      "description": "Maxime Garcia's myzsh theme.",
-      "section": [
-        "Themes"
-      ]
-    },
-    {
       "key": "https://github.com/honbey/mzt",
       "name": "mzt",
       "url": "https://github.com/honbey/mzt",
@@ -20099,6 +20109,15 @@
       "name": "prowpt",
       "url": "https://github.com/alpaca-honke/prowpt",
       "description": "Simple, lightweight, and customizable Powerline-like prompt, with decorators for git information, user, hostname, current directory, time and exit status of the last command.",
+      "section": [
+        "Themes"
+      ]
+    },
+    {
+      "key": "https://github.com/c0ptr/prune-zsh-theme",
+      "name": "prune",
+      "url": "https://github.com/c0ptr/prune-zsh-theme",
+      "description": "A three-line, tree-style Zsh prompt, colored with the momo palette (Open Color). Includes decorators for the time and current directory.",
       "section": [
         "Themes"
       ]

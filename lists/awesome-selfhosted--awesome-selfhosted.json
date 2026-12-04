@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"b004f4af53d4c755801ed601b37c8e0242cd241df6fc54a210fbb72dbb2eb287\"",
+  "etag": "W/\"41d13b06408ce3be41be0124b38f393048711ff6542244a9438da6b29adcafed\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -8,6 +8,16 @@
       "name": "ANALOG",
       "url": "https://github.com/orangecoloured/analog",
       "description": "Minimal analytics tool. Tracks events in a span of 10-30 days. MIT Nodejs/Docker",
+      "section": [
+        "Software",
+        "Analytics"
+      ]
+    },
+    {
+      "key": "https://superset.apache.org",
+      "name": "Apache Superset",
+      "url": "https://superset.apache.org/",
+      "description": "Modern data exploration platform for visualization and business intelligence. (Source Code) Apache-2.0 Python/K8S/Docker",
       "section": [
         "Software",
         "Analytics"
@@ -258,16 +268,6 @@
       "name": "Socioboard",
       "url": "https://github.com/Socioboard-developers/Socioboard-5.0",
       "description": "⚠ - Social media management, analytics, and reporting platform supporting nine social media networks out-of-the-box. GPL-3.0 Nodejs",
-      "section": [
-        "Software",
-        "Analytics"
-      ]
-    },
-    {
-      "key": "https://superset.apache.org",
-      "name": "Superset",
-      "url": "http://superset.apache.org/",
-      "description": "Modern data exploration and visualization platform. (Source Code) Apache-2.0 Python",
       "section": [
         "Software",
         "Analytics"
@@ -1264,9 +1264,9 @@
       ]
     },
     {
-      "key": "https://fluxer.app",
+      "key": "https://fluxer.com",
       "name": "Fluxer",
-      "url": "https://fluxer.app",
+      "url": "https://fluxer.com",
       "description": "Instant messaging and VoIP platform built for friends, groups, and communities (alternative to Discord). (Demo, Source Code, Clients) AGPL-3.0 Docker",
       "section": [
         "Software",

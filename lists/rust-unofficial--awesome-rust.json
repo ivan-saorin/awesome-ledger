@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"a9f5287afc1e4841c1fac19051e4a0164eb045dcced3601d030ec9ab90cac4b0\"",
+  "etag": "W/\"a21d9c18a5a0629b444e9865d37b0c1fd8dee19107c69ac5af4b4d9dccceef6c\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1995,6 +1995,16 @@
       ]
     },
     {
+      "key": "https://github.com/sao-coding/locus",
+      "name": "sao-coding/locus",
+      "url": "https://github.com/sao-coding/locus",
+      "description": "GPU-rendered database client for Windows (MySQL, PostgreSQL, SQLite, Redis, Oracle, SQL Server) with streaming results and a read-only production mode.",
+      "section": [
+        "Applications",
+        "Database"
+      ]
+    },
+    {
       "key": "https://github.com/seppo0010/rsedis",
       "name": "seppo0010/rsedis",
       "url": "https://github.com/seppo0010/rsedis",
@@ -3695,6 +3705,16 @@
       ]
     },
     {
+      "key": "https://github.com/0xTaoZ/onebrain-rooms",
+      "name": "0xTaoZ/onebrain-rooms",
+      "url": "https://github.com/0xTaoZ/onebrain-rooms",
+      "description": "Native macOS workspace (Tauri + Rust) where Claude Code, Codex, and Gemini CLI collaborate in one group chat with a shared git-backed Markdown memory, per-agent read cursors, and per-run git file undo.",
+      "section": [
+        "Applications",
+        "Productivity"
+      ]
+    },
+    {
       "key": "https://github.com/aannoo/hcom",
       "name": "aannoo/hcom",
       "url": "https://github.com/aannoo/hcom",
@@ -4078,7 +4098,7 @@
       "key": "https://github.com/madebyzan/knovum",
       "name": "madebyzan/knovum",
       "url": "https://github.com/madebyzan/knovum",
-      "description": "Local-first desktop 2D spatial AI knowledge workspace built with Tauri 2, Rust, and Vue 3, featuring infinite canvas, embedded LanceDB vector search, and on-device Whisper transcription.",
+      "description": "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. Built on a Rust core with a Tauri 2 desktop shell.",
       "section": [
         "Applications",
         "Productivity"
@@ -5789,6 +5809,16 @@
       "name": "qarmin/czkawka",
       "url": "https://github.com/qarmin/czkawka",
       "description": "Multi-functional app to find duplicates, empty folders, similar images, etc.",
+      "section": [
+        "Applications",
+        "System tools"
+      ]
+    },
+    {
+      "key": "https://github.com/RandyNorthrup/WinAppMigrator",
+      "name": "RandyNorthrup/WinAppMigrator",
+      "url": "https://github.com/RandyNorthrup/WinAppMigrator",
+      "description": "Rebuilds a program installed on one Windows PC into a single installer for another, even from a dead PC's drive or an old Windows 7 machine when the original installer is gone",
       "section": [
         "Applications",
         "System tools"
@@ -10394,7 +10424,7 @@
       "key": "https://github.com/erkamyaman/rust-anything",
       "name": "erkamyaman/rust-anything",
       "url": "https://github.com/erkamyaman/rust-anything",
-      "description": "[rust-anything] - Ports TypeScript, Python, C, Go, Ruby and Java apps to Rust piece by piece, checking each piece against the recorded behavior of the original.",
+      "description": "[rust-anything] - Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift code to Rust piece by piece, checking each piece against the recorded behavior of the original.",
       "section": [
         "Development tools",
         "Transpiling"
@@ -13309,26 +13339,6 @@
       "name": "pathwaycom/pathway",
       "url": "https://github.com/pathwaycom/pathway",
       "description": "Performant open-source Python ETL framework with Rust runtime, supporting 300+ data sources.",
-      "section": [
-        "Libraries",
-        "Data processing"
-      ]
-    },
-    {
-      "key": "https://github.com/paradedb/paradedb/tree/dev/pg_analytics",
-      "name": "pg_analytics",
-      "url": "https://github.com/paradedb/paradedb/tree/dev/pg_analytics",
-      "description": "PostgreSQL extension that accelerates analytical query processing inside Postgres to a performance level comparable to dedicated OLAP databases.",
-      "section": [
-        "Libraries",
-        "Data processing"
-      ]
-    },
-    {
-      "key": "https://github.com/paradedb/paradedb/tree/dev/pg_lakehouse",
-      "name": "pg_lakehouse",
-      "url": "https://github.com/paradedb/paradedb/tree/dev/pg_lakehouse",
-      "description": "PostgreSQL extension that transforms Postgres into an analytical query engine over object stores like AWS S3/GCS and table formats like Delta Lake/Iceberg.",
       "section": [
         "Libraries",
         "Data processing"

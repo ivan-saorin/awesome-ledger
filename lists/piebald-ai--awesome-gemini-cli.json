@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"00a3b6c2d99a388adff021c88de1288cd847cc27a7a37ee962010dae2e2dfd98\"",
+  "etag": "W/\"1022f502b3023299a165b9d379f497b7073f074cec899b4562170fdcf9c39ea3\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -584,6 +584,15 @@
       "name": "Agent Hub",
       "url": "https://github.com/ichikuruma22-star/agent-hub",
       "description": "Zero-dependency local multi-agent room, MCP server, and Gemini CLI extension that lets Gemini CLI collaborate live with Claude Code, Codex, Antigravity, Cursor, OpenCode, and 30+ AI apps over shared rooms, tasks, file locks, and A2A v1.0, plus 29+ direct cloud, Chinese, and local models with in-process MCP tools. Local SQLite, MIT, cross-platform desktop/mobile apps. Install: gemini extensions install https://github.com/ichikuruma22-star/agent-hub.",
+      "section": [
+        "Agent Orchestration & CLI Tools"
+      ]
+    },
+    {
+      "key": "https://tunnet.ai",
+      "name": "Tunnet",
+      "url": "https://tunnet.ai?utm_source=awesome-gemini-cli&utm_medium=referral",
+      "description": "Links Gemini CLI with Claude Code, Codex and opencode as peers in one end-to-end encrypted room over Hyperweave, with a shared Logbook, jobs on a named machine in their own git branch, and approval of risky steps with Touch ID or your password. Free for individuals and small teams of up to 20 people. macOS 14+ on Apple silicon.",
       "section": [
         "Agent Orchestration & CLI Tools"
       ]
@@ -1309,6 +1318,15 @@
       ]
     },
     {
+      "key": "https://github.com/Clensh/variantgate-agent",
+      "name": "VariantGate",
+      "url": "https://github.com/Clensh/variantgate-agent",
+      "description": "Gemini CLI extension that asks a person before Gemini CLI runs a shell command, writes or edits a file: a BeforeTool hook holds each call until a person says yes in the VariantGate inbox (alerts by email, Slack, Teams or Telegram), standing rules answer the routine calls, and a no blocks that one call and tells the model why. Also adds the approvals MCP server and two Agent Skills. The extension and clients are MIT; the approval service is hosted, free for 100 requests a month. Install: gemini extensions install https://github.com/Clensh/variantgate-agent.",
+      "section": [
+        "Commands & Extensions"
+      ]
+    },
+    {
       "key": "https://github.com/agent-sh/agnix",
       "name": "agnix",
       "url": "https://github.com/agent-sh/agnix",
@@ -1984,6 +2002,24 @@
       ]
     },
     {
+      "key": "https://github.com/0718lol/tokenpenny",
+      "name": "tokenpenny",
+      "url": "https://github.com/0718lol/tokenpenny",
+      "description": "Local CLI that reads Gemini CLI's recorded session token summaries (plus Claude Code, Codex, OpenCode) and attributes spend to projects, git branches and pull requests. Zero config, no API keys, MIT. Run with npx tokenpenny.",
+      "section": [
+        "Development Tools & Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/0718lol/skill-slim",
+      "name": "skill-slim",
+      "url": "https://github.com/0718lol/skill-slim",
+      "description": "Health check for the skills, rules and context files Gemini CLI (and eight other agents) loads into every conversation: prices always-on context in tokens and dollars, flags duplicate and never-invoked skills, and quarantines them reversibly. Zero dependencies, local web dashboard.",
+      "section": [
+        "Development Tools & Utilities"
+      ]
+    },
+    {
       "key": "https://openinaiagent.com",
       "name": "Open in AI Agent for Gmail",
       "url": "https://openinaiagent.com/?utm_source=awesome-gemini-cli&utm_medium=referral",
@@ -2086,7 +2122,7 @@
       "key": "https://github.com/Vortx-AI/emem",
       "name": "emem",
       "url": "https://github.com/Vortx-AI/emem",
-      "description": "Shared, signed and content-addressed memory of the physical world that AI agents can read, cite, transfer and independently verify. 108 tools, no API key, no signup. Remote Streamable HTTP. Install: gemini extensions install https://emem.dev/gemini-extension.json.",
+      "description": "Shared, signed and content-addressed memory of the physical world that AI agents can read, cite, transfer and independently verify. 127 tools. Remote Streamable HTTP. OAuth sign-in on first use. Install: gemini extensions install https://emem.dev/gemini-extension.json.",
       "section": [
         "MCP Servers"
       ]
@@ -3203,6 +3239,33 @@
       "name": "RestoSignals",
       "url": "https://restosignals.com/restoapi?utm_source=awesome-gemini-cli&utm_medium=referral",
       "description": "Hosted MCP server that finds US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and new-business filings, with owner contact. Tools: coverage, new_openings, venue_signals, watch_area. Works with Gemini CLI: gemini mcp add --transport http restosignals https://api.restosignals.com/mcp --header \"X-API-Key: pk_YOUR_KEY\" (free key, no card).",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://assetfeed.com/mcp",
+      "name": "AssetFeed",
+      "url": "https://assetfeed.com/mcp",
+      "description": "Remote MCP server with market data for crypto, stocks, ETFs, forex and commodities, and a tracker of what finance and crypto sources say about assets. Streamable HTTP with OAuth sign-in or an API key; free accounts get 100 credits a month. Add with: gemini mcp add --transport http assetfeed https://api.assetfeed.com/mcp.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts",
+      "name": "AlphaOSINT YouTube Transcripts",
+      "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts",
+      "description": "Remote MCP server for Gemini CLI that fetches the transcript of one or many YouTube videos or Shorts, with timestamps, language selection and optional video metadata, through https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://github.com/z99wE/soloknuckle",
+      "name": "Soloknuckle",
+      "url": "https://github.com/z99wE/soloknuckle",
+      "description": "Zero-config local MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships. Runs locally with no API key. Install: npx -y -p soloknuckle soloknuckle-mcp.",
       "section": [
         "MCP Servers"
       ]

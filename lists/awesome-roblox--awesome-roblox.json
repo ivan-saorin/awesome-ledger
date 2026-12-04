@@ -1,22 +1,22 @@
 {
-  "etag": "W/\"58934643aaf88e1e223871bcfdaf0e22615979c53fc0dbed1da83172c55f6086\"",
+  "etag": "W/\"77f610bf6c9f83b9a72c0259ffe020c6ef6f19947cbf2079a96c5916d25a74ac\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
-    {
-      "key": "https://github.com/bloxstraplabs/bloxstrap",
-      "name": "Bloxstrap",
-      "url": "https://github.com/bloxstraplabs/bloxstrap",
-      "description": "An alternative bootstrapper for Roblox with a bunch of extra features.",
-      "section": [
-        "Software"
-      ]
-    },
     {
       "key": "https://github.com/AntiBoomz/BTRoblox",
       "name": "BTRoblox",
       "url": "https://github.com/AntiBoomz/BTRoblox",
       "description": "Browser extension that enhances the Roblox website's look and functionality.",
+      "section": [
+        "Software"
+      ]
+    },
+    {
+      "key": "https://github.com/selvoxel/corestrap",
+      "name": "Corestrap",
+      "url": "https://github.com/selvoxel/corestrap",
+      "description": "An alternative bootstrapper for Roblox with a bunch of extra features.",
       "section": [
         "Software"
       ]
@@ -37,24 +37,6 @@
       "description": "An open-source, configurable, fast bootstrapper for running Roblox Studio on Linux.",
       "section": [
         "Software"
-      ]
-    },
-    {
-      "key": "https://github.com/Fizzyhex/price-point",
-      "name": "Price Point",
-      "url": "https://github.com/Fizzyhex/price-point",
-      "description": "A game about guessing marketplace prices.",
-      "section": [
-        "Experiences"
-      ]
-    },
-    {
-      "key": "https://github.com/littensy/slither",
-      "name": "Slither",
-      "url": "https://github.com/littensy/slither",
-      "description": "A casual game with a soothing Catppuccin color palette.",
-      "section": [
-        "Experiences"
       ]
     },
     {
@@ -499,6 +481,16 @@
       "name": "Lune",
       "url": "https://github.com/lune-org/lune",
       "description": "A standalone Luau runtime.",
+      "section": [
+        "Tooling",
+        "Compilers"
+      ]
+    },
+    {
+      "key": "https://github.com/luau-lang/lute",
+      "name": "Lute",
+      "url": "https://github.com/luau-lang/lute",
+      "description": "A standalone Luau runtime for general-purpose programming.",
       "section": [
         "Tooling",
         "Compilers"

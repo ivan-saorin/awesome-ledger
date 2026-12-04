@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"25b92a42d34c294efa547703200de4f12946fc50733b32785cd89bccb5562c69\"",
+  "etag": "W/\"34e685dc0286417ef3c976006cb8ac4a9bc240a126388ebe037e46eaf2d2972c\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -458,6 +458,16 @@
       "name": "Free Image Compressor",
       "url": "https://free-image-compressor.web-free.site/",
       "description": "Batch image compressor and converter running client-side with jSquash WebAssembly codecs (MozJPEG, WebP, AVIF, JPEG XL, OxiPNG), with resizing and ZIP download; images are not uploaded.",
+      "section": [
+        "Projects",
+        "Tools"
+      ]
+    },
+    {
+      "key": "https://evonx.ai/tools/cross-origin-isolation-checker",
+      "name": "COOP/COEP Header Checker",
+      "url": "https://evonx.ai/tools/cross-origin-isolation-checker",
+      "description": "Paste a page's response headers to see why SharedArrayBuffer and Wasm threads are unavailable, and copy COOP/COEP config for Nginx, Apache, Netlify, Vercel, Express, Vite or Next.js.",
       "section": [
         "Projects",
         "Tools"

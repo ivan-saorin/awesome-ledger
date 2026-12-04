@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"b49af2c775998713a526c29e30620715d33b6f355c5e90ea528d20023f89df8a\"",
+  "etag": "W/\"6c3522107b772cf5b2b4a504a7b496c40d7a6f17e818cff84b5a01db645814f7\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -418,6 +418,16 @@
       "name": "ejentum-genkit",
       "url": "https://github.com/ejentum/ejentum-genkit",
       "description": "Plugin that registers four agent-callable tools (reasoning, code, anti-deception, memory) the model calls before generating. Each call returns a structured cognitive scaffold from the Ejentum Reasoning Harness.",
+      "section": [
+        "Plugins",
+        "JavaScript - Community"
+      ]
+    },
+    {
+      "key": "https://docs.futureagi.com/docs/integrations/traceai/genkit",
+      "name": "@traceai/genkit",
+      "url": "https://docs.futureagi.com/docs/integrations/traceai/genkit",
+      "description": "Span processor that sends Genkit's OpenTelemetry spans for flows, models and tools to Future AGI for tracing.",
       "section": [
         "Plugins",
         "JavaScript - Community"

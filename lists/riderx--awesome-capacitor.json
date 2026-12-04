@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"48f5cd90e7816686c85bd0862dd22521af7c5c52fb99845abab469b34e76ca13\"",
+  "etag": "W/\"755a63bc44242fbbf50aaa63b84768c99326247de55a2dd2e0a73006e70173d6\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -94,9 +94,9 @@
       ]
     },
     {
-      "key": "https://github.com/ionic-team/capacitor-plugins/tree/main/camera",
+      "key": "https://github.com/ionic-team/capacitor-camera",
       "name": "Camera",
-      "url": "https://github.com/ionic-team/capacitor-plugins/tree/main/camera",
+      "url": "https://github.com/ionic-team/capacitor-camera",
       "description": "Provides the ability to take a photo with the camera or choose an existing one from the photo album.",
       "section": [
         "Official plugins"
@@ -184,9 +184,9 @@
       ]
     },
     {
-      "key": "https://github.com/ionic-team/capacitor-plugins/tree/main/local-notifications",
+      "key": "https://github.com/ionic-team/capacitor-local-notifications",
       "name": "Local Notifications",
-      "url": "https://github.com/ionic-team/capacitor-plugins/tree/main/local-notifications",
+      "url": "https://github.com/ionic-team/capacitor-local-notifications",
       "description": "Provides a way to schedule device notifications locally (i.e. without a server sending push notifications).",
       "section": [
         "Official plugins"
@@ -3430,6 +3430,26 @@
       "name": "OTA updates in CI/CD",
       "url": "https://capgo.app/blog/capacitor-ota-updates-cicd-integration-guide/",
       "description": "Ship over-the-air updates from your pipeline.",
+      "section": [
+        "Learning",
+        "Community Tutorials"
+      ]
+    },
+    {
+      "key": "https://capgo.app/best/capacitor-cloud-build",
+      "name": "Capacitor cloud build services compared",
+      "url": "https://capgo.app/best/capacitor-cloud-build/",
+      "description": "Capgo Builder, Codemagic, Bitrise, Capawesome Cloud, GitHub Actions with Fastlane, and Ionic Appflow side by side.",
+      "section": [
+        "Learning",
+        "Community Tutorials"
+      ]
+    },
+    {
+      "key": "https://capgo.app/blog/capacitor-staged-rollouts",
+      "name": "Staged rollouts for Capacitor apps",
+      "url": "https://capgo.app/blog/capacitor-staged-rollouts/",
+      "description": "Percentage rollouts for live updates with auto-pause and rollback, plus App Store phased release and Google Play staged rollout.",
       "section": [
         "Learning",
         "Community Tutorials"

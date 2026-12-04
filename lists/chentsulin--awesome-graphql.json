@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"0193ae2aa76b074eaf19cf76b3a334c92667409eeaae67a0a78e486535fe0f78\"",
+  "etag": "W/\"2b7c63af95ff82d3e58ea4389dbcf4b57866b467f45d12d4fa9bd5a05f31033b\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -2499,6 +2499,16 @@
       "name": "grpc-graphql-gateway",
       "url": "https://github.com/ysugimoto/grpc-graphql-gateway",
       "description": "Protoc plugin that generates GraphQL execution code from Protocol Buffers.",
+      "section": [
+        "Implementations",
+        "Go"
+      ]
+    },
+    {
+      "key": "https://github.com/gql-go/graphql",
+      "name": "gql-go",
+      "url": "https://github.com/gql-go/graphql",
+      "description": "Code-first implementation of GraphQL for Go, the community-maintained continuation of graphql-go/graphql.",
       "section": [
         "Implementations",
         "Go"

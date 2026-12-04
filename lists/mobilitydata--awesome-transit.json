@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"812848bffe25d92de04f9827a98d6df18c458ab4270c33a05ab3ed4444f0d2b8\"",
+  "etag": "W/\"047d42d0d601af1ced2ba705e7b6bd24b6f9bcb1d836925085bf445cf9d03920\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1321,6 +1321,17 @@
       ]
     },
     {
+      "key": "https://wordpress.org/plugins/ptd-gtfs-schedules",
+      "name": "PTD GTFS Schedules",
+      "url": "https://wordpress.org/plugins/ptd-gtfs-schedules/",
+      "description": "Open source WordPress plugin that imports a GTFS feed and publishes line lists and line pages with simplified route diagrams, stop times and departure boards.",
+      "section": [
+        "Producing Data",
+        "GTFS",
+        "GTFS Timetable Publishing Tools"
+      ]
+    },
+    {
       "key": "https://github.com/neroden/timetable_kit",
       "name": "Timetable Kit",
       "url": "https://github.com/neroden/timetable_kit",
@@ -1631,6 +1642,17 @@
       "name": "GTFS-realtime Vehicle Positions Consumer/Visualizer Demo",
       "url": "https://github.com/OneBusAway/onebusaway-gtfs-realtime-visualizer",
       "description": "A Java-based demo project for consuming a GTFS-realtime Vehicle Positions feed and displaying this info on a map.",
+      "section": [
+        "Producing Data",
+        "GTFS Realtime",
+        "GTFS Realtime Libraries & Demo Apps"
+      ]
+    },
+    {
+      "key": "https://github.com/ArkaKhorchidian/subwaytop",
+      "name": "subwaytop",
+      "url": "https://github.com/ArkaKhorchidian/subwaytop",
+      "description": "Python terminal app that decodes the NYC Subway GTFS-realtime feeds to show every train live on a map, with station departure boards and service alerts.",
       "section": [
         "Producing Data",
         "GTFS Realtime",
@@ -2978,6 +3000,17 @@
       ]
     },
     {
+      "key": "https://github.com/xiidoz/netnou",
+      "name": "Netnou",
+      "url": "https://github.com/xiidoz/netnou",
+      "description": "Live map for realtime feeds without vehicle positions: places every vehicle by its timetable and GTFS-RT delay, on routes it computes from OpenStreetMap. One container runs all of Germany (1.9 million trips, 250,000 stations) at öpnv.live.",
+      "section": [
+        "Using Data",
+        "Consumer Apps",
+        "Web Apps (open source)"
+      ]
+    },
+    {
       "key": "https://github.com/mecatran/OpenTripPlanner-client-gwt",
       "name": "OpenTripPlanner Client GWT",
       "url": "https://github.com/mecatran/OpenTripPlanner-client-gwt",
@@ -3290,6 +3323,39 @@
       "name": "haltestelle.net",
       "url": "https://haltestelle.net",
       "description": "Live departure boards for every stop in Germany's VRR and VRS transit networks (Rhine-Ruhr / Rhine-Sieg, NRW), powered by the TRIAS realtime interface. Also shows live vehicle positions along each line and real-time elevator/escalator status — runs entirely in the browser, no app needed.",
+      "section": [
+        "Using Data",
+        "Consumer Apps",
+        "Web Apps (closed source)"
+      ]
+    },
+    {
+      "key": "https://glosx.app",
+      "name": "WoW Train (glosx.app)",
+      "url": "https://glosx.app/",
+      "description": "Free train trip planner for Europe and Japan in 5 languages. Publishes open-data timetable tables (first/last train, direct trains per day, fastest journey, CSV download) built from official GTFS feeds: Switzerland (SBB), Austria (ÖBB), Norway (Entur), Sweden (Trafiklab) and Finland (Digitraffic), plus live Swiss departures via OJP 2.0.",
+      "section": [
+        "Using Data",
+        "Consumer Apps",
+        "Web Apps (closed source)"
+      ]
+    },
+    {
+      "key": "https://sametrain.eu/en/index.html",
+      "name": "sametrain.eu",
+      "url": "https://sametrain.eu/en/index.html",
+      "description": "Daily comparison of the fares different European railway ticket sellers (DB, ÖBB, SBB, ČD, PKP Intercity, Trenitalia, Eurostar, Omio, …) charge for the same train, per route and booking lead time. Raw data as CSV under CC BY 4.0 (Zenodo).",
+      "section": [
+        "Using Data",
+        "Consumer Apps",
+        "Web Apps (closed source)"
+      ]
+    },
+    {
+      "key": "https://robotaxis.fyi",
+      "name": "Robotaxis",
+      "url": "https://robotaxis.fyi",
+      "description": "Directory of robotaxi services by city: operating status, service area, airports and booking apps, with every fact cited to a public source. Also offers a free REST API and MCP endpoint.",
       "section": [
         "Using Data",
         "Consumer Apps",
@@ -3632,6 +3698,17 @@
       "name": "All Transit",
       "url": "https://all-transit.com",
       "description": "Interactive GTFS route and schedule animation (for U.S. cities) using Mapbox GL JS, Deck.gl and Transitland. Github repository here.",
+      "section": [
+        "Using Data",
+        "Visualizations",
+        "GTFS Based Visualizations"
+      ]
+    },
+    {
+      "key": "https://transitatlas.fyi",
+      "name": "Atlas",
+      "url": "https://www.transitatlas.fyi/?utm_source=awesome-transit",
+      "description": "Web map of scheduled transit frequency across US and Canadian agencies on one map, built from GTFS.",
       "section": [
         "Using Data",
         "Visualizations",
@@ -4612,6 +4689,16 @@
       ]
     },
     {
+      "key": "https://github.com/Mitvia/commute-corridor-matcher",
+      "name": "commute-corridor-matcher",
+      "url": "https://github.com/Mitvia/commute-corridor-matcher",
+      "description": "Pure TypeScript corridor matching, route detour calculation, and Scope 3 employee commute emissions analyzer. (Website)",
+      "section": [
+        "Using Data",
+        "Agency Tools"
+      ]
+    },
+    {
       "key": "https://github.com/veodyn/veodyn-ce",
       "name": "Veodyn",
       "url": "https://github.com/veodyn/veodyn-ce",
@@ -4702,6 +4789,16 @@
         "Resources",
         "Community",
         "Local and regional groups"
+      ]
+    },
+    {
+      "key": "https://mubboo.flights/research/airport-city-access-index",
+      "name": "Airport-to-City-Centre Access Index",
+      "url": "https://mubboo.flights/research/airport-city-access-index",
+      "description": "Source-linked CSV and methodology for published public transport times and fares in a 60-city panel (September 2026 snapshot), with CC BY 4.0 data, documented missing values and fixed city-centre endpoints.",
+      "section": [
+        "Resources",
+        "Research and Commentary"
       ]
     },
     {

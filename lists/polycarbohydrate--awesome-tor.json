@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"27619070adb3c86d79f8e9e64a4d6fa0eae24676530928f36323722e916e0677\"",
+  "etag": "W/\"c89c5feafa7784c8fc007a7e1505dc7cf08fe7ff49930f9e3d3714017f2463b9\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -479,6 +479,16 @@
       "name": "multitor",
       "url": "https://github.com/trimstray/multitor",
       "description": "Create multiple Tor instances with load balancing.",
+      "section": [
+        "Applications",
+        "Other applications"
+      ]
+    },
+    {
+      "key": "https://myipscan.net/tools/tor-exit-node-check",
+      "name": "MyIPScan Tor Exit Node Check",
+      "url": "https://myipscan.net/tools/tor-exit-node-check",
+      "description": "Check whether an IP address is in the Tor Project's published exit node list.",
       "section": [
         "Applications",
         "Other applications"

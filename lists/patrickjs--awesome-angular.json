@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"1865da564f427a787a91432d18b2058a82c008d92106d182a2dfd64b96b78e9e\"",
+  "etag": "W/\"d8758dd582b16152de492abd32b03ceee689d75bfc652026ab29822cd942dc36\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -6268,6 +6268,16 @@
       "name": "@badisi/ngx-auth",
       "url": "https://github.com/Badisi/auth-js/tree/main/libs/ngx-auth",
       "description": "Authentication and authorization support for Angular based desktop and mobile applications.",
+      "section": [
+        "Security and Authentication",
+        "Authentication"
+      ]
+    },
+    {
+      "key": "https://github.com/aoneahsan/capacitor-auth-manager",
+      "name": "capacitor-auth-manager",
+      "url": "https://github.com/aoneahsan/capacitor-auth-manager",
+      "description": "Firebase-agnostic Google sign-in for Capacitor and web apps, with an injectable AuthService and AuthGuard from capacitor-auth-manager/angular.",
       "section": [
         "Security and Authentication",
         "Authentication"
@@ -16294,6 +16304,16 @@
       ]
     },
     {
+      "key": "https://github.com/aoneahsan/strata-storage",
+      "name": "Strata Storage",
+      "url": "https://github.com/aoneahsan/strata-storage",
+      "description": "One get/set/remove/query/subscribe API over localStorage, sessionStorage, IndexedDB, cookies and the Cache API, with an optional Angular provider (provideStrata) and Capacitor native storage on iOS and Android.",
+      "section": [
+        "Third Party Components",
+        "Storage"
+      ]
+    },
+    {
       "key": "https://github.com/ncstate-sat/popover",
       "name": "popover",
       "url": "https://github.com/ncstate-sat/popover",
@@ -17814,6 +17834,16 @@
       ]
     },
     {
+      "key": "https://styloviz.dev",
+      "name": "Styloviz",
+      "url": "https://styloviz.dev",
+      "description": "Angular + Tailwind 4 dashboard components, 108 free under MIT.",
+      "section": [
+        "Third Party Components",
+        "UI Libraries built on Tailwind CSS"
+      ]
+    },
+    {
       "key": "https://github.com/ng-primitives/ng-primitives",
       "name": "ng-primitives",
       "url": "https://github.com/ng-primitives/ng-primitives",
@@ -18658,6 +18688,16 @@
       "name": "AbsoluteJS",
       "url": "https://absolutejs.com/",
       "description": "Full-stack, type-safe platform on Bun that server-side renders Angular alongside React, Vue, Svelte, HTML, and HTMX in a single build.",
+      "section": [
+        "Framework Interoperability",
+        "Cross-Framework Integration"
+      ]
+    },
+    {
+      "key": "https://github.com/mokeev1995/ngx-react-interop",
+      "name": "ngx-react-interop",
+      "url": "https://github.com/mokeev1995/ngx-react-interop",
+      "description": "Use React 19 components (MUI and others) in zoneless, signal-based Angular 22+ apps.",
       "section": [
         "Framework Interoperability",
         "Cross-Framework Integration"

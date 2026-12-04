@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"2e3cd60ceb190284c79186d777a2dbe3aa11374731495ce4abf25276e88789fd\"",
+  "etag": "W/\"5137f800270add4f529f5a3c332783d9b45f9892b51c3c2b834414b2c9bdbeb8\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -3487,10 +3487,10 @@
       ]
     },
     {
-      "key": "https://github.com/duriantaco/skylos",
+      "key": "https://skylos.dev",
       "name": "Skylos",
-      "url": "https://github.com/duriantaco/skylos",
-      "description": "Dead code detection, security scanning, secrets detection, and code quality analysis for Python, TypeScript, and Go. Framework-aware analysis with 98% recall. Includes CI/CD GitHub Action, VS Code extension, and MCP server for AI agent integration.",
+      "url": "https://skylos.dev",
+      "description": "Open-source PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that do not exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Deepest in Python, TypeScript/JavaScript and Java. Go, PHP and Dart get dead-code and security checks. Checks GitHub Actions, GitLab CI and Dockerfiles too. Runs locally without an account. GitHub Action, agent hooks for Claude Code, Codex and Cursor, VS Code extension and MCP server.",
       "section": [
         "Multiple languages"
       ]

@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"3535a514965cc7ffab010c03a21587314d18ed3ff3ddf39d5f353c61156a4094\"",
+  "etag": "W/\"e690d43789a9e072aaf440598435076a0a14c5506b4cecf262f679aac88a44b4\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -379,6 +379,16 @@
       "name": "CIVET",
       "url": "https://mcin.ca/technology/civet/",
       "description": "An image processing pipeline for fully automated volumetric, corticometric, and morphometric analysis of human brain imaging data.",
+      "section": [
+        "Pipelines",
+        "Structural"
+      ]
+    },
+    {
+      "key": "https://github.com/AOU-Meyer-IRCCS/EBGTrack",
+      "name": "EBGTrack",
+      "url": "https://github.com/AOU-Meyer-IRCCS/EBGTrack",
+      "description": "End-to-end pipeline for longitudinal fetal and neonatal brain MRI, from super-resolution reconstruction and segmentation to cortical surface extraction, morphological features and growth trajectories.",
       "section": [
         "Pipelines",
         "Structural"

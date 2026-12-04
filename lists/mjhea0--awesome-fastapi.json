@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"b573b17d203bf83bf6c1da82d22c3550c4c47f8013066b13961dcfccb20f8875\"",
+  "etag": "W/\"d16c1e6854f8bb87f6f7bdc5867208172b9d8dc83a1a060bd2d74428313c1310\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -667,6 +667,16 @@
       "name": "ASGI Correlation ID",
       "url": "https://github.com/snok/asgi-correlation-id",
       "description": "Request ID logging middleware.",
+      "section": [
+        "Third-Party Extensions",
+        "Utils"
+      ]
+    },
+    {
+      "key": "https://github.com/chanx-dev/chanx",
+      "name": "chanx",
+      "url": "https://github.com/chanx-dev/chanx",
+      "description": "Typed WebSocket handlers with Pydantic validation, groups and broadcasting, AsyncAPI 3.0 docs and generated Python and TypeScript clients.",
       "section": [
         "Third-Party Extensions",
         "Utils"
