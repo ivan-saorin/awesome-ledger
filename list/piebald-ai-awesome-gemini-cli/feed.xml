@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>The Awesome Ledger — awesome-gemini-cli</title>
+<link>https://ivan-saorin.github.io/awesome-ledger/list/piebald-ai-awesome-gemini-cli/</link>
+<description>New entries across the GitHub awesome ecosystem, diffed nightly.</description>
+<lastBuildDate>Sat, 5 Dec 2026 06:00:00 +0000</lastBuildDate>
+<item>
+<title>SendForMe — via awesome-gemini-cli</title>
+<link>https://sendforme.co/?ref=awesome-gemini-cli</link>
+<guid isPermaLink="false">https://sendforme.co/?ref=awesome-gemini-cli#2026-12-05</guid>
+<pubDate>Sat, 5 Dec 2026 06:00:00 +0000</pubDate>
+<description>SendForMe lets your AI agent mail real paper letters. See the exact proof, then we print it, mail it First-Class or Certified and track it. Remote Streamable HTTP MCP server with OAuth sign-in. Paid, $2.49 per letter. Install: gemini mcp add --transport http sendforme https://sendforme.co/mcp</description>
+</item>
+<item>
+<title>Paneherd — via awesome-gemini-cli</title>
+<link>https://paneherd.com/?utm_source=awesome-gemini-cli&amp;utm_medium=referral</link>
+<guid isPermaLink="false">https://paneherd.com/?utm_source=awesome-gemini-cli&amp;utm_medium=referral#2026-12-05</guid>
+<pubDate>Sat, 5 Dec 2026 06:00:00 +0000</pubDate>
+<description>Free, open-source (MIT) VS Code and Cursor extension that runs Gemini CLI side by side with Claude Code, Codex, Copilot, Antigravity and other agents in a grid of editor terminals, each pane optionally in its own git worktree. Live status and the permission inbox cover Claude Code and Codex; Gemini CLI panes run as plain terminals.</description>
+</item>
+<item>
+<title>MimikFlow — via awesome-gemini-cli</title>
+<link>https://mimikflow.com/features/mcp?utm_source=awesome-gemini-cli&amp;utm_medium=referral</link>
+<guid isPermaLink="false">https://mimikflow.com/features/mcp?utm_source=awesome-gemini-cli&amp;utm_medium=referral#2026-12-05</guid>
+<pubDate>Sat, 5 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hosted MCP server for MimikFlow, an AI SDR for LinkedIn B2B prospecting: check account, campaign and pipeline status, search prospects and add them to a campaign, approve drafted messages, read and answer prospect conversations, adjust targeting and see booked meetings. Remote Streamable HTTP with OAuth sign-in; the server is closed source. Requires a MimikFlow Pro plan or higher (from €97/month), 14-day free trial without a card. Add with gemini mcp add --transport http mimikflow https://mimikflow.com/api/mcp, or install the extension with gemini extensions install https://github.com/mohamedalani/mimikflow-mcp, then /mcp auth mimikflow.</description>
+</item>
+<item>
+<title>Groundsocial — via awesome-gemini-cli</title>
+<link>https://github.com/shivanshmehendiratta/groundsocial-mcp</link>
+<guid isPermaLink="false">https://github.com/shivanshmehendiratta/groundsocial-mcp#2026-12-05</guid>
+<pubDate>Sat, 5 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hosted MCP server and Gemini CLI extension for public social and web data: Reddit, X, TikTok, Instagram, YouTube (comments and transcripts), LinkedIn, Bluesky, Hacker News, Google and 70+ more platforms as JSON, one read-only tool per endpoint, filterable with ?platforms=. API key or OAuth (/mcp auth groundsocial); 100 free credits, then prepaid. Install: gemini extensions install https://github.com/shivanshmehendiratta/groundsocial-mcp.</description>
+</item>
+<item>
+<title>Eventtia MCP — via awesome-gemini-cli</title>
+<link>https://github.com/Eventtia/connect-mcp-server</link>
+<guid isPermaLink="false">https://github.com/Eventtia/connect-mcp-server#2026-12-05</guid>
+<pubDate>Sat, 5 Dec 2026 06:00:00 +0000</pubDate>
+<description>Official remote MCP server for the Eventtia event management platform: 51 tools to manage events, attendees, registrations, agendas, check-ins and payments. Streamable HTTP with OAuth 2.1 sign-in (/mcp auth eventtia); requires an Eventtia account. Install as a Gemini CLI extension: gemini extensions install https://github.com/Eventtia/connect-mcp-server, or add with: gemini mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp.</description>
+</item>
+<item>
+<title>AGENTS.md examples for every coding agent (TerminalBlog) — via awesome-gemini-cli</title>
+<link>https://terminalblog.com/agents-md/</link>
+<guid isPermaLink="false">https://terminalblog.com/agents-md/#2026-12-05</guid>
+<pubDate>Sat, 5 Dec 2026 06:00:00 +0000</pubDate>
+<description>Copy-paste rules files for five agents, including a GEMINI.md for Gemini CLI, plus a table of which instruction file each agent reads and how nested and global files load.</description>
+</item>
+<item>
+<title>tokenpenny — via awesome-gemini-cli</title>
+<link>https://github.com/0718lol/tokenpenny</link>
+<guid isPermaLink="false">https://github.com/0718lol/tokenpenny#2026-12-04</guid>
+<pubDate>Fri, 4 Dec 2026 06:00:00 +0000</pubDate>
+<description>Local CLI that reads Gemini CLI's recorded session token summaries (plus Claude Code, Codex, OpenCode) and attributes spend to projects, git branches and pull requests. Zero config, no API keys, MIT. Run with npx tokenpenny.</description>
+</item>
+<item>
+<title>skill-slim — via awesome-gemini-cli</title>
+<link>https://github.com/0718lol/skill-slim</link>
+<guid isPermaLink="false">https://github.com/0718lol/skill-slim#2026-12-04</guid>
+<pubDate>Fri, 4 Dec 2026 06:00:00 +0000</pubDate>
+<description>Health check for the skills, rules and context files Gemini CLI (and eight other agents) loads into every conversation: prices always-on context in tokens and dollars, flags duplicate and never-invoked skills, and quarantines them reversibly. Zero dependencies, local web dashboard.</description>
+</item>
+<item>
+<title>VariantGate — via awesome-gemini-cli</title>
+<link>https://github.com/Clensh/variantgate-agent</link>
+<guid isPermaLink="false">https://github.com/Clensh/variantgate-agent#2026-12-04</guid>
+<pubDate>Fri, 4 Dec 2026 06:00:00 +0000</pubDate>
+<description>Gemini CLI extension that asks a person before Gemini CLI runs a shell command, writes or edits a file: a BeforeTool hook holds each call until a person says yes in the VariantGate inbox (alerts by email, Slack, Teams or Telegram), standing rules answer the routine calls, and a no blocks that one call and tells the model why. Also adds the approvals MCP server and two Agent Skills. The extension and clients are MIT; the approval service is hosted, free for 100 requests a month. Install: gemini extensions install https://github.com/Clensh/variantgate-agent.</description>
+</item>
+<item>
+<title>Tunnet — via awesome-gemini-cli</title>
+<link>https://tunnet.ai?utm_source=awesome-gemini-cli&amp;utm_medium=referral</link>
+<guid isPermaLink="false">https://tunnet.ai?utm_source=awesome-gemini-cli&amp;utm_medium=referral#2026-12-04</guid>
+<pubDate>Fri, 4 Dec 2026 06:00:00 +0000</pubDate>
+<description>Links Gemini CLI with Claude Code, Codex and opencode as peers in one end-to-end encrypted room over Hyperweave, with a shared Logbook, jobs on a named machine in their own git branch, and approval of risky steps with Touch ID or your password. Free for individuals and small teams of up to 20 people. macOS 14+ on Apple silicon.</description>
+</item>
+<item>
+<title>Soloknuckle — via awesome-gemini-cli</title>
+<link>https://github.com/z99wE/soloknuckle</link>
+<guid isPermaLink="false">https://github.com/z99wE/soloknuckle#2026-12-04</guid>
+<pubDate>Fri, 4 Dec 2026 06:00:00 +0000</pubDate>
+<description>Zero-config local MCP server for production hygiene checks (secrets, forbidden patterns, lint/typecheck/tests, accessibility) before code ships. Runs locally with no API key. Install: npx -y -p soloknuckle soloknuckle-mcp.</description>
+</item>
+<item>
+<title>AssetFeed — via awesome-gemini-cli</title>
+<link>https://assetfeed.com/mcp</link>
+<guid isPermaLink="false">https://assetfeed.com/mcp#2026-12-04</guid>
+<pubDate>Fri, 4 Dec 2026 06:00:00 +0000</pubDate>
+<description>Remote MCP server with market data for crypto, stocks, ETFs, forex and commodities, and a tracker of what finance and crypto sources say about assets. Streamable HTTP with OAuth sign-in or an API key; free accounts get 100 credits a month. Add with: gemini mcp add --transport http assetfeed https://api.assetfeed.com/mcp.</description>
+</item>
+<item>
+<title>AlphaOSINT YouTube Transcripts — via awesome-gemini-cli</title>
+<link>https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts</link>
+<guid isPermaLink="false">https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts#2026-12-04</guid>
+<pubDate>Fri, 4 Dec 2026 06:00:00 +0000</pubDate>
+<description>Remote MCP server for Gemini CLI that fetches the transcript of one or many YouTube videos or Shorts, with timestamps, language selection and optional video metadata, through https://mcp.apify.com/?tools=johnvc/YoutubeTranscripts.</description>
+</item>
+<item>
+<title>Thalius Hippocampus — via awesome-gemini-cli</title>
+<link>https://github.com/thalius-ai/hippocampus-plugin</link>
+<guid isPermaLink="false">https://github.com/thalius-ai/hippocampus-plugin#2026-12-02</guid>
+<pubDate>Wed, 2 Dec 2026 06:00:00 +0000</pubDate>
+<description>Gemini CLI extension for Thalius Hippocampus: connects the hosted Hippocampus MCP server (OAuth sign-in, no API key) so Gemini CLI can search, read and quote a team's documents with their page and link, and save notes back.</description>
+</item>
+<item>
+<title>SpecStream — via awesome-gemini-cli</title>
+<link>https://specstream.ai</link>
+<guid isPermaLink="false">https://specstream.ai#2026-12-02</guid>
+<pubDate>Wed, 2 Dec 2026 06:00:00 +0000</pubDate>
+<description>Live web data engine for Gemini CLI. Search API, extraction API, and drop-in compatibility for Tavily, Exa, Brave, Serper and SearXNG. Add with: gemini mcp add --transport http specstream https://api.specstream.ai/mcp</description>
+</item>
+<item>
+<title>QuoteMem — via awesome-gemini-cli</title>
+<link>https://github.com/QuoteMem/QuoteMem</link>
+<guid isPermaLink="false">https://github.com/QuoteMem/QuoteMem#2026-12-02</guid>
+<pubDate>Wed, 2 Dec 2026 06:00:00 +0000</pubDate>
+<description>Gemini CLI extension for long-term memory shared with Claude Code, Codex CLI, Cursor and other agents through one local service: hooks save the chat and add the relevant memories to the context, each memory keeps the exact words it came from, updates keep the old version, and &quot;forget ...&quot; requests are carried out (npm install -g quotemem, quotemem setup, then quotemem install gemini).</description>
+</item>
+<item>
+<title>PPHTML-BD — via awesome-gemini-cli</title>
+<link>https://github.com/Krocean/PPHTML-BD</link>
+<guid isPermaLink="false">https://github.com/Krocean/PPHTML-BD#2026-12-02</guid>
+<pubDate>Wed, 2 Dec 2026 06:00:00 +0000</pubDate>
+<description>Agent Skill that packs HTML pages into one .pptm so they run live inside the PowerPoint slide show (scrolling, animation, canvas, inputs). Installs to ~/.agents/skills, which Gemini CLI discovers.</description>
+</item>
+<item>
+<title>Gerdr — via awesome-gemini-cli</title>
+<link>https://github.com/gerdr-dev/gerdr</link>
+<guid isPermaLink="false">https://github.com/gerdr-dev/gerdr#2026-12-02</guid>
+<pubDate>Wed, 2 Dec 2026 06:00:00 +0000</pubDate>
+<description>Free, open-source (MIT) desktop, browser and phone GUI that runs Gemini CLI over ACP (gemini --acp) alongside Claude Code, Codex, Antigravity CLI, opencode and pi, in splits and tabs. You can move a conversation from Claude Code to Gemini CLI and keep going, and panels like Superagent hand Slack/Feishu requests to agents.</description>
+</item>
+<item>
+<title>GeminiReset — via awesome-gemini-cli</title>
+<link>https://www.geminireset.net/?utm_source=awesome-gemini-cli&amp;utm_medium=referral</link>
+<guid isPermaLink="false">https://www.geminireset.net/?utm_source=awesome-gemini-cli&amp;utm_medium=referral#2026-12-02</guid>
+<pubDate>Wed, 2 Dec 2026 06:00:00 +0000</pubDate>
+<description>Independent tracker of Gemini and Antigravity quota resets: a timeline of verified platform-wide reset announcements, each linked to its original public post, plus a personal 5-hour window timer. Data is free to reuse via a JSON API (/api/v1/events.json), an RSS feed and an iCal calendar. No sign-up; not affiliated with Google.</description>
+</item>
+<item>
+<title>Agent Hub — via awesome-gemini-cli</title>
+<link>https://github.com/ichikuruma22-star/agent-hub</link>
+<guid isPermaLink="false">https://github.com/ichikuruma22-star/agent-hub#2026-12-02</guid>
+<pubDate>Wed, 2 Dec 2026 06:00:00 +0000</pubDate>
+<description>Zero-dependency local multi-agent room, MCP server, and Gemini CLI extension that lets Gemini CLI collaborate live with Claude Code, Codex, Antigravity, Cursor, OpenCode, and 30+ AI apps over shared rooms, tasks, file locks, and A2A v1.0, plus 29+ direct cloud, Chinese, and local models with in-process MCP tools. Local SQLite, MIT, cross-platform desktop/mobile apps. Install: gemini extensions install https://github.com/ichikuruma22-star/agent-hub.</description>
+</item>
+<item>
+<title>punchtape — via awesome-gemini-cli</title>
+<link>https://github.com/neurophant/punchtape</link>
+<guid isPermaLink="false">https://github.com/neurophant/punchtape#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>External state machine beside your project: your words enter verbatim as demands, the machine runs every check itself and seals the finish only when every check passes. Works with Gemini CLI or any agent with a shell. MIT, offline.</description>
+</item>
+<item>
+<title>openradar — via awesome-gemini-cli</title>
+<link>https://github.com/MikhailSagalaev/openradar</link>
+<guid isPermaLink="false">https://github.com/MikhailSagalaev/openradar#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Open-source aggregator of IT, digital, and creative job vacancies and freelance orders with MinHash deduplication, posted-pay benchmarks, X-Ray sourcing dorks, and a keyless Streamable HTTP MCP server (https://openradar.fun/mcp?utm_source=awesome-gemini-cli&amp;utm_medium=referral). Install: gemini extensions install https://github.com/MikhailSagalaev/openradar or add httpUrl in ~/.gemini/settings.json. AGPL-3.0.</description>
+</item>
+<item>
+<title>muxbay — via awesome-gemini-cli</title>
+<link>https://github.com/byackee/muxbay</link>
+<guid isPermaLink="false">https://github.com/byackee/muxbay#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Self-hosted web and mobile PWA multiplexer for running Antigravity CLI (agy) alongside Claude Code, Codex, and Pi in persistent tmux sessions, with Git worktree isolation, parallel multi-agent fan-out, live quota/usage tracking, and Web Push notifications. MIT.</description>
+</item>
+<item>
+<title>gravity-hud — via awesome-gemini-cli</title>
+<link>https://github.com/sb1733831438-maker/gravity-hud</link>
+<guid isPermaLink="false">https://github.com/sb1733831438-maker/gravity-hud#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Local statusline for Antigravity CLI (agy), the successor to Gemini CLI, with context and quota bars plus tools, subagents and todos parsed incrementally from the session transcript. Zero runtime dependencies, no network, MIT. Install: npx github:sb1733831438-maker/gravity-hud install.</description>
+</item>
+<item>
+<title>agy-usage — via awesome-gemini-cli</title>
+<link>https://github.com/qiudai0627/agy-usage</link>
+<guid isPermaLink="false">https://github.com/qiudai0627/agy-usage#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Cross-platform local quota and token usage monitor for Antigravity CLI (agy), Gemini CLI's successor, featuring a macOS notch-safe floating pill, Windows taskbar mini widget, colored 4-bucket statusline, and an 11-language web dashboard tracking separate Gemini and Claude/GPT 5h/7d reset timers. Python standard library only, MIT.</description>
+</item>
+<item>
+<title>a11ied — via awesome-gemini-cli</title>
+<link>https://github.com/hypothesi/a11ied</link>
+<guid isPermaLink="false">https://github.com/hypothesi/a11ied#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Gemini CLI extension for accessibility testing. It connects the a11ied MCP server: WCAG and ARIA lookups, axe scans, VoiceOver, NVDA, and TalkBack automation, and agent-driven WCAG audits with reports. Install: gemini extensions install https://github.com/hypothesi/a11ied.</description>
+</item>
+<item>
+<title>ZeroBounce — via awesome-gemini-cli</title>
+<link>https://github.com/zerobounce/zerobounce-mcp</link>
+<guid isPermaLink="false">https://github.com/zerobounce/zerobounce-mcp#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Gemini CLI extension for ZeroBounce: validate, score and find email addresses, clean lists in bulk, and run inbox placement tests and warmup through the hosted MCP server (OAuth), with skills for list cleaning and finding emails. Install with gemini extensions install https://github.com/zerobounce/zerobounce-mcp.</description>
+</item>
+<item>
+<title>Trek — via awesome-gemini-cli</title>
+<link>https://trekdesktop.com?utm_source=awesome-gemini-cli&amp;utm_medium=referral</link>
+<guid isPermaLink="false">https://trekdesktop.com?utm_source=awesome-gemini-cli&amp;utm_medium=referral#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Free, open-source (Apache-2.0) native desktop app for macOS, Windows and Linux (a preview) that runs Gemini CLI over ACP alongside Claude Code, Codex, OpenCode, Cursor, Copilot and other agents, from one inbox, with approvals, per-turn diffs with undo, an optional git worktree per thread and an iPhone companion app. With a Gemini API key, other agents and schedules can drive Gemini CLI too; signed in with a personal Google account, it runs only in threads you drive yourself.</description>
+</item>
+<item>
+<title>Tesseract — via awesome-gemini-cli</title>
+<link>https://tesseract.dev/?utm_source=ox08vg</link>
+<guid isPermaLink="false">https://tesseract.dev/?utm_source=ox08vg#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Free desktop app (macOS, Windows, Linux) that runs Gemini CLI in one window alongside Claude Code, Codex, OpenCode and 10 more coding agents, on your own Google, Claude or ChatGPT plan. Closed-source.</description>
+</item>
+<item>
+<title>Termalin — via awesome-gemini-cli</title>
+<link>https://termal.in/mcp/?utm_source=awesome-gemini-cli&amp;utm_medium=referral</link>
+<guid isPermaLink="false">https://termal.in/mcp/?utm_source=awesome-gemini-cli&amp;utm_medium=referral#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hosted MCP server that lets Gemini CLI manage your own Linux servers: run commands and background jobs, read and edit files over SFTP, query databases, read metrics and alerts and check deployments on the servers you connected through Termalin, without giving the agent an SSH key; every connection has a command policy (full / allowlist / read-only) and an audit log. 36 tools, remote Streamable HTTP with OAuth (gemini mcp add --transport http termalin https://termal.in/mcp) or an API key. Paid from $8/month, 14-day trial without a card. Extension with a GEMINI.md and ten Agent Skills: gemini extensions install https://github.com/termalinapp/termalin-plugin</description>
+</item>
+<item>
+<title>StackVersus AI Limits — via awesome-gemini-cli</title>
+<link>https://getstackversus.com/limits/google-ai</link>
+<guid isPermaLink="false">https://getstackversus.com/limits/google-ai#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Google AI plan prices and their published Gemini and Antigravity CLI usage limits next to Claude Code, Codex and Cursor plans, each quoted from the vendor page with its source and check date.</description>
+</item>
+<item>
+<title>Sniptide — via awesome-gemini-cli</title>
+<link>https://github.com/Dino-Kupinic/sniptide</link>
+<guid isPermaLink="false">https://github.com/Dino-Kupinic/sniptide#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Gemini CLI extension for Sniptide, an open-source, self-hostable pastebin with optional end-to-end encrypted pastes: connects the hosted Sniptide MCP server so Gemini can search, read and save your code snippets and collections. Works with a self-hosted instance too. AGPL-3.0 (MCP and CLI packages MIT). Install: gemini extensions install https://github.com/Dino-Kupinic/sniptide.</description>
+</item>
+<item>
+<title>Siebly Crypto Exchange API skill — via awesome-gemini-cli</title>
+<link>https://github.com/sieblyio/agent-skills</link>
+<guid isPermaLink="false">https://github.com/sieblyio/agent-skills#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Agent Skill (SKILL.md) for writing Node.js and TypeScript code against the Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken, HTX and Hyperliquid REST and WebSocket APIs with Siebly's open-source SDKs. Order code is built with dry run as the default mode. Install with npx skills add sieblyio/agent-skills -a gemini-cli, which writes it to ~/.agents/skills. MIT.</description>
+</item>
+<item>
+<title>Sandscale — via awesome-gemini-cli</title>
+<link>https://sandscale.dev/sandboxes/mcp</link>
+<guid isPermaLink="false">https://sandscale.dev/sandboxes/mcp#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Remote MCP server (Streamable HTTP, OAuth 2.1) at https://mcp.sandscale.dev/mcp that creates a Firecracker microVM sandbox per task, runs commands and moves files in it, with every call recorded in an audit log. Free plan.</description>
+</item>
+<item>
+<title>RockDesk — via awesome-gemini-cli</title>
+<link>https://github.com/rockdesk-io/rockdesk-skill</link>
+<guid isPermaLink="false">https://github.com/rockdesk-io/rockdesk-skill#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>AI-native remote control MCP server (18 stdio tools: rds mcp / npx -y rockdesk-mcp) and Gemini CLI extension (gemini extensions install https://github.com/rockdesk-io/rockdesk-skill): run shell commands with real exit codes and background tasks, copy/sync files, mount remote directories (1-RTT), capture screenshots and drive mouse/keyboard, and forward TCP ports, serial ports, and USB devices across Windows, macOS, Linux, and Android by 9-digit device ID (peer-to-peer E2E encrypted, no public IP or open ports).</description>
+</item>
+<item>
+<title>RestoSignals — via awesome-gemini-cli</title>
+<link>https://restosignals.com/restoapi?utm_source=awesome-gemini-cli&amp;utm_medium=referral</link>
+<guid isPermaLink="false">https://restosignals.com/restoapi?utm_source=awesome-gemini-cli&amp;utm_medium=referral#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hosted MCP server that finds US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and new-business filings, with owner contact. Tools: coverage, new_openings, venue_signals, watch_area. Works with Gemini CLI: gemini mcp add --transport http restosignals https://api.restosignals.com/mcp --header &quot;X-API-Key: pk_YOUR_KEY&quot; (free key, no card).</description>
+</item>
+<item>
+<title>QRdx — via awesome-gemini-cli</title>
+<link>https://qrdx.dev/docs/developers/mcp?utm_source=awesome-gemini-cli&amp;utm_medium=referral</link>
+<guid isPermaLink="false">https://qrdx.dev/docs/developers/mcp?utm_source=awesome-gemini-cli&amp;utm_medium=referral#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hosted MCP server for styled QR codes with a scan score, barcodes, and Wi-Fi, contact and payment codes, returned as SVG and PNG. No account or key: gemini mcp add --transport http qrdx https://mcp.qrdx.dev/mcp.</description>
+</item>
+<item>
+<title>Pushary — via awesome-gemini-cli</title>
+<link>https://github.com/Pushary/gemini-cli-extension</link>
+<guid isPermaLink="false">https://github.com/Pushary/gemini-cli-extension#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Gemini CLI extension for Pushary's hosted MCP server (OAuth sign-in, no API key): Gemini asks you a question and waits for your answer from your phone or Mac, and sends you a push when a long task finishes or fails. Paid plans with a 3-day trial. Install: gemini extensions install https://github.com/Pushary/gemini-cli-extension, then /mcp auth pushary.</description>
+</item>
+<item>
+<title>PinnFeed — via awesome-gemini-cli</title>
+<link>https://pinnfeed.io/docs/mcp?utm_source=awesome-gemini-cli&amp;utm_medium=referral</link>
+<guid isPermaLink="false">https://pinnfeed.io/docs/mcp?utm_source=awesome-gemini-cli&amp;utm_medium=referral#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hosted MCP server that lets Gemini CLI read real-time Pinnacle odds (13 sports, no-vig fair odds, closing lines), plus REST and WebSocket APIs. Remote Streamable HTTP with an API key; free plan $0 (REST, 30 s delay), paid real-time plans from $49/mo (USD). Add with: gemini mcp add --transport http pinnfeed https://pinnfeed.io/mcp --header &quot;Authorization: Bearer YOUR_KEY&quot;.</description>
+</item>
+<item>
+<title>Pilothouse — via awesome-gemini-cli</title>
+<link>https://github.com/aemresrbyk/pilothouse</link>
+<guid isPermaLink="false">https://github.com/aemresrbyk/pilothouse#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Free, open-source desktop app (macOS, Windows, Linux) that runs Gemini CLI next to Claude Code, Codex and opencode in real terminal tabs, puts every approval prompt in one inbox, and lets you answer from an iPhone app or any browser, end-to-end encrypted.</description>
+</item>
+<item>
+<title>Lacuna Research MCP — via awesome-gemini-cli</title>
+<link>https://github.com/tiptreesystems/lacuna-research-mcp</link>
+<guid isPermaLink="false">https://github.com/tiptreesystems/lacuna-research-mcp#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Search machine-learning papers and trace code repositories to the papers they implement. Connect to the hosted server with gemini mcp add --transport http lacuna-research https://lacuna.tiptreesystems.com/api/mcp.</description>
+</item>
+<item>
+<title>Kreatix — via awesome-gemini-cli</title>
+<link>https://github.com/abrahimceylan/kreatix-mcp</link>
+<guid isPermaLink="false">https://github.com/abrahimceylan/kreatix-mcp#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Schedule and publish videos and text posts to many Instagram, TikTok, YouTube, Facebook, X, LinkedIn and Pinterest accounts at once from Gemini CLI, move or cancel them, and read views and follower stats. Remote Streamable HTTP server with OAuth sign-in. Setup: gemini mcp add --transport http --scope user kreatix https://api.kreatix.cc/mcp, then /mcp auth kreatix.</description>
+</item>
+<item>
+<title>Keepfold — via awesome-gemini-cli</title>
+<link>https://github.com/alenissacsam-2/keepfold</link>
+<guid isPermaLink="false">https://github.com/alenissacsam-2/keepfold#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Local memory that Gemini CLI shares with Claude, Cursor, Codex and other MCP apps, kept as plain Markdown and JSONL notes in a folder you pick (it opens as an Obsidian vault). A hook adds related notes to the first message of each Gemini CLI chat, and the MCP tools read and save notes as you work. No account, no telemetry, MIT. The Windows installer connects Gemini CLI in one click; macOS and Linux run from source.</description>
+</item>
+<item>
+<title>FreeAITokens — via awesome-gemini-cli</title>
+<link>https://github.com/timchosen/freeaitokens</link>
+<guid isPermaLink="false">https://github.com/timchosen/freeaitokens#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Runs Gemini CLI (npx freeaitokens gemini) on the free tiers of AI providers through one local endpoint that speaks the Gemini API, switching provider when one hits its limit.</description>
+</item>
+<item>
+<title>Codo — via awesome-gemini-cli</title>
+<link>https://github.com/DomaAI/Codo</link>
+<guid isPermaLink="false">https://github.com/DomaAI/Codo#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Open-source (Apache-2.0) terminal agent and desktop app for macOS, Windows and Linux that drives Gemini CLI, Claude Code, Codex, ACP agents, any OpenAI-compatible API or a local model from one conversation on your own plans. When one plan hits its limit the same turn continues on the next brain; agent teams can compare, split work, cross review and vote.</description>
+</item>
+<item>
+<title>Clips Kitty — via awesome-gemini-cli</title>
+<link>https://github.com/ColinGPT9/clips-studio</link>
+<guid isPermaLink="false">https://github.com/ColinGPT9/clips-studio#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Local stdio MCP server built into Clips Kitty, a free, open-source (AGPL-3.0) Windows app that turns long videos and Twitch, Kick or YouTube VODs into captioned 9:16 clips on your own PC. Lets Gemini CLI queue a video or a local file, follow the job, read the clips it chose and export one (21 tools, no API key). Add it with gemini mcp add clips-kitty &lt;path to the app's resources\backend\api.exe&gt; mcp while the app is open.</description>
+</item>
+<item>
+<title>Atom — via awesome-gemini-cli</title>
+<link>https://github.com/Arnav8452/atom</link>
+<guid isPermaLink="false">https://github.com/Arnav8452/atom#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Pixel mascot for Antigravity CLI (agy), the successor to Gemini CLI. Lives in the status line as a one-line face or a big pixel sprite (switch with atom-toggle) and reacts to thinking, tool calls, moods and per-model quota limits; also stands on the Antigravity app's prompt bar. Python stdlib only, no network calls, MIT.</description>
+</item>
+<item>
+<title>ArchLang — via awesome-gemini-cli</title>
+<link>https://github.com/ChanMeng666/archlang</link>
+<guid isPermaLink="false">https://github.com/ChanMeng666/archlang#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Gemini CLI extension for ArchLang, floor plans as code: Gemini writes a plain-text .arch file and the compiler draws a dimensioned plan (SVG, DXF, PDF) and reports what is wrong. Bundles the ArchLang MCP server (compile, describe, lint, validate, fix and more). MIT. Install: gemini extensions install https://github.com/ChanMeng666/archlang.</description>
+</item>
+<item>
+<title>Apex verify — via awesome-gemini-cli</title>
+<link>https://github.com/apex-engine-dev/apex-verify</link>
+<guid isPermaLink="false">https://github.com/apex-engine-dev/apex-verify#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Open source (Apache-2.0) check that an agent's change is really done. An AfterAgent hook runs when Gemini CLI finishes: a second model writes checks from the task without seeing the change, proves they fail on the old code, and answers ready / not ready with evidence. Needs no API key: it can use your signed-in Gemini CLI as the checker. Also a CLI, GitHub Action and MCP server.</description>
+</item>
+<item>
+<title>AlphaOSINT Google Jobs — via awesome-gemini-cli</title>
+<link>https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-jobs</link>
+<guid isPermaLink="false">https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-jobs#2026-12-01</guid>
+<pubDate>Tue, 1 Dec 2026 06:00:00 +0000</pubDate>
+<description>Remote MCP server for Gemini CLI that searches Google Jobs by keyword and location and returns each posting's title, company, location, posting age, apply links and full description through https://mcp.apify.com/?tools=johnvc/Google-Jobs-Scraper.</description>
+</item>
+</channel>
+</rss>
