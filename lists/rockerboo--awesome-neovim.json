@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"731d90a8268e10aae9563dd7045f11b2b43e56e5ef50d06519a2a6f62761ce41\"",
+  "etag": "W/\"14845fcb8e368864eb1cd85c88569ae00b916f5622fdd4a9485112c783214562\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -737,6 +737,15 @@
       "name": "mason-org/mason.nvim",
       "url": "https://github.com/mason-org/mason.nvim",
       "description": "Easily install and manage LSP servers, DAP servers, linters, and formatters.",
+      "section": [
+        "LSP"
+      ]
+    },
+    {
+      "key": "https://github.com/sontungexpt/mason-scout",
+      "name": "sontungexpt/mason-scout",
+      "url": "https://github.com/sontungexpt/mason-scout",
+      "description": "Discover and get recommendations for Mason packages based on your development workflow.",
       "section": [
         "LSP"
       ]

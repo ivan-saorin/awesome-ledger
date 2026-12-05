@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"3fe76c2e633ed4e3bc0661108f4f0c37c175341dcf191cb8998f27f63e8ecb9b\"",
+  "etag": "W/\"61e2e9fe11b53e845d8d67ce4269b40927ea823e564b923537dd0ceed615d5b1\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -611,6 +611,15 @@
       "name": "Tangsible",
       "url": "https://github.com/claude42/tangsible",
       "description": "An interactive workbench for Ansible to run and debug playbooks, inspect variables and their origins, render Jinja2 templates, manage vaulted variables, build execution environments - and more.",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/ammar-hassoun/envmap",
+      "name": "EnvMap",
+      "url": "https://github.com/ammar-hassoun/envmap",
+      "description": "Self-hosted DevOps control plane that keeps versioned playbooks and host groups, runs ansible-playbook in check mode or for real on a schedule or by hand, and keeps every run's command and full output.",
       "section": [
         "Tools"
       ]

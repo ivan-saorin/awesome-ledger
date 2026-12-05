@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"2f28e92dd466c15eba2203ccab18bdf583861f0334bf30c5b6cd83caf37646cf\"",
+  "etag": "W/\"f48b7c3fa3ba0045497c18ad657f7059f7ca47b99da27341896f1974391e0c7d\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -170,6 +170,15 @@
       "name": "Falsehoods about Ethereum",
       "url": "https://gist.github.com/spalladino/a349f0ca53dbb5fc3914243aaf7ea8c6",
       "description": "Misconceptions and common pitfalls in contract programming.",
+      "section": [
+        "Cryptocurrency"
+      ]
+    },
+    {
+      "key": "https://web3isgoinggreat.com/single/user-trying-to-swap-5-in-stablecoins-via-decentral-bank-ends-up-with-10-trillion",
+      "name": "User trying to swap $5 in stablecoins via Decentral Bank ends up with \"$10 trillion\"",
+      "url": "https://www.web3isgoinggreat.com/single/user-trying-to-swap-5-in-stablecoins-via-decentral-bank-ends-up-with-10-trillion",
+      "description": "Falsehoods Web3 developers believe about decimals: a refund with a misplaced decimal point returned $5 trillion instead of $5, twice.",
       "section": [
         "Cryptocurrency"
       ]
@@ -350,6 +359,15 @@
       "name": "Critical and Significant Dates",
       "url": "https://web.archive.org/web/20150908004245/http://www.merlyn.demon.co.uk/critdate.htm",
       "description": "From Y2K to the overflow of 32-bit seconds from Unix epoch, a list of special date to watch for depending on the system.",
+      "section": [
+        "Dates and Time"
+      ]
+    },
+    {
+      "key": "https://news.ycombinator.com/item?id=18039910",
+      "name": "TrueTime is not easily replicated",
+      "url": "https://news.ycombinator.com/item?id=18039910",
+      "description": "Google staffs the clock service behind Spanner with sixteen senior SREs, who “had take measures up to and including calling the USAF and telling them their satellites are fucked up”.",
       "section": [
         "Dates and Time"
       ]

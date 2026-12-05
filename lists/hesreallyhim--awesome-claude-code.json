@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"2240764f64450c148e38c4a6b54252ef5395d7a751925490199265e5d5c78368\"",
+  "etag": "W/\"6a4995babd1967714ba3a5fb223370127e0502c2f357618fff7c97399cecf58b\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1589,6 +1589,33 @@
       ]
     },
     {
+      "key": "https://github.com/Christian-Katzmann/app-it",
+      "name": "app-it",
+      "url": "https://github.com/Christian-Katzmann/app-it",
+      "description": "by Christian-Katzmann - A Claude Code plugin skill that turns a local web project or a hosted web app URL into an ad-hoc-signed macOS .app with its own Dock icon and a native WKWebView window. It inspects the project, copies tested launcher templates, keeps the dev server warm on window close and frees the port on quit.",
+      "section": [
+        "Skills"
+      ]
+    },
+    {
+      "key": "https://github.com/edonadei/caliper",
+      "name": "Caliper",
+      "url": "https://github.com/edonadei/caliper",
+      "description": "by Emrick Donadei - Evaluation harness for agent skills that runs Claude Code (or other agent CLIs) k times per task in isolated homes, with and without the skill. Each attempt is graded by an LLM judge or Python assertions",
+      "section": [
+        "Skills"
+      ]
+    },
+    {
+      "key": "https://github.com/santifer/career-ops",
+      "name": "career-ops",
+      "url": "https://github.com/santifer/career-ops",
+      "description": "by santifer - A job-search pipeline that runs as a Claude Code skill and plugin. It scans company career portals, scores each posting against your CV in a structured A-H report, tailors ATS-readable CV and cover-letter PDFs, drafts outreach, and tracks applications locally. It drafts; you submit.",
+      "section": [
+        "Skills"
+      ]
+    },
+    {
       "key": "https://github.com/JuliusBrussee/caveman",
       "name": "Caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
@@ -1602,6 +1629,15 @@
       "name": "Claude Code Infrastructure Showcase",
       "url": "https://github.com/diet103/claude-code-infrastructure-showcase",
       "description": "by diet103 - A remarkably innovative approach to working with Skills, the centerpiece of which being a technique that leverages hooks to ensure that Claude intelligently selects and activates the appropriate Skill given the current context. Well-documented and adaptable to different projects and workflows.",
+      "section": [
+        "Skills"
+      ]
+    },
+    {
+      "key": "https://github.com/neuralinitiative/claude-dnd-skill",
+      "name": "claude-dnd-skill",
+      "url": "https://github.com/neuralinitiative/claude-dnd-skill",
+      "description": "by Bobby-Gray - A plugin that makes Claude a persistent D&D 5e Dungeon Master: real-RNG dice, combat and condition tracking, 2014/2024 rulesets, PDF module import with enforced story beats, campaign state that survives context compaction, and an optional TV/phone display companion for in-person play.",
       "section": [
         "Skills"
       ]
@@ -1629,6 +1665,15 @@
       "name": "fable-mode",
       "url": "https://github.com/mrtooher/fable-mode",
       "description": "by mrtooher - A Claude skill that activates Fable-style agentic behavior: explicit multi-stage planning, sub-agent delegation, and self-verification.",
+      "section": [
+        "Skills"
+      ]
+    },
+    {
+      "key": "https://github.com/aklofas/kicad-happy",
+      "name": "kicad-happy",
+      "url": "https://github.com/aklofas/kicad-happy",
+      "description": "by Andrew Klofas - Skills for KiCad electronics design review. Stdlib-only Python analyzers parse schematics, PCB layouts and Gerbers into structured findings (power tree, ESD coverage, filters), plus EMC pre-compliance checks, SPICE simulation of detected subcircuits, BOM sourcing, and JLCPCB/PCBWay fab prep.",
       "section": [
         "Skills"
       ]

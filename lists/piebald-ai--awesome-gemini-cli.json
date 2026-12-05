@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"1022f502b3023299a165b9d379f497b7073f074cec899b4562170fdcf9c39ea3\"",
+  "etag": "W/\"ed201f43f31e05939d99820e58da128b83288e4573ac1a54d88a27f1daad25f4\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -161,6 +161,15 @@
       "name": "Gerdr",
       "url": "https://github.com/gerdr-dev/gerdr",
       "description": "Free, open-source (MIT) desktop, browser and phone GUI that runs Gemini CLI over ACP (gemini --acp) alongside Claude Code, Codex, Antigravity CLI, opencode and pi, in splits and tabs. You can move a conversation from Claude Code to Gemini CLI and keep going, and panels like Superagent hand Slack/Feishu requests to agents.",
+      "section": [
+        "Interfaces"
+      ]
+    },
+    {
+      "key": "https://paneherd.com",
+      "name": "Paneherd",
+      "url": "https://paneherd.com/?utm_source=awesome-gemini-cli&utm_medium=referral",
+      "description": "Free, open-source (MIT) VS Code and Cursor extension that runs Gemini CLI side by side with Claude Code, Codex, Copilot, Antigravity and other agents in a grid of editor terminals, each pane optionally in its own git worktree. Live status and the permission inbox cover Claude Code and Codex; Gemini CLI panes run as plain terminals.",
       "section": [
         "Interfaces"
       ]
@@ -3271,6 +3280,42 @@
       ]
     },
     {
+      "key": "https://sendforme.co",
+      "name": "SendForMe",
+      "url": "https://sendforme.co/?ref=awesome-gemini-cli",
+      "description": "SendForMe lets your AI agent mail real paper letters. See the exact proof, then we print it, mail it First-Class or Certified and track it. Remote Streamable HTTP MCP server with OAuth sign-in. Paid, $2.49 per letter. Install: gemini mcp add --transport http sendforme https://sendforme.co/mcp",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://github.com/Eventtia/connect-mcp-server",
+      "name": "Eventtia MCP",
+      "url": "https://github.com/Eventtia/connect-mcp-server",
+      "description": "Official remote MCP server for the Eventtia event management platform: 51 tools to manage events, attendees, registrations, agendas, check-ins and payments. Streamable HTTP with OAuth 2.1 sign-in (/mcp auth eventtia); requires an Eventtia account. Install as a Gemini CLI extension: gemini extensions install https://github.com/Eventtia/connect-mcp-server, or add with: gemini mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://mimikflow.com/features/mcp",
+      "name": "MimikFlow",
+      "url": "https://mimikflow.com/features/mcp?utm_source=awesome-gemini-cli&utm_medium=referral",
+      "description": "Hosted MCP server for MimikFlow, an AI SDR for LinkedIn B2B prospecting: check account, campaign and pipeline status, search prospects and add them to a campaign, approve drafted messages, read and answer prospect conversations, adjust targeting and see booked meetings. Remote Streamable HTTP with OAuth sign-in; the server is closed source. Requires a MimikFlow Pro plan or higher (from €97/month), 14-day free trial without a card. Add with gemini mcp add --transport http mimikflow https://mimikflow.com/api/mcp, or install the extension with gemini extensions install https://github.com/mohamedalani/mimikflow-mcp, then /mcp auth mimikflow.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://github.com/shivanshmehendiratta/groundsocial-mcp",
+      "name": "Groundsocial",
+      "url": "https://github.com/shivanshmehendiratta/groundsocial-mcp",
+      "description": "Hosted MCP server and Gemini CLI extension for public social and web data: Reddit, X, TikTok, Instagram, YouTube (comments and transcripts), LinkedIn, Bluesky, Hacker News, Google and 70+ more platforms as JSON, one read-only tool per endpoint, filterable with ?platforms=. API key or OAuth (/mcp auth groundsocial); 100 free credits, then prepaid. Install: gemini extensions install https://github.com/shivanshmehendiratta/groundsocial-mcp.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
       "key": "https://github.com/josstei/maestro-orchestrate",
       "name": "Maestro",
       "url": "https://github.com/josstei/maestro-orchestrate",
@@ -3338,6 +3383,15 @@
       "name": "StackVersus AI Limits",
       "url": "https://getstackversus.com/limits/google-ai",
       "description": "Google AI plan prices and their published Gemini and Antigravity CLI usage limits next to Claude Code, Codex and Cursor plans, each quoted from the vendor page with its source and check date.",
+      "section": [
+        "Documentation & Examples"
+      ]
+    },
+    {
+      "key": "https://terminalblog.com/agents-md",
+      "name": "AGENTS.md examples for every coding agent (TerminalBlog)",
+      "url": "https://terminalblog.com/agents-md/",
+      "description": "Copy-paste rules files for five agents, including a GEMINI.md for Gemini CLI, plus a table of which instruction file each agent reads and how nested and global files load.",
       "section": [
         "Documentation & Examples"
       ]

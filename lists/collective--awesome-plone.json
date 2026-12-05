@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"72a779740b99f0a20b2c39c67a996653a3a020982ff105a26b5825f1c90c7111\"",
+  "etag": "W/\"7a631c8eea6068c10c4ee3fd0be7cda08ef1db45b7cafe7bb034046efcf30119\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -601,7 +601,7 @@
       "key": "https://github.com/collective/collective.wavesurfer",
       "name": "collective.wavesurfer",
       "url": "https://github.com/collective/collective.wavesurfer",
-      "description": "Implementation of https://wavesurfer.xyz/ audio player for Plone.",
+      "description": "Implementation of Wavesurfer audio player for Plone.",
       "section": [
         "Media"
       ]
@@ -1108,6 +1108,24 @@
       "description": "A set of add-ons that replace the ZODB and the catalog with PostgreSQL and stores objects as queryable JSONB and can delegate image scaling to Thumbor.",
       "section": [
         "Sysadmin"
+      ]
+    },
+    {
+      "key": "https://plone.github.io/plone-client",
+      "name": "plone-client",
+      "url": "https://plone.github.io/plone-client",
+      "description": "A Python library, command line client, and MCP for Plone sites, built on plone.restapi.",
+      "section": [
+        "AI"
+      ]
+    },
+    {
+      "key": "https://github.com/plone/plone-doc-style-skill",
+      "name": "plone-doc-style",
+      "url": "https://github.com/plone/plone-doc-style-skill",
+      "description": "Plone documentation style guide as an installable Claude Code skill: Diataxis, MyST, TOC planning, gap analysis.",
+      "section": [
+        "AI"
       ]
     },
     {
