@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"5b33843f2089620411e4bea709d7c475d5c9e61093549fc8e2e78cf3733fd914\"",
+  "etag": "W/\"2b86f3383f6f3f07d0fe590e30047e5ddcd895e0c1a8b8e3b9d8100e83c8979f\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1398,6 +1398,16 @@
       "name": "Simple Comic",
       "url": "https://apps.apple.com/us/app/simple-comic/id1497435571?platform=mac",
       "description": "EBook reader for PDF, CBZ, and CBR formats with Live Text search.",
+      "section": [
+        "Reading and Writing Tools",
+        "Ebooks"
+      ]
+    },
+    {
+      "key": "https://voxcarrel.com",
+      "name": "VoxCarrel",
+      "url": "https://voxcarrel.com/",
+      "description": "Native library manager for audiobooks, ebooks and comics that keeps files in ordinary folders and collects Kindle, Kobo and Audible highlights.",
       "section": [
         "Reading and Writing Tools",
         "Ebooks"
@@ -4804,6 +4814,15 @@
       ]
     },
     {
+      "key": "https://myxterm.org",
+      "name": "MyXterm",
+      "url": "https://myxterm.org",
+      "description": "Open-source SSH client and connection manager with tabbed SSH, Telnet and serial terminals, an SFTP panel, tunnels and built-in RDP and VNC tabs.",
+      "section": [
+        "Terminal Apps"
+      ]
+    },
+    {
       "key": "https://lokyr.dev",
       "name": "Lokyr",
       "url": "https://lokyr.dev",
@@ -5664,6 +5683,16 @@
       "name": "CloudApp",
       "url": "https://www.getcloudapp.com/",
       "description": "Work at the speed of sight.",
+      "section": [
+        "Design and Product",
+        "Screenshot Tools"
+      ]
+    },
+    {
+      "key": "https://dingkit.dev",
+      "name": "DingCode",
+      "url": "https://dingkit.dev",
+      "description": "885 KB native Swift/AppKit screen-pin overlay and zero-dependency stdio MCP server that hands Claude Code, Cursor, and Codex exact UI coordinates, on-device Vision OCR, and DOM selectors without wasting tokens on full-screen PNGs.",
       "section": [
         "Design and Product",
         "Screenshot Tools"
@@ -7342,7 +7371,7 @@
       "key": "https://bullfighterstudio.com/usagebar",
       "name": "Usagebar",
       "url": "https://bullfighterstudio.com/usagebar",
-      "description": "Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai and DeepSeek usage limits, plus when they reset.",
+      "description": "Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen and DeepSeek usage limits, plus when they reset.",
       "section": [
         "AI Tools"
       ]
@@ -7631,6 +7660,16 @@
       "name": "Adium",
       "url": "https://adium.im/",
       "description": "Free instant messaging application for Mac OS X. Connect to AIM, MSN, SMPP, Yahoo and more.",
+      "section": [
+        "Communication",
+        "Collaboration and Team Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/ahmetmemiguven/Bellcote",
+      "name": "Bellcote",
+      "url": "https://github.com/ahmetmemiguven/Bellcote",
+      "description": "Unofficial native menu bar client for WhatsApp Web, built in SwiftUI with a Liquid Glass popover.",
       "section": [
         "Communication",
         "Collaboration and Team Tools"
@@ -9010,6 +9049,15 @@
       ]
     },
     {
+      "key": "https://spotube.org",
+      "name": "Spotube",
+      "url": "https://spotube.org",
+      "description": "Cross-platform, open-source music streaming app powered by plugins, with synced lyrics and downloadable tracks.",
+      "section": [
+        "Audio and Video Tools"
+      ]
+    },
+    {
       "key": "https://stremio.com",
       "name": "Stremio",
       "url": "https://www.stremio.com/",
@@ -10222,6 +10270,15 @@
       ]
     },
     {
+      "key": "https://donutbrowser.com",
+      "name": "Donut Browser",
+      "url": "https://donutbrowser.com/",
+      "description": "Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry.",
+      "section": [
+        "Browsers"
+      ]
+    },
+    {
       "key": "https://librewolf.net",
       "name": "LibreWolf",
       "url": "https://librewolf.net",
@@ -10550,6 +10607,15 @@
       "name": "ScreenTranslate",
       "url": "https://screentranslate.filient.ai/",
       "description": "Capture any area or select text to translate instantly, fully on-device.",
+      "section": [
+        "Translation Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/crismakes/Seven",
+      "name": "Seven",
+      "url": "https://github.com/crismakes/Seven",
+      "description": "Menu bar tool that translates text directly on screenshots, with annotation and on-device OCR.",
       "section": [
         "Translation Tools"
       ]
@@ -11243,6 +11309,15 @@
       "name": "Windscribe",
       "url": "https://windscribe.com",
       "description": "VPN and proxy service with ad blocking and flexible server switching.",
+      "section": [
+        "Proxy and VPN Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/ProxedService/zapret2-mac",
+      "name": "Zapret2Mac",
+      "url": "https://github.com/ProxedService/zapret2-mac",
+      "description": "Menu bar app that restores YouTube and Discord when an ISP filters them with DPI, using the zapret2 engine without a VPN.",
       "section": [
         "Proxy and VPN Tools"
       ]
@@ -13952,10 +14027,30 @@
       ]
     },
     {
+      "key": "https://freshen.gatheon.com",
+      "name": "Freshen",
+      "url": "https://freshen.gatheon.com",
+      "description": "Updates every app in /Applications from its own feed, Homebrew, GitHub or the App Store, keeps the old version 3 days for rollback, and installs hand-checked picks.",
+      "section": [
+        "Utilities",
+        "General Tools"
+      ]
+    },
+    {
       "key": "https://httrack.com",
       "name": "HTTrack",
       "url": "https://www.httrack.com",
       "description": "Useful tool for downloading a whole website and offline browsing.",
+      "section": [
+        "Utilities",
+        "General Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/syky27/hue-configurator",
+      "name": "Hue Configurator",
+      "url": "https://github.com/syky27/hue-configurator",
+      "description": "Set up a Philips Hue home: rooms and zones, scenes, switch and motion sensor programs, firmware updates and bridge backups, over the local network only.",
       "section": [
         "Utilities",
         "General Tools"
@@ -16132,6 +16227,16 @@
       ]
     },
     {
+      "key": "https://github.com/Guf-Hub/blankly",
+      "name": "Blankly",
+      "url": "https://github.com/Guf-Hub/blankly",
+      "description": "Create a new file or folder in the open Finder folder from a hotkey or the right-click menu, with your own templates.",
+      "section": [
+        "Utilities",
+        "Finder Tools"
+      ]
+    },
+    {
       "key": "https://sindresorhus.com/command-x",
       "name": "Command X",
       "url": "https://sindresorhus.com/command-x",
@@ -16146,6 +16251,16 @@
       "name": "Default Folder X",
       "url": "https://www.stclairsoft.com/DefaultFolderX/index.html",
       "description": "Quick access to your files and folders in every app.",
+      "section": [
+        "Utilities",
+        "Finder Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/vp-k/explorer-for-mac",
+      "name": "Explorer for Mac",
+      "url": "https://github.com/vp-k/explorer-for-mac",
+      "description": "Native file manager that works like Windows 11 File Explorer, with Enter to open, F2 to rename, real cut and paste, and an address bar you can type a path into.",
       "section": [
         "Utilities",
         "Finder Tools"
@@ -16716,6 +16831,16 @@
       "name": "Fan Curve",
       "url": "https://github.com/8thlyr/fan-curve",
       "description": "Open-source fan curve controller for Apple Silicon Macs that sets fan speed from CPU temperature.",
+      "section": [
+        "Utilities",
+        "System Related Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/HanryYu/Fannic",
+      "name": "Fannic",
+      "url": "https://github.com/HanryYu/Fannic",
+      "description": "Native macOS fan controller for predictable Mac cooling: custom temperature curves, thermal-aware menu bar with timed speed overrides, and a fail-safe XPC helper.",
       "section": [
         "Utilities",
         "System Related Tools"

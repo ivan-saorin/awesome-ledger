@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"03a51c06f73332a8968121d99d46b6ac5d99971242259a18269d6abbea601aa2\"",
+  "etag": "W/\"dc9a3e1719ca7da6c4a2738a06eef33c8d23d1f76a3ca5ea87b4b7f7d6e86365\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -3280,6 +3280,15 @@
       ]
     },
     {
+      "key": "https://github.com/tdslite/tdslite",
+      "name": "tdslite",
+      "url": "https://github.com/tdslite/tdslite",
+      "description": "Header-only C++11 client for Microsoft SQL Server that runs in 2 KB of RAM, from Arduino boards to Linux. [MIT] website",
+      "section": [
+        "Database"
+      ]
+    },
+    {
       "key": "https://github.com/tidesdb/tidesdb",
       "name": "TidesDB",
       "url": "https://github.com/tidesdb/tidesdb",
@@ -5758,7 +5767,7 @@
       "key": "https://github.com/kgabis/parson",
       "name": "parson",
       "url": "https://github.com/kgabis/parson",
-      "description": "Parson is a lighweight json library written in C. [MIT]",
+      "description": "Parson is a lightweight json library written in C. [MIT]",
       "section": [
         "JSON"
       ]
@@ -6371,6 +6380,15 @@
       "name": "Boost.Multiprecision",
       "url": "https://github.com/boostorg/multiprecision",
       "description": "provides higher-range/precision integer, rational and floating-point types in C++, header-only or with GMP/MPFR/LibTomMath backends. [Boost] website",
+      "section": [
+        "Math"
+      ]
+    },
+    {
+      "key": "https://github.com/Rinzii/ccmath",
+      "name": "CCMath",
+      "url": "https://github.com/Rinzii/ccmath",
+      "description": "A header-only C++17 library for fast, accurate compile-time and runtime mathematics. [Apache-2.0 WITH LLVM-exception]",
       "section": [
         "Math"
       ]

@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"a21d9c18a5a0629b444e9865d37b0c1fd8dee19107c69ac5af4b4d9dccceef6c\"",
+  "etag": "W/\"b5b1cc37ec6bd756667de5d51f32f5cee6f3ec006a9675feac8cc4b40249ffc7\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -17,6 +17,15 @@
       "name": "alacritty",
       "url": "https://github.com/alacritty/alacritty",
       "description": "A cross-platform, GPU enhanced terminal emulator",
+      "section": [
+        "Applications"
+      ]
+    },
+    {
+      "key": "https://github.com/alecvs3/MossDL",
+      "name": "alecvs3/MossDL",
+      "url": "https://github.com/alecvs3/MossDL",
+      "description": "Cross-platform Tauri download manager with a multi-connection Rust transfer core, userspace WireGuard/proxy per-download routing, and file-host exploration",
       "section": [
         "Applications"
       ]
@@ -6035,6 +6044,16 @@
       ]
     },
     {
+      "key": "https://github.com/yazeed/proc-cli",
+      "name": "yazeed/proc-cli",
+      "url": "https://github.com/yazeed/proc-cli",
+      "description": "[proc-cli] - Semantic CLI tool for process management. Target by port, PID, name or path.",
+      "section": [
+        "Applications",
+        "System tools"
+      ]
+    },
+    {
       "key": "https://github.com/ynqa/jnv",
       "name": "ynqa/jnv",
       "url": "https://github.com/ynqa/jnv",
@@ -6849,6 +6868,16 @@
       "name": "nomino",
       "url": "https://github.com/yaa110/nomino",
       "description": "Batch rename utility for developers",
+      "section": [
+        "Applications",
+        "Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/Ntarasiuk/glass",
+      "name": "Ntarasiuk/glass",
+      "url": "https://github.com/Ntarasiuk/glass",
+      "description": "Low-latency remote desktop for macOS, Windows and Linux, used from any browser over WebTransport and WebCodecs.",
       "section": [
         "Applications",
         "Utilities"
@@ -7745,6 +7774,16 @@
       ]
     },
     {
+      "key": "https://github.com/Derrors/iphone-control",
+      "name": "Derrors/iphone-control",
+      "url": "https://github.com/Derrors/iphone-control",
+      "description": "Single-binary daemon, MCP server and live browser viewer for letting AI agents control real iPhones and iPads over USB or Wi-Fi from Linux or macOS without Xcode or jailbreak (native AX/HID/60 fps video on iOS 27+, auto-resigning WDA on iOS 17–26), with multi-device parallel instances, live task steering and approval guards.",
+      "section": [
+        "Applications",
+        "Workflow Automation"
+      ]
+    },
+    {
       "key": "https://github.com/holon-run/holon",
       "name": "holon-run/holon",
       "url": "https://github.com/holon-run/holon",
@@ -8337,6 +8376,15 @@
       "name": "Wilfred/difftastic",
       "url": "https://github.com/Wilfred/difftastic",
       "description": "[difftastic] - A structural diff tool that understands syntax, supporting 30+ programming languages",
+      "section": [
+        "Development tools"
+      ]
+    },
+    {
+      "key": "https://github.com/youdie006/sessionwiki",
+      "name": "youdie006/sessionwiki",
+      "url": "https://github.com/youdie006/sessionwiki",
+      "description": "[sessionwiki] - Search every AI coding session already on disk (Claude Code, Codex, Gemini CLI, OpenCode and more) and trace a file back to the conversation that wrote it. One local binary, no embeddings",
       "section": [
         "Development tools"
       ]
@@ -12815,16 +12863,6 @@
       ]
     },
     {
-      "key": "https://github.com/hyperi-io/scalo-rs",
-      "name": "hyperi-io/scalo-rs",
-      "url": "https://github.com/hyperi-io/scalo-rs",
-      "description": "[scalo] - Runtime for Rust services. It has layered config, redacted structured logs and health probes. It supports Prometheus and OpenTelemetry metrics. Its transports are Kafka, gRPC and HTTP.",
-      "section": [
-        "Libraries",
-        "Configuration"
-      ]
-    },
-    {
       "key": "https://github.com/Kixunil/configure_me",
       "name": "Kixunil/configure_me",
       "url": "https://github.com/Kixunil/configure_me",
@@ -14805,6 +14843,16 @@
       ]
     },
     {
+      "key": "https://github.com/Stranger6667/css-inline",
+      "name": "Stranger6667/css-inline",
+      "url": "https://github.com/Stranger6667/css-inline",
+      "description": "[css-inline] - Fast CSS inlining for HTML emails",
+      "section": [
+        "Libraries",
+        "Email"
+      ]
+    },
+    {
       "key": "https://github.com/tweedegolf/mailcrab",
       "name": "tweedegolf/mailcrab",
       "url": "https://github.com/tweedegolf/mailcrab",
@@ -15995,6 +16043,16 @@
       ]
     },
     {
+      "key": "https://github.com/emgyrz/colorsys.rs",
+      "name": "emgyrz/colorsys.rs",
+      "url": "https://github.com/emgyrz/colorsys.rs",
+      "description": "[colorsys] - Color conversion and manipulation: RGB, HSL, CMYK and ANSI 256 colors, hex and CSS strings, no_std",
+      "section": [
+        "Libraries",
+        "Graphics"
+      ]
+    },
+    {
       "key": "https://github.com/harfbuzz/harfrust",
       "name": "harfbuzz/harfrust",
       "url": "https://github.com/harfbuzz/harfrust",
@@ -17039,16 +17097,6 @@
       "name": "hyperium/tonic",
       "url": "https://github.com/hyperium/tonic",
       "description": "A native gRPC client & server implementation with async/await support",
-      "section": [
-        "Libraries",
-        "Network programming"
-      ]
-    },
-    {
-      "key": "https://github.com/pygrpc/pygrpc-native",
-      "name": "pygrpc/pygrpc-native",
-      "url": "https://github.com/pygrpc/pygrpc-native",
-      "description": "Drop-in grpcio server for Python that runs HTTP/2 and gRPC in Rust, outside the GIL",
       "section": [
         "Libraries",
         "Network programming"
@@ -18519,6 +18567,16 @@
       "name": "CurrySoftware/perlin",
       "url": "https://github.com/CurrySoftware/perlin",
       "description": "[perlin] - A lazy, zero-allocation and data-agnostic Information Retrieval library",
+      "section": [
+        "Libraries",
+        "Text search"
+      ]
+    },
+    {
+      "key": "https://github.com/LEVOGNE/airust",
+      "name": "LEVOGNE/airust",
+      "url": "https://github.com/LEVOGNE/airust",
+      "description": "[airust] - In-memory knowledge engine with BM25 and TF-IDF search, optional hybrid semantic retrieval, reranking and a read-only MCP server for AI agents",
       "section": [
         "Libraries",
         "Text search"

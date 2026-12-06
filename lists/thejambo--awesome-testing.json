@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"537fc50baf5e24131f220cb1377e5331f170fca35c0a2a8b913d602992d1a536\"",
+  "etag": "W/\"d3dec64f6b6d8c71b7a798288a924373a73d3e63000d3b26dd149334415a5fe3\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1304,6 +1304,16 @@
       ]
     },
     {
+      "key": "https://github.com/rebaseandpanic/progon",
+      "name": "progon",
+      "url": "https://github.com/rebaseandpanic/progon",
+      "description": "A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.",
+      "section": [
+        "Software",
+        "Test Execution Infrastructure"
+      ]
+    },
+    {
       "key": "https://github.com/xseman/coverage",
       "name": "coverage",
       "url": "https://github.com/xseman/coverage",
@@ -1338,6 +1348,16 @@
       "name": "pytest-glow-report",
       "url": "https://github.com/godhiraj-code/pytest-glow-report",
       "description": "Open source (MIT) pytest plugin that writes HTML and JSON reports and keeps run history in SQLite.",
+      "section": [
+        "Software",
+        "Test Report Diagnostics"
+      ]
+    },
+    {
+      "key": "https://github.com/supercorp-ai/supercov",
+      "name": "Supercov",
+      "url": "https://github.com/supercorp-ai/supercov",
+      "description": "Open source (MIT) per-test line, branch and MC/DC coverage and mutation testing for the test command a project already runs, in eight languages.",
       "section": [
         "Software",
         "Test Report Diagnostics"

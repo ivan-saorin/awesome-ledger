@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"91b7f97b17d833ee4b783928b449ddc5c3a0e40310e26a3a55e623ba64f42625\"",
+  "etag": "W/\"e0401f9adfc1775c3a0fc661d99fa0b0fad6fdefbde8b06e45bad234b68c541f\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1217,6 +1217,15 @@
       ]
     },
     {
+      "key": "https://github.com/fukamachi/tomlet",
+      "name": "tomlet",
+      "url": "https://github.com/fukamachi/tomlet/",
+      "description": "A TOML v1.0.0 parser for Common Lisp.",
+      "section": [
+        "TOML"
+      ]
+    },
+    {
       "key": "https://github.com/ruricolist/FXML",
       "name": "FXML",
       "url": "https://github.com/ruricolist/FXML",
@@ -1293,6 +1302,15 @@
       "name": "cl-excel",
       "url": "https://github.com/gwangjinkim/cl-excel",
       "description": "a modern and powerful Common Lisp library for reading and writing Microsoft Excel .xlsx and LibreOffice .ods files. MIT.",
+      "section": [
+        "XML"
+      ]
+    },
+    {
+      "key": "https://github.com/kagetora66/cl-docx",
+      "name": "cl-docx",
+      "url": "https://github.com/kagetora66/cl-docx/",
+      "description": "Simple Reader and Writer for docx files written in Common Lisp. Gpl3.0, 2026.",
       "section": [
         "XML"
       ]
@@ -2516,6 +2534,24 @@
       ]
     },
     {
+      "key": "https://aminet.net/package/dev/lang/amilisp",
+      "name": "on Aminet",
+      "url": "http://aminet.net/package/dev/lang/amilisp",
+      "description": ".",
+      "section": [
+        "Other implementations"
+      ]
+    },
+    {
+      "key": "https://github.com/mdbergmann/amilisp",
+      "name": "AmiLisp",
+      "url": "https://github.com/mdbergmann/amilisp",
+      "description": "a compact, portable Common Lisp with native binaries for macOS, Linux and Windows as well as the Amiga family: AmigaOS 3+ (68020+) and MorphOS (PPC). A bytecode VM written in portable C, with an optional native JIT (arm64, m68k). Apache2.",
+      "section": [
+        "Other implementations"
+      ]
+    },
+    {
       "key": "https://cons.org/cmucl",
       "name": "CMUCL",
       "url": "http://www.cons.org/cmucl/",
@@ -2570,9 +2606,9 @@
       ]
     },
     {
-      "key": "https://sr.ht/~hajovonta/cl-sourcery",
+      "key": "https://github.com/hajovonta/cl-sourcery",
       "name": "cl-sourcery",
-      "url": "https://sr.ht/~hajovonta/cl-sourcery/",
+      "url": "https://github.com/hajovonta/cl-sourcery",
       "description": "Intercepts all standard CL definition forms (defun, defmacro, defclass, defstruct, etc.) to capture and store the exact source as written — including whitespace, comments, and formatting. MIT. Built with LLMs.",
       "section": [
         "Lisp parsers"
@@ -2950,15 +2986,6 @@
       ]
     },
     {
-      "key": "https://github.com/s-expressionists/Khazern",
-      "name": "Khazern",
-      "url": "https://github.com/s-expressionists/Khazern",
-      "description": "An implementation of CL:LOOP that can be used in any CL implementation without replacing the core CL:LOOP, is extensible and has a \"batteries included\" extension system with many useful iteration constructs.",
-      "section": [
-        "Iteration"
-      ]
-    },
-    {
       "key": "https://shinmera.github.io/for",
       "name": "for",
       "url": "https://shinmera.github.io/for/",
@@ -3035,6 +3062,24 @@
       "name": "gmap",
       "url": "https://github.com/slburson/misc-extensions",
       "description": "A concise and extensible iteration facility that has the advantage of integrating well with FSet (see the Data Structures section), as it was written by the same author. In Quicklisp as part of misc-extensions. Public domain.",
+      "section": [
+        "Iteration"
+      ]
+    },
+    {
+      "key": "https://github.com/s-expressionists/Khazern",
+      "name": "Khazern",
+      "url": "https://github.com/s-expressionists/Khazern",
+      "description": "An implementation of CL:LOOP that can be used in any CL implementation without replacing the core CL:LOOP, is extensible and has a \"batteries included\" extension system with many useful iteration constructs.",
+      "section": [
+        "Iteration"
+      ]
+    },
+    {
+      "key": "https://github.com/Gleefre/loop-continue",
+      "name": "loop-continue",
+      "url": "https://github.com/Gleefre/loop-continue",
+      "description": "the well known \"continue\" keyword for loop, as well as tag and go. Supports multiple implementations. Apache2.0.",
       "section": [
         "Iteration"
       ]
@@ -4950,6 +4995,15 @@
       ]
     },
     {
+      "key": "https://shinmera.com/docs/deploy-command-line",
+      "name": "deploy-command-line",
+      "url": "https://shinmera.com/docs/deploy-command-line/",
+      "description": "a simple command line arguments handling system to quickly extend your program shipped with Deploy and provide a set of extra commands that users might find useful.",
+      "section": [
+        "Deployment"
+      ]
+    },
+    {
       "key": "https://shinmera.github.io/deploy",
       "name": "deploy",
       "url": "https://shinmera.github.io/deploy",
@@ -5202,6 +5256,16 @@
       "name": "mito-email-auth",
       "url": "https://github.com/40ants/mito-email-auth",
       "description": "Helper to authenticate a website's users by sending them unique code by email.",
+      "section": [
+        "Web development utilities",
+        "User login and password management"
+      ]
+    },
+    {
+      "key": "https://github.com/Jach/anansi",
+      "name": "anansi",
+      "url": "https://github.com/Jach/anansi/",
+      "description": "Rate-limited function calls with special support for mitigating potential denial of service on web login forms. Unlicence.",
       "section": [
         "Web development utilities",
         "User login and password management"
@@ -5547,9 +5611,9 @@
       ]
     },
     {
-      "key": "https://sr.ht/~hajovonta/cl-oauth2",
+      "key": "https://github.com/hajovonta/cl-oauth2",
       "name": "cl-oauth2",
-      "url": "https://sr.ht/~hajovonta/cl-oauth2/",
+      "url": "https://github.com/hajovonta/cl-oauth2/",
       "description": "OAuth 2.0 and OpenID Connect client library for Common Lisp. Supports authorization code (with PKCE), client credentials, device authorization, token refresh, JWT verification (RS256/ES256/HS256), OIDC discovery, and token caching. MIT.",
       "section": [
         "Others",
@@ -6485,6 +6549,24 @@
       ]
     },
     {
+      "key": "https://github.com/glenneth1/CLatter",
+      "name": "CLatter",
+      "url": "https://github.com/glenneth1/CLatter",
+      "description": "IRC client, the gilt Git TUI, and more.",
+      "section": [
+        "Readline, ncurses and other graphical TUI helpers"
+      ]
+    },
+    {
+      "key": "https://github.com/parenworks/charmed",
+      "name": "charmed",
+      "url": "https://github.com/parenworks/charmed",
+      "description": "Pure-Lisp ANSI terminal control library - no ncurses dependency. MIT.",
+      "section": [
+        "Readline, ncurses and other graphical TUI helpers"
+      ]
+    },
+    {
       "key": "https://github.com/bradleyjensen/shcl",
       "name": "shcl",
       "url": "https://github.com/bradleyjensen/shcl",
@@ -7373,6 +7455,13 @@
       "section": []
     },
     {
+      "key": "https://github.com/denzuko/sunny-side",
+      "name": "sunny-side",
+      "url": "https://github.com/denzuko/sunny-side/",
+      "description": "A minimal pure-Lisp Gherkin engine -- parses .feature files and runs each Scenario as an ordinary FiveAM test. BSD_3Clause.",
+      "section": []
+    },
+    {
       "key": "https://github.com/neil-lindquist/CI-Utils",
       "name": "CI-utils",
       "url": "https://github.com/neil-lindquist/CI-Utils",
@@ -7767,9 +7856,9 @@
       ]
     },
     {
-      "key": "https://sr.ht/~hajovonta/cl-codegraph",
+      "key": "https://github.com/hajovonta/cl-codegraph",
       "name": "cl-codegraph",
-      "url": "https://sr.ht/~hajovonta/cl-codegraph/",
+      "url": "https://github.com/hajovonta/cl-codegraph",
       "description": "Automatic Knowledge Graph of Common Lisp code via live image introspection.",
       "section": [
         "Developer utilities"
@@ -8077,6 +8166,15 @@
       "name": "git-api",
       "url": "https://codeberg.org/fourier/git-api",
       "description": "Common Lisp library to access a git repository. It doesn't need git or libgit installed. BSD.",
+      "section": [
+        "Git"
+      ]
+    },
+    {
+      "key": "https://github.com/genworks/ingot",
+      "name": "ingot",
+      "url": "https://github.com/genworks/ingot/",
+      "description": "Git in Common Lisp, repositories byte-for-byte the ones C Git makes, with no git binary and no subprocess. Built with LLMs. MIT.",
       "section": [
         "Git"
       ]

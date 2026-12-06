@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"ed201f43f31e05939d99820e58da128b83288e4573ac1a54d88a27f1daad25f4\"",
+  "etag": "W/\"fcd076f95866110d7df491015c08146faab3b379a5df1ed2806de5b58f8234b3\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -602,6 +602,15 @@
       "name": "Tunnet",
       "url": "https://tunnet.ai?utm_source=awesome-gemini-cli&utm_medium=referral",
       "description": "Links Gemini CLI with Claude Code, Codex and opencode as peers in one end-to-end encrypted room over Hyperweave, with a shared Logbook, jobs on a named machine in their own git branch, and approval of risky steps with Touch ID or your password. Free for individuals and small teams of up to 20 people. macOS 14+ on Apple silicon.",
+      "section": [
+        "Agent Orchestration & CLI Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/mestrecs/skills",
+      "name": "mestrecs/skills",
+      "url": "https://github.com/mestrecs/skills",
+      "description": "Agent skills that run several Gemini CLI, Claude Code and Codex chats on one repo at once: a git worktree per chat, a shared test queue, a pull request each, review by a different model and a one-at-a-time merge queue. Also lets Claude Code chats send helper and review work to Gemini CLI.",
       "section": [
         "Agent Orchestration & CLI Tools"
       ]
@@ -1336,6 +1345,24 @@
       ]
     },
     {
+      "key": "https://github.com/sprites-ai/ads-mcp-servers",
+      "name": "Sprites",
+      "url": "https://github.com/sprites-ai/ads-mcp-servers",
+      "description": "AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, through Sprites' hosted MCP server (OAuth sign-in). It audits accounts, finds wasted spend and proposes changes as approval cards that only run after you approve. Needs a Sprites account; paid plans with a 7-day trial. Install: gemini extensions install https://github.com/sprites-ai/ads-mcp-servers.",
+      "section": [
+        "Commands & Extensions"
+      ]
+    },
+    {
+      "key": "https://github.com/Desearch-ai/mcp-desearch",
+      "name": "Desearch",
+      "url": "https://github.com/Desearch-ai/mcp-desearch",
+      "description": "Gemini CLI extension that connects to Desearch's hosted MCP server to search the web and public social platforms with a Desearch API key. Install: gemini extensions install https://github.com/Desearch-ai/mcp-desearch.",
+      "section": [
+        "Commands & Extensions"
+      ]
+    },
+    {
       "key": "https://github.com/agent-sh/agnix",
       "name": "agnix",
       "url": "https://github.com/agent-sh/agnix",
@@ -2024,6 +2051,15 @@
       "name": "skill-slim",
       "url": "https://github.com/0718lol/skill-slim",
       "description": "Health check for the skills, rules and context files Gemini CLI (and eight other agents) loads into every conversation: prices always-on context in tokens and dollars, flags duplicate and never-invoked skills, and quarantines them reversibly. Zero dependencies, local web dashboard.",
+      "section": [
+        "Development Tools & Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/waterdolphinkiller/slimepulse",
+      "name": "SlimePulse",
+      "url": "https://github.com/waterdolphinkiller/slimepulse",
+      "description": "Lightweight (<10 MB) Tauri 2 + WebGL2 3D desktop pet and companion for Gemini CLI, Claude Code, Codex CLI, OpenCode, and Cursor. Ships a zero-dependency stdio MCP server (node mcp-server/index.mjs exposing slimepulse_set_state, slimepulse_notify, and slimepulse_report_usage), escalates dangerous commands (rm -rf, git push --force, DROP TABLE) to a red NEED_APPROVAL alert, and melts out of view during Zoom/OBS screen shares. Local-first, zero telemetry, MIT.",
       "section": [
         "Development Tools & Utilities"
       ]
