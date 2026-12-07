@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"b5b1cc37ec6bd756667de5d51f32f5cee6f3ec006a9675feac8cc4b40249ffc7\"",
+  "etag": "W/\"0b1715077869df30e0e35cbc7634f920eb3290a42fa53b9a87a795c97e8c8fe7\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1938,6 +1938,16 @@
       "name": "Qrlew/qrlew",
       "url": "https://github.com/Qrlew/qrlew",
       "description": "[qrlew] - The SQL-to-SQL Differential Privacy layer",
+      "section": [
+        "Applications",
+        "Database"
+      ]
+    },
+    {
+      "key": "https://github.com/Rana718/FyroDB",
+      "name": "Rana718/FyroDB",
+      "url": "https://github.com/Rana718/FyroDB",
+      "description": "Redis-compatible (RESP2) in-memory database with a PostgreSQL query-cache proxy, thread-per-core",
       "section": [
         "Applications",
         "Database"
@@ -6084,6 +6094,16 @@
       ]
     },
     {
+      "key": "https://github.com/yuefdev/ssd-sentinel",
+      "name": "yuefdev/ssd-sentinel",
+      "url": "https://github.com/yuefdev/ssd-sentinel",
+      "description": "SSD & HDD health monitor, SMART diagnostics, disk benchmark, LBA surface scanner, and read-only NTFS file recovery desktop app for Windows",
+      "section": [
+        "Applications",
+        "System tools"
+      ]
+    },
+    {
       "key": "https://github.com/stav121/tasklet",
       "name": "tasklet",
       "url": "https://github.com/stav121/tasklet",
@@ -6108,6 +6128,16 @@
       "name": "CatVinci-Studio/Textus",
       "url": "https://github.com/CatVinci-Studio/Textus",
       "description": "A WYSIWYG Markdown editor for macOS, Windows and Linux built with Tauri 2, with math, Mermaid and an optional AI writing assistant.",
+      "section": [
+        "Applications",
+        "Text editors"
+      ]
+    },
+    {
+      "key": "https://github.com/devot-notes/devot",
+      "name": "devot-notes/devot",
+      "url": "https://github.com/devot-notes/devot",
+      "description": "Local-first Markdown notes app for macOS and iOS built with Tauri and Rust, with live preview, end-to-end encrypted sync, plugins, themes, and a built-in MCP bridge for AI tools.",
       "section": [
         "Applications",
         "Text editors"
@@ -8291,6 +8321,15 @@
       ]
     },
     {
+      "key": "https://github.com/rcieri/glab-tui",
+      "name": "rcieri/glab-tui",
+      "url": "https://github.com/rcieri/glab-tui",
+      "description": "[glab-tui-crate] - A terminal UI for GitLab and GitHub built on top of glab and gh to manage issues, merge/pull requests, CI pipelines, runners, and releases",
+      "section": [
+        "Development tools"
+      ]
+    },
+    {
       "key": "https://github.com/reflex-search/reflex",
       "name": "reflex-search/reflex",
       "url": "https://github.com/reflex-search/reflex",
@@ -8703,6 +8742,16 @@
       "name": "dtolnay/cargo-expand",
       "url": "https://github.com/dtolnay/cargo-expand",
       "description": "Expand macros in your source code",
+      "section": [
+        "Development tools",
+        "Build system"
+      ]
+    },
+    {
+      "key": "https://github.com/liuchong/cargo-x",
+      "name": "liuchong/cargo-x",
+      "url": "https://github.com/liuchong/cargo-x",
+      "description": "[cargo-x] - A lightweight cargo subcommand to run project-defined commands.",
       "section": [
         "Development tools",
         "Build system"
@@ -10966,6 +11015,17 @@
       ]
     },
     {
+      "key": "https://github.com/AntigmaLabs/ante",
+      "name": "AntigmaLabs/ante",
+      "url": "https://github.com/AntigmaLabs/ante",
+      "description": "[ante-llm] - Streaming LLM client for the Anthropic, OpenAI, Gemini and Chat Completions APIs with OpenAI-compatible provider profiles (DeepSeek, GLM, Kimi, MiniMax, Qwen); the model layer of the Ante coding agent.",
+      "section": [
+        "Libraries",
+        "Artificial Intelligence",
+        "OpenAI"
+      ]
+    },
+    {
       "key": "https://github.com/awakenworks/awaken",
       "name": "awakenworks/awaken",
       "url": "https://github.com/awakenworks/awaken",
@@ -11696,7 +11756,7 @@
       "key": "https://github.com/hit-box/hitbox",
       "name": "hit-box/hitbox",
       "url": "https://github.com/hit-box/hitbox",
-      "description": "A declarative cache orchestration framework with HTTP middleware and multi-tier backends",
+      "description": "[hitbox] - A declarative cache orchestration framework with HTTP middleware and multi-tier backends",
       "section": [
         "Libraries",
         "Caching"

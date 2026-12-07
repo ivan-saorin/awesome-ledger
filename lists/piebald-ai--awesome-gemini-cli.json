@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"fcd076f95866110d7df491015c08146faab3b379a5df1ed2806de5b58f8234b3\"",
+  "etag": "W/\"77a278b395e47dad06a7b6a38bd92a1b41e99bf536b25a1b8b004e2551391baa\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -170,6 +170,15 @@
       "name": "Paneherd",
       "url": "https://paneherd.com/?utm_source=awesome-gemini-cli&utm_medium=referral",
       "description": "Free, open-source (MIT) VS Code and Cursor extension that runs Gemini CLI side by side with Claude Code, Codex, Copilot, Antigravity and other agents in a grid of editor terminals, each pane optionally in its own git worktree. Live status and the permission inbox cover Claude Code and Codex; Gemini CLI panes run as plain terminals.",
+      "section": [
+        "Interfaces"
+      ]
+    },
+    {
+      "key": "https://shiftstage.app/r/awesome-gemini-cli",
+      "name": "ShiftStage",
+      "url": "https://shiftstage.app/r/awesome-gemini-cli",
+      "description": "Native iPhone, iPad and Apple Watch app with a small macOS agent that lets you answer and start Gemini CLI sessions running on your own Mac (and Claude Code, Codex, Qwen Code, opencode, Grok Build and Antigravity CLI): the session as a chat, approvals as buttons, plus a real terminal, files, git and processes. Free for one Mac on your own Wi-Fi, subscription for access from anywhere. Closed-source.",
       "section": [
         "Interfaces"
       ]
@@ -1363,6 +1372,15 @@
       ]
     },
     {
+      "key": "https://github.com/sightradar-hq/sightradar-skills",
+      "name": "SightRadar skills",
+      "url": "https://github.com/sightradar-hq/sightradar-skills",
+      "description": "Gemini CLI extension with 7 Agent Skills for the SightRadar face recognition API: find every photo a person appears in from one selfie, compare two faces, detect faces, bulk-index galleries and delete face data. Needs a SightRadar API key (paid API). Install: gemini extensions install https://github.com/sightradar-hq/sightradar-skills.",
+      "section": [
+        "Commands & Extensions"
+      ]
+    },
+    {
       "key": "https://github.com/agent-sh/agnix",
       "name": "agnix",
       "url": "https://github.com/agent-sh/agnix",
@@ -2065,6 +2083,15 @@
       ]
     },
     {
+      "key": "https://github.com/naimkatiman/continuous-improvement",
+      "name": "continuous-improvement",
+      "url": "https://github.com/naimkatiman/continuous-improvement",
+      "description": "Hooks and skills for coding agents, installed into Gemini CLI with npx continuous-improvement install --target gemini --hooks: refuses destructive commands and blind edits, keeps a local log of tool calls, and loads saved lessons at session start. Gemini CLI runs the hooks only in a trusted folder.",
+      "section": [
+        "Development Tools & Utilities"
+      ]
+    },
+    {
       "key": "https://openinaiagent.com",
       "name": "Open in AI Agent for Gmail",
       "url": "https://openinaiagent.com/?utm_source=awesome-gemini-cli&utm_medium=referral",
@@ -2276,6 +2303,15 @@
       "name": "GoodMemory",
       "url": "https://github.com/hjqcan/GoodMemory",
       "description": "Local-first durable memory for Gemini CLI through standalone MCP, with scoped recall, provenance and trace inspection, and explicit forgetting. Read-only by default with opt-in governed writes; install with npm install -g goodmemory@0.7.5 and follow the Gemini CLI setup guide.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://github.com/Tivrin/tivrin-mcp-server",
+      "name": "Tivrin MCP",
+      "url": "https://github.com/Tivrin/tivrin-mcp-server",
+      "description": "Zero-auth remote Streamable HTTP MCP server (https://tivrin.com/mcp/public, Official MCP Registry io.github.Tivrin/tivrin-mcp-server) exposing 600,000+ direct-employer open roles across 33,000+ companies and employer-stated salary benchmarks. Works with Gemini CLI: gemini mcp add --transport http tivrin https://tivrin.com/mcp/public.",
       "section": [
         "MCP Servers"
       ]
@@ -3352,6 +3388,33 @@
       ]
     },
     {
+      "key": "https://webscraper.apexflowlabs.com/integrations/gemini-cli.html",
+      "name": "Apex Flow Web Scraper",
+      "url": "https://webscraper.apexflowlabs.com/integrations/gemini-cli.html?utm_source=awesome-gemini-cli&utm_medium=referral",
+      "description": "Hosted MCP server for web scraping in Gemini CLI: add one httpUrl entry with a bearer API key to settings.json, then read pages as clean Markdown, crawl and map sites, search the web and check pages for changes. Firecrawl-compatible API; 1,000 free credits.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://docs.simafri.com/en/suite/assistant-ia",
+      "name": "Simafri Suite",
+      "url": "https://docs.simafri.com/en/suite/assistant-ia/",
+      "description": "Hosted MCP server for Simafri Suite, business email on your own domain: Gemini CLI reads, searches, replies to, forwards, schedules and files mail and works helpdesk tickets, with the rights of the person who connected it. Streamable HTTP at https://suite-mcp.simafri.com/mcp, with OAuth sign-in or a Bearer API key; add it with gemini mcp add --transport http simafri-suite https://suite-mcp.simafri.com/mcp.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://hirebase.org/docs/mcp-server",
+      "name": "Hirebase",
+      "url": "https://www.hirebase.org/docs/mcp-server?utm_source=awesome-gemini-cli&utm_medium=referral",
+      "description": "Hosted MCP server and Gemini CLI extension for live job postings collected from employers' own career pages and 80+ ATSs: search 7M+ jobs by title, skills, location, salary and seniority, read a posting in full, look up companies, and get salary percentiles, top hiring companies and top skills for any search. OAuth sign-in or API key; free plan.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
       "key": "https://github.com/josstei/maestro-orchestrate",
       "name": "Maestro",
       "url": "https://github.com/josstei/maestro-orchestrate",
@@ -3428,6 +3491,15 @@
       "name": "AGENTS.md examples for every coding agent (TerminalBlog)",
       "url": "https://terminalblog.com/agents-md/",
       "description": "Copy-paste rules files for five agents, including a GEMINI.md for Gemini CLI, plus a table of which instruction file each agent reads and how nested and global files load.",
+      "section": [
+        "Documentation & Examples"
+      ]
+    },
+    {
+      "key": "https://ethan-cur.github.io/claude-code-custom-base-url/gemini",
+      "name": "Gemini CLI / Antigravity CLI with a custom Gemini endpoint",
+      "url": "https://ethan-cur.github.io/claude-code-custom-base-url/gemini/",
+      "description": "Base URL rules (/gemini vs /gemini/v1beta), GEMINI_API_KEY, settings.json and 404 fixes for Gemini CLI, Antigravity CLI, @google/genai and OpenCode. Worked example uses a paid third-party API service that the author runs.",
       "section": [
         "Documentation & Examples"
       ]

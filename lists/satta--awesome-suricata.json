@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"e1b90592b44988f53f9fa17be3c8c7f62354f7539b84d43865f2b8e2477113fb\"",
+  "etag": "W/\"a9d4aac0f77ac7157ec6d1cea8cb8b554cfeb23fa7ddeeac0ba0bf924ef930e3\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -665,6 +665,15 @@
       "name": "Shovel",
       "url": "https://github.com/FCSC-FR/shovel",
       "description": "Web interface to explore Suricata EVE outputs, with a primary focus on network analysis in CTF competitions.",
+      "section": [
+        "Systems Using Suricata"
+      ]
+    },
+    {
+      "key": "https://github.com/matijazezelj/nib",
+      "name": "NIDS in a Box",
+      "url": "https://github.com/matijazezelj/nib",
+      "description": "Docker Compose stack combining Suricata with CrowdSec-driven firewall blocking, Vector/VictoriaLogs log storage and Grafana dashboards.",
       "section": [
         "Systems Using Suricata"
       ]

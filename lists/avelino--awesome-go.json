@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"4a548fcabb436ddb89ecb9264c2c59db53acdc5d01b8ad33054f0285d63b638e\"",
+  "etag": "W/\"1c571fcd0e6998409c41496cd87325d8f414aa3e11812aad29751080346e3a22\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -3092,6 +3092,15 @@
       "name": "drone",
       "url": "https://github.com/drone/drone",
       "description": "Drone is a Continuous Integration platform built on Docker, written in Go.",
+      "section": [
+        "Continuous Integration"
+      ]
+    },
+    {
+      "key": "https://github.com/fini-net/gh-observer",
+      "name": "gh-observer",
+      "url": "https://github.com/fini-net/gh-observer",
+      "description": "Terminal watcher for GitHub PR checks and Actions runs that shows queue latency, runtimes, and ETAs from job history.",
       "section": [
         "Continuous Integration"
       ]

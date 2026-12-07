@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"96dde6d9faceb94b5583909f05d16753d57f9848eafc83403b605fe036000097\"",
+  "etag": "W/\"fa11e39b1f54f8dfa79380dd13ca82455f1160434851c5c60e4ae966c77e3c0d\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -67,16 +67,6 @@
       ]
     },
     {
-      "key": "https://meetmagento.asia",
-      "name": "Meet Magento Malaysia",
-      "url": "https://www.meetmagento.asia/",
-      "description": "🫡 - Meet Magento event series — Malaysia.",
-      "section": [
-        "Events: Meet the community",
-        "Meet Magento"
-      ]
-    },
-    {
       "key": "https://nl.meet-magento.com",
       "name": "Meet Magento Netherlands",
       "url": "https://nl.meet-magento.com/",
@@ -97,20 +87,30 @@
       ]
     },
     {
-      "key": "https://meetmagento.pl",
-      "name": "Meet Magento Poland",
-      "url": "https://meetmagento.pl/",
-      "description": "🫡 - Meet Magento event series — Poland.",
+      "key": "https://meet-magento.co.uk",
+      "name": "Meet Magento UK",
+      "url": "https://meet-magento.co.uk/",
+      "description": "🫡 - Meet Magento event series — UK.",
       "section": [
         "Events: Meet the community",
         "Meet Magento"
       ]
     },
     {
-      "key": "https://meet-magento.co.uk",
-      "name": "Meet Magento UK",
-      "url": "https://meet-magento.co.uk/",
-      "description": "🫡 - Meet Magento event series — UK.",
+      "key": "https://meetmagento.asia",
+      "name": "Meet Magento Malaysia",
+      "url": "https://www.meetmagento.asia/",
+      "description": "Meet Magento event series — Malaysia.",
+      "section": [
+        "Events: Meet the community",
+        "Meet Magento"
+      ]
+    },
+    {
+      "key": "https://meetmagento.pl",
+      "name": "Meet Magento Poland",
+      "url": "https://meetmagento.pl/",
+      "description": "Meet Magento event series — Poland.",
       "section": [
         "Events: Meet the community",
         "Meet Magento"
@@ -292,6 +292,15 @@
       ]
     },
     {
+      "key": "https://github.com/run-as-root/magento2-message-queue-retry",
+      "name": "RabbitMQ Retry Mechanism",
+      "url": "https://github.com/run-as-root/magento2-message-queue-retry",
+      "description": "🫡 - Magento 2 extension that brings possibility to retry RabbitMQ failed messages.",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
       "key": "https://github.com/faradey/madock",
       "name": "madock",
       "url": "https://github.com/faradey/madock",
@@ -368,15 +377,6 @@
       "name": "Migrate DB Magento 2 Commerce to Magento 2 Open-Source",
       "url": "https://github.com/opengento/magento2-downgrade-ee-ce",
       "description": "Migrate a Magento 2 Commerce database to Magento 2 Open Source.",
-      "section": [
-        "Tools"
-      ]
-    },
-    {
-      "key": "https://github.com/run-as-root/magento2-message-queue-retry",
-      "name": "RabbitMQ Retry Mechanism",
-      "url": "https://github.com/run-as-root/magento2-message-queue-retry",
-      "description": "Magento 2 extension that brings possibility to retry RabbitMQ failed messages.",
       "section": [
         "Tools"
       ]
@@ -494,7 +494,7 @@
       "key": "https://github.com/olegkoval/magento2-regenerate_url_rewrites",
       "name": "magento2-regenerate_url_rewrites",
       "url": "https://github.com/olegkoval/magento2-regenerate_url_rewrites",
-      "description": "🫡 - Console command to regenerate the URL rewrites of products and categories.",
+      "description": "🔥 🫡 - Console command to regenerate the URL rewrites of products and categories.",
       "section": [
         "Open Source Extensions",
         "Development Utilities"
@@ -565,6 +565,16 @@
       "name": "Magento 2 Prometheus Exporter",
       "url": "https://github.com/run-as-root/magento2-prometheus-exporter",
       "description": "🫡 - Prometheus Exporter for common Magento data.",
+      "section": [
+        "Open Source Extensions",
+        "Development Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/magebitcom/magento2-mcp-module",
+      "name": "Magento 2 MCP Module",
+      "url": "https://github.com/magebitcom/magento2-mcp-module",
+      "description": "🫡 - Extensible MCP server module that lets MCP-compatible AI agents work with a store.",
       "section": [
         "Open Source Extensions",
         "Development Utilities"
@@ -665,16 +675,6 @@
       "name": "Rest Client",
       "url": "https://github.com/zepgram/module-rest",
       "description": "Technical Magento 2 module providing simple development pattern, configurations and optimizations to make REST API requests toward external services based on Guzzle Client.",
-      "section": [
-        "Open Source Extensions",
-        "Development Utilities"
-      ]
-    },
-    {
-      "key": "https://github.com/magebitcom/magento2-mcp-module",
-      "name": "Magento 2 MCP Module",
-      "url": "https://github.com/magebitcom/magento2-mcp-module",
-      "description": "Extensible MCP server module that lets MCP-compatible AI agents work with a store.",
       "section": [
         "Open Source Extensions",
         "Development Utilities"
@@ -1031,6 +1031,16 @@
       ]
     },
     {
+      "key": "https://github.com/CoullWorks/magento2-catalog-infinite-scroll",
+      "name": "magento2-catalog-infinite-scroll",
+      "url": "https://github.com/CoullWorks/magento2-catalog-infinite-scroll",
+      "description": "🫡 - AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.",
+      "section": [
+        "Open Source Extensions",
+        "CMS"
+      ]
+    },
+    {
       "key": "https://github.com/opengento/magento2-gdpr",
       "name": "Opengento GDPR",
       "url": "https://github.com/opengento/magento2-gdpr",
@@ -1071,20 +1081,20 @@
       ]
     },
     {
-      "key": "https://github.com/CoullWorks/magento2-catalog-infinite-scroll",
-      "name": "magento2-catalog-infinite-scroll",
-      "url": "https://github.com/CoullWorks/magento2-catalog-infinite-scroll",
-      "description": "AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.",
+      "key": "https://github.com/mageplaza/magento-2-smtp",
+      "name": "Mageplaza SMTP",
+      "url": "https://github.com/mageplaza/magento-2-smtp",
+      "description": "🔥 🫡 - Send transactional emails through a custom SMTP server, with an email log.",
       "section": [
         "Open Source Extensions",
-        "CMS"
+        "Marketing"
       ]
     },
     {
       "key": "https://github.com/magepal/magento2-google-tag-manager",
       "name": "Google Tag Manager",
       "url": "https://github.com/magepal/magento2-google-tag-manager",
-      "description": "🔥 🫡 - Google Tag Manager (GTM) with Data Layer for Magento 2.",
+      "description": "🫡 - Google Tag Manager (GTM) with Data Layer for Magento 2.",
       "section": [
         "Open Source Extensions",
         "Marketing"
@@ -1131,30 +1141,20 @@
       ]
     },
     {
-      "key": "https://github.com/run-as-root/ACP-for-Magento-2",
-      "name": "ACP-for-Magento-2",
-      "url": "https://github.com/run-as-root/ACP-for-Magento-2",
-      "description": "Agentic Commerce Protocol integration, with a product feed for AI shopping agents.",
-      "section": [
-        "Open Source Extensions",
-        "Marketing"
-      ]
-    },
-    {
       "key": "https://github.com/mage-os/module-shopping-feed",
       "name": "Mage-OS Shopping Feed",
       "url": "https://github.com/mage-os/module-shopping-feed",
-      "description": "Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling.",
+      "description": "🫡 - Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling.",
       "section": [
         "Open Source Extensions",
         "Marketing"
       ]
     },
     {
-      "key": "https://github.com/mageplaza/magento-2-smtp",
-      "name": "Mageplaza SMTP",
-      "url": "https://github.com/mageplaza/magento-2-smtp",
-      "description": "Send transactional emails through a custom SMTP server, with an email log.",
+      "key": "https://github.com/run-as-root/ACP-for-Magento-2",
+      "name": "ACP-for-Magento-2",
+      "url": "https://github.com/run-as-root/ACP-for-Magento-2",
+      "description": "🫡 - Agentic Commerce Protocol integration, with a product feed for AI shopping agents.",
       "section": [
         "Open Source Extensions",
         "Marketing"
@@ -1174,7 +1174,17 @@
       "key": "https://github.com/SnowdogApps/magento2-menu",
       "name": "Menu Editor",
       "url": "https://github.com/SnowdogApps/magento2-menu",
-      "description": "🔥 🫡 - Provides a powerful menu editor to replace category-based menus in Magento 2.",
+      "description": "🔥 - Provides a powerful menu editor to replace category-based menus in Magento 2.",
+      "section": [
+        "Open Source Extensions",
+        "Adminhtml / Backend"
+      ]
+    },
+    {
+      "key": "https://github.com/magepal/magento2-gmail-smtp-app",
+      "name": "Custom SMTP",
+      "url": "https://github.com/magepal/magento2-gmail-smtp-app",
+      "description": "🔥 - Configure Magento 2 to send all transactional email using Google App, Gmail, Amazon SES, Microsoft Office 365 and other SMTP servers.",
       "section": [
         "Open Source Extensions",
         "Adminhtml / Backend"
@@ -1211,6 +1221,16 @@
       ]
     },
     {
+      "key": "https://github.com/magepal/magento2-guest-to-customer",
+      "name": "Guest to Customer",
+      "url": "https://github.com/magepal/magento2-guest-to-customer",
+      "description": "🫡 - Quickly and easily convert existing guest checkout customers to registered customers.",
+      "section": [
+        "Open Source Extensions",
+        "Adminhtml / Backend"
+      ]
+    },
+    {
       "key": "https://github.com/mage-os/theme-adminhtml-m137",
       "name": "theme-adminhtml-m137",
       "url": "https://github.com/mage-os/theme-adminhtml-m137",
@@ -1221,10 +1241,20 @@
       ]
     },
     {
-      "key": "https://github.com/magepal/magento2-gmail-smtp-app",
-      "name": "Custom SMTP",
-      "url": "https://github.com/magepal/magento2-gmail-smtp-app",
-      "description": "Configure Magento 2 to send all transactional email using Google App, Gmail, Amazon SES, Microsoft Office 365 and other SMTP servers.",
+      "key": "https://github.com/mago-assistant/mago",
+      "name": "Mago",
+      "url": "https://github.com/mago-assistant/mago",
+      "description": "🫡 - AI admin assistant that answers questions about the store and changes settings after confirmation.",
+      "section": [
+        "Open Source Extensions",
+        "Adminhtml / Backend"
+      ]
+    },
+    {
+      "key": "https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync",
+      "name": "EU Tax Rate Sync",
+      "url": "https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync",
+      "description": "🫡 - Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.",
       "section": [
         "Open Source Extensions",
         "Adminhtml / Backend"
@@ -1281,16 +1311,6 @@
       ]
     },
     {
-      "key": "https://github.com/magepal/magento2-guest-to-customer",
-      "name": "Guest to Customer",
-      "url": "https://github.com/magepal/magento2-guest-to-customer",
-      "description": "Quickly and easily convert existing guest checkout customers to registered customers.",
-      "section": [
-        "Open Source Extensions",
-        "Adminhtml / Backend"
-      ]
-    },
-    {
       "key": "https://github.com/experius/Magento-2-Module-PageNotFound",
       "name": "PageNotFound",
       "url": "https://github.com/experius/Magento-2-Module-PageNotFound",
@@ -1325,26 +1345,6 @@
       "name": "magento2-composer-dashboard",
       "url": "https://github.com/LBannenberg/magento2-composer-dashboard",
       "description": "Admin dashboard showing installed Composer packages and available updates.",
-      "section": [
-        "Open Source Extensions",
-        "Adminhtml / Backend"
-      ]
-    },
-    {
-      "key": "https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync",
-      "name": "EU Tax Rate Sync",
-      "url": "https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync",
-      "description": "Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.",
-      "section": [
-        "Open Source Extensions",
-        "Adminhtml / Backend"
-      ]
-    },
-    {
-      "key": "https://github.com/mago-assistant/mago",
-      "name": "Mago",
-      "url": "https://github.com/mago-assistant/mago",
-      "description": "AI admin assistant that answers questions about the store and changes settings after confirmation.",
       "section": [
         "Open Source Extensions",
         "Adminhtml / Backend"
@@ -1394,7 +1394,7 @@
       "key": "https://github.com/SamJUK/m2-meta-security-patches",
       "name": "m2-meta-security-patches",
       "url": "https://github.com/SamJUK/m2-meta-security-patches",
-      "description": "Composer meta-package that applies the critical and isolated security patches Adobe releases.",
+      "description": "🫡 - Composer meta-package that applies the critical and isolated security patches Adobe releases.",
       "section": [
         "Open Source Extensions",
         "Security"
@@ -1451,16 +1451,6 @@
       ]
     },
     {
-      "key": "https://github.com/Ethan3600/magento2-CronjobManager",
-      "name": "Ethan3600/magento2-CronjobManager",
-      "url": "https://github.com/Ethan3600/magento2-CronjobManager",
-      "description": "🔥 - Cron Job Manager for Magento 2.",
-      "section": [
-        "Open Source Extensions",
-        "Infrastructure"
-      ]
-    },
-    {
       "key": "https://github.com/magento/inventory",
       "name": "Magento Inventory (MSI)",
       "url": "https://github.com/magento/inventory",
@@ -1495,6 +1485,26 @@
       "name": "module-theme-optimization",
       "url": "https://github.com/mage-os/module-theme-optimization",
       "description": "🫡 - bfcache, speculative loading, and view transitions for Magento",
+      "section": [
+        "Open Source Extensions",
+        "Infrastructure"
+      ]
+    },
+    {
+      "key": "https://github.com/ddtcorex/govard",
+      "name": "Govard",
+      "url": "https://github.com/ddtcorex/govard",
+      "description": "🫡 - Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.",
+      "section": [
+        "Open Source Extensions",
+        "Infrastructure"
+      ]
+    },
+    {
+      "key": "https://github.com/Ethan3600/magento2-CronjobManager",
+      "name": "Ethan3600/magento2-CronjobManager",
+      "url": "https://github.com/Ethan3600/magento2-CronjobManager",
+      "description": "Cron Job Manager for Magento 2.",
       "section": [
         "Open Source Extensions",
         "Infrastructure"
@@ -1541,16 +1551,6 @@
       ]
     },
     {
-      "key": "https://github.com/ddtcorex/govard",
-      "name": "Govard",
-      "url": "https://github.com/ddtcorex/govard",
-      "description": "Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.",
-      "section": [
-        "Open Source Extensions",
-        "Infrastructure"
-      ]
-    },
-    {
       "key": "https://magicento.com",
       "name": "Magicento",
       "url": "http://magicento.com/",
@@ -1565,6 +1565,16 @@
       "name": "graphcommerce",
       "url": "https://github.com/graphcommerce-org/graphcommerce",
       "description": "🫡 - GraphCommerce® is a headless storefront replacement for Magento 2 (PWA), that delivers a faster, better user experience. Fully customizable (React, Next.js) and open-source.",
+      "section": [
+        "Open Source Extensions",
+        "Progressive Web Application"
+      ]
+    },
+    {
+      "key": "https://github.com/scandiweb/satoshi-hyva",
+      "name": "Satoshi for Hyvä",
+      "url": "https://github.com/scandiweb/satoshi-hyva",
+      "description": "Open-source storefront theme built on top of Hyvä.",
       "section": [
         "Open Source Extensions",
         "Progressive Web Application"
@@ -1595,16 +1605,6 @@
       "name": "magento2-default-theme-csp",
       "url": "https://github.com/hyva-themes/magento2-default-theme-csp",
       "description": "A strict CSP compatible Magento theme built with Tailwind and Alpine.js",
-      "section": [
-        "Open Source Extensions",
-        "Progressive Web Application"
-      ]
-    },
-    {
-      "key": "https://github.com/scandiweb/satoshi-hyva",
-      "name": "Satoshi for Hyvä",
-      "url": "https://github.com/scandiweb/satoshi-hyva",
-      "description": "Open-source storefront theme built on top of Hyvä.",
       "section": [
         "Open Source Extensions",
         "Progressive Web Application"
@@ -1661,6 +1661,16 @@
       ]
     },
     {
+      "key": "https://classyllama.com/blog",
+      "name": "Classy Llama",
+      "url": "https://www.classyllama.com/blog",
+      "description": "🫡 - Magento agency blog.",
+      "section": [
+        "Blogs",
+        "Company Blogs"
+      ]
+    },
+    {
       "key": "https://firebearstudio.com/blog",
       "name": "FireBear Studio",
       "url": "https://firebearstudio.com/blog",
@@ -1675,16 +1685,6 @@
       "name": "M.academy",
       "url": "https://m.academy/blog/",
       "description": "🫡 - Blog from the M.academy team.",
-      "section": [
-        "Blogs",
-        "Company Blogs"
-      ]
-    },
-    {
-      "key": "https://classyllama.com/blog",
-      "name": "Classy Llama",
-      "url": "https://www.classyllama.com/blog",
-      "description": "Magento agency blog.",
       "section": [
         "Blogs",
         "Company Blogs"

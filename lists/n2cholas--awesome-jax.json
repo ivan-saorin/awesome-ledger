@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"d328b1c4ffa644ee3c703abb4e8399d147b7bd3683fe37f4b9611dcea85a2028\"",
+  "etag": "W/\"6fcc57a2adf0185b671d58cda8b62d3c8e77e59b200c11ddc1e863de083df569\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -337,6 +337,16 @@
       ]
     },
     {
+      "key": "https://github.com/wrkhard/driftax",
+      "name": "driftax",
+      "url": "https://github.com/wrkhard/driftax",
+      "description": "Drifting Generative Models - JAX/Flax implementation of Generative Modeling via Drifting.",
+      "section": [
+        "Libraries",
+        "New Libraries"
+      ]
+    },
+    {
       "key": "https://github.com/AshishKumar4/FlaxDiff",
       "name": "flaxdiff",
       "url": "https://github.com/AshishKumar4/FlaxDiff",
@@ -500,7 +510,7 @@
       "key": "https://github.com/deepmind/dm_pix",
       "name": "PIX",
       "url": "https://github.com/deepmind/dm_pix",
-      "description": "PIX is an image processing library in JAX, for JAX.",
+      "description": "An image processing library in JAX, for JAX.",
       "section": [
         "Libraries",
         "New Libraries"
@@ -940,7 +950,7 @@
       "key": "https://github.com/erfanzar/EasyDeL",
       "name": "EasyDeL",
       "url": "https://github.com/erfanzar/EasyDeL",
-      "description": "EasyDeL 🔮 is an OpenSource Library to make your training faster and more Optimized With cool Options for training and serving (Llama, MPT, Mixtral, Falcon, etc) in JAX",
+      "description": "An OpenSource Library 🔮 to make your training faster and more Optimized With cool Options for training and serving (Llama, MPT, Mixtral, Falcon, etc) in JAX",
       "section": [
         "Libraries",
         "New Libraries"
@@ -1080,7 +1090,7 @@
       "key": "https://github.com/google/torchax",
       "name": "torchax",
       "url": "https://github.com/google/torchax/",
-      "description": "torchax is a library for Jax to interoperate with model code written in PyTorch.",
+      "description": "A library for Jax to interoperate with model code written in PyTorch.",
       "section": [
         "Libraries",
         "New Libraries"
@@ -1091,6 +1101,66 @@
       "name": "tensorcircuit-ng",
       "url": "https://github.com/tensorcircuit/tensorcircuit-ng",
       "description": "Differentiable tensor-network-based quantum software framework.",
+      "section": [
+        "Libraries",
+        "New Libraries"
+      ]
+    },
+    {
+      "key": "https://github.com/Ceyron/exponax",
+      "name": "Exponax",
+      "url": "https://github.com/Ceyron/exponax",
+      "description": "Efficient PDE solvers in 1D, 2D, and 3D using Fourier spectral methods and exponential time differencing.",
+      "section": [
+        "Libraries",
+        "New Libraries"
+      ]
+    },
+    {
+      "key": "https://github.com/d-tiapkin/gfnx",
+      "name": "gfnx",
+      "url": "https://github.com/d-tiapkin/gfnx",
+      "description": "Fast and scalable library for Generative Flow Networks in JAX.",
+      "section": [
+        "Libraries",
+        "New Libraries"
+      ]
+    },
+    {
+      "key": "https://github.com/smec-ethz/tatva",
+      "name": "tatva",
+      "url": "https://github.com/smec-ethz/tatva",
+      "description": "Energy-centric finite-element library that allows writing any complex problem as an energy functional and uses JVPs and Sparse differentiation for scalability.",
+      "section": [
+        "Libraries",
+        "New Libraries"
+      ]
+    },
+    {
+      "key": "https://github.com/mfschubert/sparsejac",
+      "name": "sparsejac",
+      "url": "https://github.com/mfschubert/sparsejac",
+      "description": "Efficient forward- and reverse-mode sparse jacobians with JAX.",
+      "section": [
+        "Libraries",
+        "New Libraries"
+      ]
+    },
+    {
+      "key": "https://github.com/m-wojnar/reinforced-lib",
+      "name": "Reinforced-lib",
+      "url": "https://github.com/m-wojnar/reinforced-lib",
+      "description": "Reinforcement learning library built on JAX.",
+      "section": [
+        "Libraries",
+        "New Libraries"
+      ]
+    },
+    {
+      "key": "https://github.com/arriemeijer-creator/AeroJAX",
+      "name": "AeroJAX",
+      "url": "https://github.com/arriemeijer-creator/AeroJAX",
+      "description": "A high-performance, differentiable CFD solver for JAX optimized for Neural Operator integration and fast-loop simulation.",
       "section": [
         "Libraries",
         "New Libraries"

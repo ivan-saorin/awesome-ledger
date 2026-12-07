@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"d3dec64f6b6d8c71b7a798288a924373a73d3e63000d3b26dd149334415a5fe3\"",
+  "etag": "W/\"9401ed105b3f27c037895af08cb7d226c7a3ef521a949c6b4240f768a0c057cc\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -198,6 +198,16 @@
       "name": "BestJSON JSON Diff",
       "url": "https://bestjson.com/json-diff",
       "description": "Free browser tool for comparing saved JSON API responses by structure, with explicit array-order and record-ID matching rules.",
+      "section": [
+        "Software",
+        "API Testing"
+      ]
+    },
+    {
+      "key": "https://kunavo.com/tools/api-error-diagnoser",
+      "name": "Kunavo API Error Diagnoser",
+      "url": "https://kunavo.com/tools/api-error-diagnoser",
+      "description": "Free browser tool for classifying saved AI API responses and SSE errors without sending requests.",
       "section": [
         "Software",
         "API Testing"
@@ -924,6 +934,16 @@
       ]
     },
     {
+      "key": "https://github.com/stavares843/cookie-consent-check",
+      "name": "cookie-consent-check",
+      "url": "https://github.com/stavares843/cookie-consent-check",
+      "description": "Open-source (MIT) Playwright and Cypress helpers that check no trackers load before a consent choice or after deny-all, and only allowed vendors after accepting, for Usercentrics, OneTrust, Cookiebot and IAB TCF v2.",
+      "section": [
+        "Software",
+        "UI & End-to-End Testing"
+      ]
+    },
+    {
       "key": "https://courgette-testing.com",
       "name": "Courgette",
       "url": "https://courgette-testing.com",
@@ -1058,6 +1078,16 @@
       "name": "Keploy",
       "url": "https://keploy.io",
       "description": "Open-source AI-powered end-to-end testing tool for APIs and microservices that auto-generates test cases and mocks from real traffic.",
+      "section": [
+        "Software",
+        "UI & End-to-End Testing"
+      ]
+    },
+    {
+      "key": "https://github.com/stavares843/layout-guards",
+      "name": "layout-guards",
+      "url": "https://github.com/stavares843/layout-guards",
+      "description": "Open-source (MIT) in-page layout checks for Playwright and Cypress that report unreachable overflow, clipped content, a stuck scroll lock, fixed bars covering controls and small tap targets.",
       "section": [
         "Software",
         "UI & End-to-End Testing"
@@ -1684,6 +1714,16 @@
       ]
     },
     {
+      "key": "https://github.com/stavares843/inbox-otp",
+      "name": "inbox-otp",
+      "url": "https://github.com/stavares843/inbox-otp",
+      "description": "Open-source (MIT) library that waits for the email a test triggered in a local Mailpit or MailHog, or an IMAP mailbox, and returns the one-time code or link, with a Playwright fixture and Cypress commands.",
+      "section": [
+        "Software",
+        "Test Data Management"
+      ]
+    },
+    {
       "key": "https://anchorbrowser.io",
       "name": "Anchor Browser",
       "url": "https://anchorbrowser.io",
@@ -2284,6 +2324,26 @@
       ]
     },
     {
+      "key": "https://github.com/dylanpulver/dead-tests",
+      "name": "dead-tests",
+      "url": "https://github.com/dylanpulver/dead-tests",
+      "description": "Finds tests that never run or can never fail, across Python, Java, Kotlin, C#, PHP, Ruby, Go, Rust and JS/TS.",
+      "section": [
+        "Software",
+        "Static Analysis"
+      ]
+    },
+    {
+      "key": "https://github.com/stavares843/stale-skips",
+      "name": "stale-skips",
+      "url": "https://github.com/stavares843/stale-skips",
+      "description": "Open-source (MIT) Playwright reporter and CLI that find skipped and fixme tests whose Jira, Linear or GitHub issue is already resolved, with static scanning for Jest, Vitest, Mocha and Cypress.",
+      "section": [
+        "Software",
+        "Static Analysis"
+      ]
+    },
+    {
       "key": "https://amzn.to/2OERKEm",
       "name": "The Scrum Field Guide, Agile advice for your first year and beyond",
       "url": "https://amzn.to/2OERKEm",
@@ -2494,6 +2554,15 @@
       "key": "https://testerpath.com",
       "name": "TesterPath",
       "url": "https://testerpath.com/",
+      "description": "",
+      "section": [
+        "Blogs"
+      ]
+    },
+    {
+      "key": "https://testland.io/blog",
+      "name": "Testland",
+      "url": "https://testland.io/blog",
       "description": "",
       "section": [
         "Blogs"
