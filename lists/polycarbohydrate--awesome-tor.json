@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"e00966ddc617fb0c2ac7ff5a336f9d5469887a99f76b4e92b42681ed06f951b4\"",
+  "etag": "W/\"ae00e15c3b1c7fef7048922106f62addda019b46ea87bae618d2fcac4fd27550\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -561,6 +561,16 @@
       "name": "OONI",
       "url": "https://ooni.org/",
       "description": "Test the blocking of websites and apps. Measure the speed and performance of your network.",
+      "section": [
+        "Applications",
+        "Other applications"
+      ]
+    },
+    {
+      "key": "https://browserbox.io/guides/open-onion-sites-isolated-remote-browser",
+      "name": "Open .onion sites from a remote browser on a host you run",
+      "url": "https://browserbox.io/guides/open-onion-sites-isolated-remote-browser",
+      "description": "Guide to running Chromium on a server you operate with its own traffic routed through Tor (BrowserBox --anonymize), so onion pages never execute on the analyst's device; lists what it does not cover.",
       "section": [
         "Applications",
         "Other applications"

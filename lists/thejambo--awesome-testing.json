@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"9401ed105b3f27c037895af08cb7d226c7a3ef521a949c6b4240f768a0c057cc\"",
+  "etag": "W/\"5069fbe1281ef6757c7b5c2cf13abdcbd1b5cbe5f59e8114010eb859fcdc5d7d\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -308,6 +308,16 @@
       "name": "VibeRaven",
       "url": "https://github.com/ohad6k/VibeRaven",
       "description": "Open-source CLI that checks Supabase migrations for missing RLS and grants, and replays two concurrent requests on a fresh PostgreSQL to reproduce a bug and confirm its fix.",
+      "section": [
+        "Software",
+        "Security Testing"
+      ]
+    },
+    {
+      "key": "https://github.com/bradley0710/shipvet",
+      "name": "shipvet",
+      "url": "https://github.com/bradley0710/shipvet",
+      "description": "Local-first zero-dependency pre-flight security gate CLI, 10-tool read-only MCP server, GitHub Action, and VS Code/Cursor extension that catches hardcoded secrets, BiDi/invisible Unicode prompt injections, 7-ecosystem slopsquatted packages, OpenAPI/IaC flaws, and copyleft licenses before deploy.",
       "section": [
         "Software",
         "Security Testing"

@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"729e16c3caf40b2d27d9e2d5d58dce21213a625c8851a948cda1b6fd39b27264\"",
+  "etag": "W/\"e3c9ed5cc51dafde4a24948c54d8f7aa7095e495b20d4663db3b6e878ec89b0d\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1318,6 +1318,15 @@
       ]
     },
     {
+      "key": "https://momentic.ai/blog/mobile-mcp-server-setup",
+      "name": "Appium MCP Setup for Coding Agents",
+      "url": "https://momentic.ai/blog/mobile-mcp-server-setup",
+      "description": "Configuring Appium MCP in Claude Code, Cursor and Codex, the drivers and toolchains it needs, and how it compares with Maestro MCP and mobile-mcp.",
+      "section": [
+        "Blogs"
+      ]
+    },
+    {
       "key": "https://github.com/isonic1/appium-workshop",
       "name": "Appium Workshop Selnium Conf 2016",
       "url": "https://github.com/isonic1/appium-workshop",
@@ -1387,6 +1396,24 @@
       "description": "Cloud based Device Farm, run Appium tests on physical Android and iOS devices.",
       "section": [
         "Cloud and Docker Solutions"
+      ]
+    },
+    {
+      "key": "https://github.com/test-zeus-ai/testzeus-hearth",
+      "name": "Hearth",
+      "url": "https://github.com/test-zeus-ai/testzeus-hearth",
+      "description": "Open-source, self-hosted device farm for Kubernetes that serves Appium for Android emulators and iOS simulators.",
+      "section": [
+        "Cloud and Docker Solutions"
+      ]
+    },
+    {
+      "key": "https://benchfleet.com",
+      "name": "BenchFleet",
+      "url": "https://benchfleet.com",
+      "description": "Android phones in the cloud billed by the minute, plus a Hub for your own phones; a GitHub Action starts a phone, installs your APKs and runs tests.",
+      "section": [
+        "Cloud"
       ]
     },
     {
@@ -1484,6 +1511,15 @@
       "name": "Parallel Framework Java-Client",
       "url": "https://github.com/saikrishna321/AppiumTestDistribution",
       "description": "Run appium tests in parallel across iOS and Android devices.",
+      "section": [
+        "Test Frameworks"
+      ]
+    },
+    {
+      "key": "https://github.com/ghost-in-the-droid/android-agent",
+      "name": "Ghost in the Droid",
+      "url": "https://github.com/ghost-in-the-droid/android-agent",
+      "description": "Python MCP server with 66 tools that lets AI agents drive real Android and iOS devices via ADB and WebDriverAgent, plus a hub of 117 replayable app skills. A complementary MCP/ADB-based approach to Appium's WebDriver layer. pip install ghost-in-the-droid",
       "section": [
         "Test Frameworks"
       ]

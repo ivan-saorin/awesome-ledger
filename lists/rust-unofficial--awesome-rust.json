@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"0b1715077869df30e0e35cbc7634f920eb3290a42fa53b9a87a795c97e8c8fe7\"",
+  "etag": "W/\"f95df2ec66583ca33b705d7e7ee469653473a5eb9c1dc78710eaf44391507cf0\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -71,6 +71,15 @@
       "name": "Arti",
       "url": "https://gitlab.torproject.org/tpo/core/arti",
       "description": "An implementation of Tor. (So far, it's a not-very-complete client. But watch this space!)",
+      "section": [
+        "Applications"
+      ]
+    },
+    {
+      "key": "https://github.com/arwidcool/BetterSPICE",
+      "name": "arwidcool/BetterSPICE",
+      "url": "https://github.com/arwidcool/BetterSPICE",
+      "description": "Free circuit simulator that runs while you draw, with SPICE analyses checked against ngspice. Rust engine that also compiles to WebAssembly, desktop app built with Tauri.",
       "section": [
         "Applications"
       ]
@@ -782,6 +791,15 @@
       "name": "wezterm",
       "url": "https://github.com/wezterm/wezterm",
       "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer",
+      "section": [
+        "Applications"
+      ]
+    },
+    {
+      "key": "https://github.com/yungSNAT/reformed-agent",
+      "name": "yungSNAT/reformed-agent",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "description": "A Rust port of Hermes Agent: an autonomous AI agent for the terminal and chat platforms that installs as a Rust binary and needs no Python or Node.js runtime",
       "section": [
         "Applications"
       ]
@@ -7911,6 +7929,15 @@
       "name": "biome",
       "url": "https://github.com/biomejs/biome",
       "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP",
+      "section": [
+        "Development tools"
+      ]
+    },
+    {
+      "key": "https://github.com/btsouth/toolport",
+      "name": "btsouth/toolport",
+      "url": "https://github.com/btsouth/toolport",
+      "description": "Checks every coding agent on your machine (Claude Code, Codex, Cursor, OpenCode and more) for plaintext API keys, MCP servers that differ between agents, broken skills and startup context with one command, npx @toolport/cli. Also a local MCP gateway and desktop app.",
       "section": [
         "Development tools"
       ]
@@ -18627,6 +18654,16 @@
       "name": "CurrySoftware/perlin",
       "url": "https://github.com/CurrySoftware/perlin",
       "description": "[perlin] - A lazy, zero-allocation and data-agnostic Information Retrieval library",
+      "section": [
+        "Libraries",
+        "Text search"
+      ]
+    },
+    {
+      "key": "https://github.com/infino-ai/infino",
+      "name": "infino-ai/infino",
+      "url": "https://github.com/infino-ai/infino",
+      "description": "[infino] - Embedded BM25, vector and SQL search library where the index lives inside a Parquet file, on local disk or object storage",
       "section": [
         "Libraries",
         "Text search"

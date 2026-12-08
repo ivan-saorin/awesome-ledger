@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"924f124c0bd4c3f180b0145c681127dd701aee87ca23743638b3f5838acc0756\"",
+  "etag": "W/\"d34fb26452b3855db3e4cdda107489c65498e7a8585b15b8330b5c861a1858b6\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -352,9 +352,9 @@
       ]
     },
     {
-      "key": "https://developer.android.com/training/camerax",
+      "key": "https://developer.android.com/media/camera/camerax",
       "name": "CameraX",
-      "url": "https://developer.android.com/training/camerax",
+      "url": "https://developer.android.com/media/camera/camerax",
       "description": "Jetpack library that makes camera app development easier with consistent API across devices.",
       "section": [
         "Libraries",
@@ -506,6 +506,26 @@
       "name": "Wire",
       "url": "https://github.com/square/wire",
       "description": "Protocol buffers and gRPC for Kotlin, Java and Kotlin Multiplatform.",
+      "section": [
+        "Libraries",
+        "Networking"
+      ]
+    },
+    {
+      "key": "https://github.com/lysine-dev/okio",
+      "name": "Okio",
+      "url": "https://github.com/lysine-dev/okio",
+      "description": "Modern I/O library for Kotlin and Java, the foundation of OkHttp and Moshi, with Kotlin Multiplatform support.",
+      "section": [
+        "Libraries",
+        "Networking"
+      ]
+    },
+    {
+      "key": "https://github.com/Foso/Ktorfit",
+      "name": "Ktorfit",
+      "url": "https://github.com/Foso/Ktorfit",
+      "description": "Retrofit-style HTTP client for Kotlin Multiplatform built on Ktor and KSP.",
       "section": [
         "Libraries",
         "Networking"
@@ -752,6 +772,16 @@
       ]
     },
     {
+      "key": "https://github.com/mobile-next/mobile-mcp",
+      "name": "mobile-mcp",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "description": "MCP server that lets AI agents drive Android and iOS apps on devices, emulators and simulators.",
+      "section": [
+        "Libraries",
+        "Testing"
+      ]
+    },
+    {
       "key": "https://countly.com",
       "name": "Countly",
       "url": "https://countly.com/",
@@ -892,6 +922,16 @@
       ]
     },
     {
+      "key": "https://github.com/barry-ran/QtScrcpy",
+      "name": "QtScrcpy",
+      "url": "https://github.com/barry-ran/QtScrcpy",
+      "description": "Cross-platform desktop app to display and control Android devices in real time.",
+      "section": [
+        "Libraries",
+        "Debugging Tools"
+      ]
+    },
+    {
       "key": "https://github.com/JuulLabs/kable",
       "name": "Kable",
       "url": "https://github.com/JuulLabs/kable",
@@ -1022,9 +1062,9 @@
       ]
     },
     {
-      "key": "https://developer.android.com/topic/libraries/architecture/workmanager",
+      "key": "https://developer.android.com/develop/background-work/background-tasks/persistent",
       "name": "WorkManager",
-      "url": "https://developer.android.com/topic/libraries/architecture/workmanager",
+      "url": "https://developer.android.com/develop/background-work/background-tasks/persistent",
       "description": "Schedule deferrable and guaranteed background work with a flexible API.",
       "section": [
         "Libraries",
@@ -1261,15 +1301,6 @@
       ]
     },
     {
-      "key": "https://mindorks.com",
-      "name": "Mindorks",
-      "url": "https://mindorks.com/",
-      "description": "Become a complete and happy Android developer.",
-      "section": [
-        "Resources"
-      ]
-    },
-    {
       "key": "https://ayusch.com",
       "name": "AndroidVille",
       "url": "https://ayusch.com/",
@@ -1367,16 +1398,6 @@
       ]
     },
     {
-      "key": "https://androidauthority.com/podcast",
-      "name": "Android Authority",
-      "url": "https://www.androidauthority.com/podcast/",
-      "description": "Is a weekly Android podcast hosted by Adam Doud, Joe Hindy, and Jonathan Feist from the Android Authority team.",
-      "section": [
-        "Resources",
-        "Podcasts"
-      ]
-    },
-    {
       "key": "https://square.github.io",
       "name": "Square libraries",
       "url": "https://square.github.io/",
@@ -1391,16 +1412,6 @@
       "name": "Awesome Android @LibHunt",
       "url": "https://android.libhunt.com",
       "description": "Your go-to Android Toolbox.",
-      "section": [
-        "Resources",
-        "More lists of libraries"
-      ]
-    },
-    {
-      "key": "https://mindorks.com/android/store",
-      "name": "Android Store",
-      "url": "https://mindorks.com/android/store",
-      "description": "Search Android Libraries, Projects, and Tools.",
       "section": [
         "Resources",
         "More lists of libraries"
@@ -1557,6 +1568,26 @@
       ]
     },
     {
+      "key": "https://github.com/touchlab/SKIE",
+      "name": "SKIE",
+      "url": "https://github.com/touchlab/SKIE",
+      "description": "Improves Swift interop of Kotlin Multiplatform code, e.g. for Flows, sealed classes and suspend functions.",
+      "section": [
+        "Development Alternatives",
+        "Kotlin Multiplatform"
+      ]
+    },
+    {
+      "key": "https://github.com/JetBrains/koog",
+      "name": "Koog",
+      "url": "https://github.com/JetBrains/koog",
+      "description": "Kotlin framework by JetBrains for building AI agents, including on Android and Kotlin Multiplatform.",
+      "section": [
+        "Development Alternatives",
+        "Kotlin Multiplatform"
+      ]
+    },
+    {
       "key": "https://developer.android.com/topic/performance/app-optimization/enable-app-optimization",
       "name": "R8",
       "url": "https://developer.android.com/topic/performance/app-optimization/enable-app-optimization",
@@ -1590,6 +1621,15 @@
       "description": "An optimization toolkit for Android applications.",
       "section": [
         "Build & Performance"
+      ]
+    },
+    {
+      "key": "https://github.com/terrakok/kmp-awesome",
+      "name": "kmp-awesome",
+      "url": "https://github.com/terrakok/kmp-awesome",
+      "description": "Curated list of Kotlin Multiplatform libraries and resources.",
+      "section": [
+        "Other Awesome Lists"
       ]
     }
   ]

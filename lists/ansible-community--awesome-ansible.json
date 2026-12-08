@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"61e2e9fe11b53e845d8d67ce4269b40927ea823e564b923537dd0ceed615d5b1\"",
+  "etag": "W/\"c15696b897d56db47cc56f727906117e7edbe6a76f48841209ac36289b47362e\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -121,9 +121,9 @@
       ]
     },
     {
-      "key": "https://bluebanquise.com/documentation/releases/1.5.0/training_ansible.html",
+      "key": "https://bluebanquise.com/tutorials/sysadmin_ansible",
       "name": "Ansible Tutorial by BlueBanquise team",
-      "url": "http://bluebanquise.com/documentation/releases/1.5.0/training_ansible.html",
+      "url": "https://bluebanquise.com/tutorials/sysadmin_ansible/",
       "description": "Basic Ansible tutorial.",
       "section": [
         "Tutorials"
@@ -328,10 +328,19 @@
       ]
     },
     {
-      "key": "https://github.com/fboender/ansible-cmdb",
+      "key": "https://pypi.org/project/ansible-cmdb",
       "name": "Ansible cmdb",
-      "url": "https://github.com/fboender/ansible-cmdb",
+      "url": "https://pypi.org/project/ansible-cmdb/",
       "description": "Takes the output of Ansible's fact gathering and converts it into a static HTML page.",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/theluckystrike/ansible-galaxy-collections-mcp",
+      "name": "Ansible Galaxy Collections MCP",
+      "url": "https://github.com/theluckystrike/ansible-galaxy-collections-mcp",
+      "description": "Zero-key MCP server for querying Red Hat Ansible Galaxy collections, namespaces, and release versions.",
       "section": [
         "Tools"
       ]
@@ -847,6 +856,15 @@
       "name": "OrchidE",
       "url": "https://www.orchide.dev",
       "description": "Full-featured Ansible language support for IntelliJ-based IDEs, with code completion, syntax highlighting, inspections, quick documentation, navigation across playbooks, roles and inventories, and integrated Ansible Vault support.",
+      "section": [
+        "Editor and IDE Integrations"
+      ]
+    },
+    {
+      "key": "https://plugins.jetbrains.com/plugin/36680-taskwright-for-ansible",
+      "name": "Taskwright",
+      "url": "https://plugins.jetbrains.com/plugin/36680-taskwright-for-ansible",
+      "description": "Ansible support plugin for JetBrains IDEs, with module and option completion from your installed ansible-doc, checks and Jinja2 support. Paid, with a 30-day trial.",
       "section": [
         "Editor and IDE Integrations"
       ]
