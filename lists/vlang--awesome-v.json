@@ -1,8 +1,38 @@
 {
-  "etag": "W/\"f874d591b7a3d6c3fe621d162da9b74e2d1b18c313fa05cd512577e523da34c6\"",
+  "etag": "W/\"f5e62fc654ce2d20882ec3efb9c94e48c606155e3998334a47068a10eec88368\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
+    {
+      "key": "https://github.com/MartenH/arxmodel",
+      "name": "arxmodel",
+      "url": "https://github.com/MartenH/arxmodel",
+      "description": "AUTOSAR models from many ARXML files: merged by the AUTOSAR merge model, edits written back to the files they came from.",
+      "section": [
+        "Applications",
+        "Automotive"
+      ]
+    },
+    {
+      "key": "https://github.com/MartenH/blobly_emb",
+      "name": "blobly_emb",
+      "url": "https://github.com/MartenH/blobly_emb",
+      "description": "Embedded automotive ECU stack: multicore, simulation-first, with no dynamic memory allocation.",
+      "section": [
+        "Applications",
+        "Automotive"
+      ]
+    },
+    {
+      "key": "https://github.com/MartenH/blobly_net",
+      "name": "blobly_net",
+      "url": "https://github.com/MartenH/blobly_net",
+      "description": "Automotive bus tester: live CAN trace with DBC decoding, ECU simulation, UDS/DoIP diagnostics, SOME/IP, and Lua and Python test scripting.",
+      "section": [
+        "Applications",
+        "Automotive"
+      ]
+    },
     {
       "key": "https://github.com/emmathemartian/clockwork",
       "name": "clockwork",
@@ -1908,6 +1938,16 @@
       "name": "crayon",
       "url": "https://github.com/thecodrr/crayon",
       "description": "Paint your terminal output like Picasso. 🖍️🎨",
+      "section": [
+        "Libraries",
+        "Text processing"
+      ]
+    },
+    {
+      "key": "https://github.com/MartenH/flatxml",
+      "name": "flatxml",
+      "url": "https://github.com/MartenH/flatxml",
+      "description": "Flat, zero-copy XML parser, with a merged view over many documents.",
       "section": [
         "Libraries",
         "Text processing"

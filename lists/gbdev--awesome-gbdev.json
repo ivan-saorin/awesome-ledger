@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"793d49f3b16eb7b21e543589c88ffa5c29d6f3db00e215bc9e25bd73dcabce56\"",
+  "etag": "W/\"e1935865eb84a427c19cd4622260eb117638bb94bc4c21305c116d89d8796866\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -931,6 +931,16 @@
       ]
     },
     {
+      "key": "https://sun.hasenbraten.de/vasm",
+      "name": "vasm",
+      "url": "https://sun.hasenbraten.de/vasm/",
+      "description": "A portable and retargetable assembler, with source code available by email.",
+      "section": [
+        "Software Development",
+        "Assemblers"
+      ]
+    },
+    {
       "key": "https://gbdk-2020.github.io/gbdk-2020/docs/api/docs_getting_started.html",
       "name": "API docs: Getting Started",
       "url": "https://gbdk-2020.github.io/gbdk-2020/docs/api/docs_getting_started.html",
@@ -985,6 +995,16 @@
       "name": "LLVM-Z80",
       "url": "https://github.com/llvm-z80/llvm-z80",
       "description": "† - A fork of LLVM with a backend for the Game Boy CPU (SM83), supporting the latest C standards and LLVM’s excellent optimizations.",
+      "section": [
+        "Software Development",
+        "Compilers"
+      ]
+    },
+    {
+      "key": "https://github.com/z88dk/z88dk",
+      "name": "Z88DK",
+      "url": "https://github.com/z88dk/z88dk",
+      "description": "A development kit (C compiler, assembler, linker, libraries) for Z80 family machines including the Game Boy SM83.",
       "section": [
         "Software Development",
         "Compilers"
@@ -1174,6 +1194,26 @@
       "name": "Emulicious",
       "url": "https://emulicious.net/",
       "description": "Provides accurate emulation and includes powerful tools such as a profiler and source-level debugging for ASM and C via a VS Code debug adapter.",
+      "section": [
+        "Software Development",
+        "Emulators"
+      ]
+    },
+    {
+      "key": "https://github.com/bsnes-emu/bsnes",
+      "name": "bsnes",
+      "url": "https://github.com/bsnes-emu/bsnes",
+      "description": "A multi-platform emulator Super Nintendo (Super Famicom) emulator with true Super Game Boy emulation (using the SameBoy core).",
+      "section": [
+        "Software Development",
+        "Emulators"
+      ]
+    },
+    {
+      "key": "https://github.com/higan-emu/higan",
+      "name": "higan",
+      "url": "https://github.com/higan-emu/higan",
+      "description": "A multi-system emulator that includes proper Super Game Boy emulation.",
       "section": [
         "Software Development",
         "Emulators"

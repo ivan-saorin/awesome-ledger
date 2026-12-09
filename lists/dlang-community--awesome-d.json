@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"4255cffbb81d83a4501be1989150a39ab7813eb6ff0b591449e6d47d4cd53a06\"",
+  "etag": "W/\"5eb0cff11a4516eccaa6fd30ea699a8d13c67e8ae4d6b5ff8586abe1be7e341b\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -617,9 +617,9 @@
       ]
     },
     {
-      "key": "https://github.com/bioinfornatics/MakefileForD",
+      "key": "https://github.com/agenturix/MakefileForD",
       "name": "Makefile",
-      "url": "https://github.com/bioinfornatics/MakefileForD",
+      "url": "https://github.com/agenturix/MakefileForD",
       "description": "Makefile template for D projects",
       "section": [
         "Build Tools"
@@ -899,7 +899,7 @@
       "key": "https://codeberg.org/GuineaPigUuhh/brainfuck-d",
       "name": "brainfuck-d",
       "url": "https://codeberg.org/GuineaPigUuhh/brainfuck-d",
-      "description": "Brainfuck interpreter, compiler and REPL written in D.",
+      "description": "A Brainfuck parser, interpreter, and compiler written in D.",
       "section": [
         "Programming Languages"
       ]
@@ -1424,6 +1424,15 @@
       "description": "A processor for command-line arguments, an alternative to Getopt, written in D.",
       "section": [
         "CLI Libraries"
+      ]
+    },
+    {
+      "key": "https://codeberg.org/GuineaPigUuhh/brainfuck-cli",
+      "name": "brainfuck-cli",
+      "url": "https://codeberg.org/GuineaPigUuhh/brainfuck-cli",
+      "description": "A simple CLI for Brainfuck-D.",
+      "section": [
+        "CLI Applications"
       ]
     },
     {

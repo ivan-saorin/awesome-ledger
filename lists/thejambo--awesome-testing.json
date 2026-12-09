@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"5069fbe1281ef6757c7b5c2cf13abdcbd1b5cbe5f59e8114010eb859fcdc5d7d\"",
+  "etag": "W/\"de087255e45cfed61fa0565a621f8085fb84366ee181ab8ad8f3065b019e8404\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -308,16 +308,6 @@
       "name": "VibeRaven",
       "url": "https://github.com/ohad6k/VibeRaven",
       "description": "Open-source CLI that checks Supabase migrations for missing RLS and grants, and replays two concurrent requests on a fresh PostgreSQL to reproduce a bug and confirm its fix.",
-      "section": [
-        "Software",
-        "Security Testing"
-      ]
-    },
-    {
-      "key": "https://github.com/bradley0710/shipvet",
-      "name": "shipvet",
-      "url": "https://github.com/bradley0710/shipvet",
-      "description": "Local-first zero-dependency pre-flight security gate CLI, 10-tool read-only MCP server, GitHub Action, and VS Code/Cursor extension that catches hardcoded secrets, BiDi/invisible Unicode prompt injections, 7-ecosystem slopsquatted packages, OpenAPI/IaC flaws, and copyleft licenses before deploy.",
       "section": [
         "Software",
         "Security Testing"
@@ -848,6 +838,16 @@
       "name": "cloneproof",
       "url": "https://github.com/pcjansen09-max/cloneproof",
       "description": "Scores how closely a website clone matches the original (pixels, layout, style, scroll motion) with Playwright and lists the exact differences.",
+      "section": [
+        "Software",
+        "Visual Testing"
+      ]
+    },
+    {
+      "key": "https://github.com/ychetra/lookci",
+      "name": "lookci",
+      "url": "https://github.com/ychetra/lookci",
+      "description": "Open-source (Apache-2.0) CLI and MCP server for visual review of real iOS and Android app screens. It captures screens with Maestro, diffs them against baselines a person accepted, and flags accessibility issues.",
       "section": [
         "Software",
         "Visual Testing"

@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"2b7c63af95ff82d3e58ea4389dbcf4b57866b467f45d12d4fa9bd5a05f31033b\"",
+  "etag": "W/\"fbbaa2d3893473a7e711757fbb0b2ebc84cc2777706462fc56cb0d8de65c6d49\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -2675,6 +2675,17 @@
       "name": ".NET backend tutorial",
       "url": "https://hasura.io/learn/graphql/backend-stack/languages/dotnet/",
       "description": "A tutorial creating a GraphQL server and client with .NET.",
+      "section": [
+        "Implementations",
+        ".NET",
+        ".NET Examples"
+      ]
+    },
+    {
+      "key": "https://github.com/LeanMeanCleanApps/CleanGraphQLApi",
+      "name": "Clean GraphQL API",
+      "url": "https://github.com/LeanMeanCleanApps/CleanGraphQLApi",
+      "description": "A dotnet new template for a Hot Chocolate GraphQL API on .NET 10 with Clean Architecture solution structure.",
       "section": [
         "Implementations",
         ".NET",

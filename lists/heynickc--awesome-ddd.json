@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"fae91e27bf3680c246d671f279cd141e54708938875c02bf50aa730f805e4e85\"",
+  "etag": "W/\"34169543d4315adc098f0a4591712b8d520cfde401bba440ce0a8054a13e7ec8\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -1266,6 +1266,16 @@
       ]
     },
     {
+      "key": "https://github.com/LeanMeanCleanApps/CleanMinimalApi",
+      "name": "Clean Minimal API",
+      "url": "https://github.com/LeanMeanCleanApps/CleanMinimalApi",
+      "description": "A dotnet new template for an ASP.NET Core Minimal API on .NET 10 with Clean Architecture, CQRS via Mediator, EF Core, Scalar, and OpenTelemetry.",
+      "section": [
+        "Sample Projects",
+        ".NET (C#/F#)"
+      ]
+    },
+    {
       "key": "https://github.com/dcomartin/DDD-CQRS-ES-Example",
       "name": "CQRS-DDD Example",
       "url": "https://github.com/dcomartin/DDD-CQRS-ES-Example",
@@ -1946,6 +1956,16 @@
       ]
     },
     {
+      "key": "https://github.com/Cratis/Arc",
+      "name": "Arc",
+      "url": "https://github.com/Cratis/Arc",
+      "description": "Opinionated CQRS framework for ASP.NET Core with commands, queries, validation, authorization, and generated TypeScript proxies.",
+      "section": [
+        "Libraries and Frameworks",
+        ".NET"
+      ]
+    },
+    {
       "key": "https://aspnetboilerplate.com",
       "name": "ASP.NET Boilerplate",
       "url": "http://aspnetboilerplate.com/",
@@ -2156,6 +2176,16 @@
       ]
     },
     {
+      "key": "https://github.com/tunahanaliozturk/relevox",
+      "name": "Relevox",
+      "url": "https://github.com/tunahanaliozturk/relevox",
+      "description": "Source-generated mediator for commands, queries and notifications with MediatR 12's handler signatures. Dispatch is generated at build time and it works with NativeAOT.",
+      "section": [
+        "Libraries and Frameworks",
+        ".NET"
+      ]
+    },
+    {
       "key": "https://github.com/ElderJames/shriek-fx",
       "name": "shriek-fx",
       "url": "https://github.com/ElderJames/shriek-fx",
@@ -2236,6 +2266,16 @@
       ]
     },
     {
+      "key": "https://github.com/Cratis/Chronicle",
+      "name": "Chronicle",
+      "url": "https://github.com/Cratis/Chronicle",
+      "description": "Open-source event sourcing database and processing runtime, with clients for .NET, TypeScript, Kotlin/Java, and Elixir.",
+      "section": [
+        "Libraries and Frameworks",
+        "Databases"
+      ]
+    },
+    {
       "key": "https://geteventstore.com",
       "name": "Event Store",
       "url": "https://geteventstore.com",
@@ -2306,6 +2346,16 @@
       ]
     },
     {
+      "key": "https://github.com/blackuprise/vicander",
+      "name": "Vicander",
+      "url": "https://github.com/blackuprise/vicander",
+      "description": "Domain-Driven Design framework with entities, aggregates, specifications, commands, queries, a transactional event outbox, projections and an MCP server.",
+      "section": [
+        "Libraries and Frameworks",
+        "Elixir"
+      ]
+    },
+    {
       "key": "https://cqrs.js.org",
       "name": "cqrs.js",
       "url": "http://cqrs.js.org",
@@ -2360,6 +2410,16 @@
       "name": "nestjs-hexagonal",
       "url": "https://github.com/Softtor/nestjs-hexagonal",
       "description": "Claude Code plugin for building NestJS bounded contexts with Hexagonal Architecture, DDD, CQRS, and event-driven patterns.",
+      "section": [
+        "Libraries and Frameworks",
+        "JavaScript / TypeScript"
+      ]
+    },
+    {
+      "key": "https://github.com/bounda-dev/bounda",
+      "name": "Bounda",
+      "url": "https://github.com/bounda-dev/bounda",
+      "description": "Event sourcing and CQRS for TypeScript without the ceremony.",
       "section": [
         "Libraries and Frameworks",
         "JavaScript / TypeScript"
@@ -2929,6 +2989,15 @@
       "name": "DDD Toolbox",
       "url": "https://dddtoolbox.com",
       "description": "Open-source collection of modern web-based tools including Domain Storytelling and Event Storming (Source Code).",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/mokevnin/easement",
+      "name": "easement",
+      "url": "https://github.com/mokevnin/easement",
+      "description": "Architecture quality gate that keeps bounded contexts and layers apart in the code: declare components and their allowed dependencies, and the build fails when an import crosses a boundary. Works with Go, TypeScript, Python, Java, C#, Rust, PHP, Ruby and more.",
       "section": [
         "Tools"
       ]

@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"5ecc5c05f76c1862101a1d6eed13900f9b8c33a695b7fe9a669f87e807603fae\"",
+  "etag": "W/\"997b079503ca004597fd7208ed3d9d68e83571e75e7b170cc3fa92a29cfe60ab\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -638,6 +638,24 @@
       "name": "k6-expect",
       "url": "https://github.com/simbadltd/k6-expect",
       "description": "k6 library that simplifies writing tests in a functional way by providing a jest-like syntax for expectations.",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/stavares843/k6-cdn-cache",
+      "name": "k6-cdn-cache",
+      "url": "https://github.com/stavares843/k6-cdn-cache",
+      "description": "k6 library that classifies each response as a CDN cache hit, miss or bypass from Cloudflare, Fastly, Akamai, CloudFront, Vercel, Netlify and RFC 9211 headers, and fails the run below a hit-rate threshold.",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/stavares843/k6-server-timing",
+      "name": "k6-server-timing",
+      "url": "https://github.com/stavares843/k6-server-timing",
+      "description": "k6 library and CLI that split response times into app, database and upstream time using the W3C Server-Timing header, with percentiles per timing, route and load phase.",
       "section": [
         "Tools"
       ]

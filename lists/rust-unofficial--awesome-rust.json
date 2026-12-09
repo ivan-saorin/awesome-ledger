@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"f95df2ec66583ca33b705d7e7ee469653473a5eb9c1dc78710eaf44391507cf0\"",
+  "etag": "W/\"f8f485470920a4a828a27eefebd62e71cdc0176f8fc0adc9ac977a3e6a8b8b21\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1352,6 +1352,16 @@
       ]
     },
     {
+      "key": "https://github.com/nirvagold/rustywallet",
+      "name": "nirvagold/rustywallet",
+      "url": "https://github.com/nirvagold/rustywallet",
+      "description": "[rustywallet-keys] - Modular Bitcoin wallet toolkit (28 crates), 21-command CLI, and non-custodial MCP server supporting BIP39/HD, descriptors, Taproot vaults, MuSig2, FROST, Silent Payments, PSBT v2, Coldcard BBQr QRs, BOLT11/12, and Electrum.",
+      "section": [
+        "Applications",
+        "Blockchain"
+      ]
+    },
+    {
       "key": "https://github.com/gakonst/opensea-rs",
       "name": "opensea-rs",
       "url": "https://github.com/gakonst/opensea-rs",
@@ -1736,6 +1746,16 @@
       "name": "indradb",
       "url": "https://crates.io/crates/indradb",
       "description": "Graph database",
+      "section": [
+        "Applications",
+        "Database"
+      ]
+    },
+    {
+      "key": "https://github.com/JetSquirrel/DuckLocal",
+      "name": "JetSquirrel/DuckLocal",
+      "url": "https://github.com/JetSquirrel/DuckLocal",
+      "description": "A native desktop workspace for querying CSV, Parquet, JSON, Excel and DuckDB files with SQL, built on DuckDB and GPUI, with charts, dashboards and a headless JSON CLI",
       "section": [
         "Applications",
         "Database"
@@ -4742,6 +4762,16 @@
       ]
     },
     {
+      "key": "https://github.com/icedracon/adhammer",
+      "name": "icedracon/adhammer",
+      "url": "https://github.com/icedracon/adhammer",
+      "description": "[adhammer] - Active Directory security assessment: LDAP collection, Tier-0 attack-path analysis and evidence reports, built on its own protocol crates",
+      "section": [
+        "Applications",
+        "Security tools"
+      ]
+    },
+    {
       "key": "https://github.com/inspektor-dev/inspektor",
       "name": "Inspektor",
       "url": "https://github.com/inspektor-dev/inspektor",
@@ -5306,6 +5336,16 @@
       "name": "dust",
       "url": "https://github.com/bootandy/dust",
       "description": "A more intuitive version of du",
+      "section": [
+        "Applications",
+        "System tools"
+      ]
+    },
+    {
+      "key": "https://github.com/elgar328/nfd2nfc",
+      "name": "elgar328/nfd2nfc",
+      "url": "https://github.com/elgar328/nfd2nfc",
+      "description": "A macOS service that watches folders and converts NFD filenames to NFC as they appear, with a TUI and CLI",
       "section": [
         "Applications",
         "System tools"
@@ -7952,6 +7992,15 @@
       ]
     },
     {
+      "key": "https://github.com/chobitsX/githalo",
+      "name": "chobitsX/githalo",
+      "url": "https://github.com/chobitsX/githalo",
+      "description": "Native desktop Git client built with Rust and GPUI featuring a grouped multi-repo sync dashboard, interactive rebase, 3-way conflict editor, hunk staging, Shelf, and first-class Git worktrees.",
+      "section": [
+        "Development tools"
+      ]
+    },
+    {
       "key": "https://github.com/mercurialsolo/claudectl",
       "name": "claudectl",
       "url": "https://github.com/mercurialsolo/claudectl",
@@ -10539,6 +10588,16 @@
       "name": "BayesWitnesses/m2cgen",
       "url": "https://github.com/BayesWitnesses/m2cgen",
       "description": "A CLI tool to transpile trained classic machine learning models into a native Rust code with zero dependencies.",
+      "section": [
+        "Development tools",
+        "Transpiling"
+      ]
+    },
+    {
+      "key": "https://github.com/conao3/lean-leanfran",
+      "name": "conao3/lean-leanfran",
+      "url": "https://github.com/conao3/lean-leanfran",
+      "description": "[leanfran] - Compiles proved Lean 4 functions to Rust, Python, TypeScript, Go, C, Clojure, and PHP, and checks host implementations against Lean specs.",
       "section": [
         "Development tools",
         "Transpiling"
@@ -13354,6 +13413,26 @@
       "name": "bluss/ndarray",
       "url": "https://github.com/rust-ndarray/ndarray",
       "description": "N-dimensional array with array views, multidimensional slicing, and efficient operations",
+      "section": [
+        "Libraries",
+        "Data processing"
+      ]
+    },
+    {
+      "key": "https://github.com/contrastdata/flow",
+      "name": "contrastdata/flow",
+      "url": "https://github.com/contrastdata/flow",
+      "description": "Realtime Postgres to Apache Iceberg replication in one Rust binary. Sub-second latency, no Kafka.",
+      "section": [
+        "Libraries",
+        "Data processing"
+      ]
+    },
+    {
+      "key": "https://github.com/contrastdata/lakeserve",
+      "name": "contrastdata/lakeserve",
+      "url": "https://github.com/contrastdata/lakeserve",
+      "description": "Ultrafast, realtime SQL engine for open tables (Apache Iceberg). Faster than ClickHouse, DuckDB and Snowflake.",
       "section": [
         "Libraries",
         "Data processing"

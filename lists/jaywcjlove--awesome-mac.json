@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"ce1e79acd98d1c41eb2c80c13234f2773471c7acc4e13824695ec445ce55dd85\"",
+  "etag": "W/\"6bbe0b6bd01baf64aa450ac8cf1d0ce190ecab6de230c89855c5d6e796f90c25\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1118,6 +1118,16 @@
       "name": "Quiver",
       "url": "https://happenapps.com/#quiver",
       "description": "Mix text, code, Markdown, and LaTeX in one note with live preview.",
+      "section": [
+        "Reading and Writing Tools",
+        "Note-taking"
+      ]
+    },
+    {
+      "key": "https://tisty.app",
+      "name": "Tisty",
+      "url": "https://www.tisty.app/",
+      "description": "Local-first open-source workspace for plain Markdown notes, documents and tasks, with optional encrypted sync and a local MCP server.",
       "section": [
         "Reading and Writing Tools",
         "Note-taking"
@@ -2934,6 +2944,16 @@
       ]
     },
     {
+      "key": "https://usequbit.app",
+      "name": "Qubit",
+      "url": "https://usequbit.app",
+      "description": "Open-source native app for Kubernetes and SSH: browse every cluster resource, stream logs, exec into containers, and manage SSH hosts, keys, SFTP and port forwarding.",
+      "section": [
+        "Developer Tools",
+        "Developer Utilities"
+      ]
+    },
+    {
       "key": "https://responsively.app",
       "name": "Responsively",
       "url": "https://responsively.app",
@@ -3868,6 +3888,16 @@
       "name": "GitOS",
       "url": "https://gitos.angelsaikia.com/",
       "description": "Git client that automatically picks the right GitHub account for every repository.",
+      "section": [
+        "Developer Tools",
+        "Version Control"
+      ]
+    },
+    {
+      "key": "https://github.com/WillSuo-Github/GitPico",
+      "name": "GitPico",
+      "url": "https://github.com/WillSuo-Github/GitPico",
+      "description": "Native SwiftUI Git client for macOS with hunk/line staging, interactive rebase, worktrees, and local recovery.",
       "section": [
         "Developer Tools",
         "Version Control"
@@ -7122,6 +7152,15 @@
       ]
     },
     {
+      "key": "https://doan.design",
+      "name": "Doan",
+      "url": "https://doan.design",
+      "description": "Open-source app and CLI where coding agents like Claude Code and Codex draw design drafts as HTML canvases in your repo, and you point at frames and elements to talk with the agent about them.",
+      "section": [
+        "AI Tools"
+      ]
+    },
+    {
       "key": "https://enconvo.com",
       "name": "Enconvo",
       "url": "https://www.enconvo.com/",
@@ -7531,6 +7570,15 @@
       "name": "MiniClaw",
       "url": "https://miniclaw.bot",
       "description": "Local-first personal AI agent with memory and automation tools.",
+      "section": [
+        "AI Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/mukhanov/mlx-stack",
+      "name": "MLX Stack",
+      "url": "https://github.com/mukhanov/mlx-stack",
+      "description": "Native menu-bar app that loads MLX and llama.cpp models within a RAM budget and serves coding agents over localhost OpenAI/Anthropic-compatible APIs, with config backups and live monitoring.",
       "section": [
         "AI Tools"
       ]
@@ -8452,6 +8500,15 @@
       ]
     },
     {
+      "key": "https://github.com/wata/AudioAnchor",
+      "name": "AudioAnchor",
+      "url": "https://github.com/wata/AudioAnchor",
+      "description": "Menu bar app that keeps your sound output on the device you choose, like your AirPods, and switches it back when macOS moves it.",
+      "section": [
+        "Audio and Video Tools"
+      ]
+    },
+    {
       "key": "https://github.com/yassersutojoyo/audiosync",
       "name": "AudioSync",
       "url": "https://github.com/yassersutojoyo/audiosync",
@@ -8888,6 +8945,15 @@
       "name": "Nimbus",
       "url": "https://github.com/Dearonski/Nimbus",
       "description": "Native SoundCloud client with gapless playback, a drag-and-drop queue, Chromecast and a full-screen vinyl player.",
+      "section": [
+        "Audio and Video Tools"
+      ]
+    },
+    {
+      "key": "https://yorben.me/needle",
+      "name": "Needle",
+      "url": "https://yorben.me/needle/",
+      "description": "Shows what's playing in the empty corner beside the Dock: the cover, and the title in the cover's colour. Works with Music, Spotify and any app in Now Playing.",
       "section": [
         "Audio and Video Tools"
       ]
@@ -9425,6 +9491,16 @@
       ]
     },
     {
+      "key": "https://github.com/Zonghang-FU/Meeting-Me",
+      "name": "Meeting Me",
+      "url": "https://github.com/Zonghang-FU/Meeting-Me",
+      "description": "Native Swift macOS meeting assistant with local MLX GPU and Apple Speech transcription, live bilingual captions, context-aware AI Q&A, Keychain-secured keys, and window sharing protection.",
+      "section": [
+        "Audio and Video Tools",
+        "Audio Record and Process"
+      ]
+    },
+    {
       "key": "https://github.com/oceanix-pr/Memozia",
       "name": "Memozia",
       "url": "https://github.com/oceanix-pr/Memozia",
@@ -9731,6 +9807,15 @@
       "name": "TBD",
       "url": "https://tbd.yt/",
       "description": "Open-source YouTube video and audio downloader built on yt-dlp, which a phone on the same Wi-Fi can also drive.",
+      "section": [
+        "Download Management Tools"
+      ]
+    },
+    {
+      "key": "https://torravia.com",
+      "name": "Torravia",
+      "url": "https://torravia.com/",
+      "description": "Native, open-source BitTorrent client powered by libtorrent with integrated search, download queues, RSS rules, torrent creation, and optional browser control.",
       "section": [
         "Download Management Tools"
       ]
@@ -10141,6 +10226,15 @@
       ]
     },
     {
+      "key": "https://plainsay.app",
+      "name": "Plainsay",
+      "url": "https://plainsay.app/",
+      "description": "Open-source push-to-talk dictation that transcribes on-device with Whisper or Parakeet and pastes the text at the cursor. ![Open-Source Software][OSS Icon] ![Freeware][Freeware Icon]",
+      "section": [
+        "Voice-to-Text"
+      ]
+    },
+    {
       "key": "https://point-site-opal.vercel.app",
       "name": "Point",
       "url": "https://point-site-opal.vercel.app",
@@ -10163,6 +10257,15 @@
       "name": "Purr",
       "url": "https://purr.arunbrahma.com",
       "description": "Open-source on-device dictation that types into any app with Parakeet or Whisper, plus meeting notes with speaker labels and summaries.",
+      "section": [
+        "Voice-to-Text"
+      ]
+    },
+    {
+      "key": "https://onresonant.com",
+      "name": "Resonant",
+      "url": "https://www.onresonant.com",
+      "description": "Free, open-source local voice dictation and bot-free meeting transcription for Mac with an 11-tool MCP server.",
       "section": [
         "Voice-to-Text"
       ]
@@ -10622,6 +10725,15 @@
       "name": "DeepL",
       "url": "https://www.deepl.com/en/app/",
       "description": "Best quality translations",
+      "section": [
+        "Translation Tools"
+      ]
+    },
+    {
+      "key": "https://itchworks.net/en/dranslate",
+      "name": "Dranslate",
+      "url": "https://itchworks.net/en/dranslate",
+      "description": "Menu bar translator that shows the translation of selected text in a small window right next to it, using Apple Translation or, optionally, Gemini.",
       "section": [
         "Translation Tools"
       ]
@@ -11356,6 +11468,15 @@
       ]
     },
     {
+      "key": "https://github.com/GrowlyX/tailmux",
+      "name": "tailmux",
+      "url": "https://github.com/GrowlyX/tailmux",
+      "description": "Stay on several Tailscale tailnets at once, with a menu bar app; each connection goes to the tailnet that owns it.",
+      "section": [
+        "Proxy and VPN Tools"
+      ]
+    },
+    {
       "key": "https://tinc-vpn.org",
       "name": "tinc",
       "url": "https://www.tinc-vpn.org",
@@ -11414,6 +11535,15 @@
       "name": "VPN Bypass",
       "url": "https://github.com/GeiserX/VPN-Bypass",
       "description": "Menu bar app to route specific domains and services around your VPN.",
+      "section": [
+        "Proxy and VPN Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/blitzederich/waygate",
+      "name": "Waygate",
+      "url": "https://github.com/blitzederich/waygate",
+      "description": "Turns a Mac into a LAN gateway that shares its VPN with other devices, with per-device routing and a kill switch.",
       "section": [
         "Proxy and VPN Tools"
       ]
@@ -12155,6 +12285,16 @@
       "name": "Nook",
       "url": "https://github.com/siliconile/Nook",
       "description": "Open-source notch app with Now Playing for any player including browsers, a volume and brightness HUD, a focus timer, Reminders, tasks, Markdown notes and a file shelf.",
+      "section": [
+        "Utilities",
+        "Menu Bar Tools"
+      ]
+    },
+    {
+      "key": "https://dark-shaun.github.io/NotchStudio",
+      "name": "Notch Studio",
+      "url": "https://dark-shaun.github.io/NotchStudio/",
+      "description": "Open-source editor for designing your own notch island by dragging in widgets like a focus timer, Now Playing, your next meeting and a word goal, then publishing it to the real notch.",
       "section": [
         "Utilities",
         "Menu Bar Tools"
@@ -13841,6 +13981,16 @@
       ]
     },
     {
+      "key": "https://itchworks.net/en/sseuksak",
+      "name": "Sseuksak",
+      "url": "https://itchworks.net/en/sseuksak",
+      "description": "Menu bar cleaner that scans on a schedule for caches, logs, developer junk, old big files, duplicates and app leftovers, and moves everything to the Trash.",
+      "section": [
+        "Utilities",
+        "Cleanup and Uninstall"
+      ]
+    },
+    {
       "key": "https://tidymint.app",
       "name": "Tidymint",
       "url": "https://tidymint.app",
@@ -15125,6 +15275,16 @@
       "name": "Linear Mouse",
       "url": "https://linearmouse.app/",
       "description": "Full control of mouse. Change the speed, scrolling direction, pointer type and much more.",
+      "section": [
+        "Utilities",
+        "Productivity"
+      ]
+    },
+    {
+      "key": "https://tabear.app",
+      "name": "TaBear",
+      "url": "https://www.tabear.app/",
+      "description": "Open-source browser picker that asks which browser or browser profile should open each link, with rules by site or by the app the link came from.",
       "section": [
         "Utilities",
         "Productivity"
