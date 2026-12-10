@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"eff72872d50e2807e082e910b31eee00888f0de137b4023ff94a01b3cc143ae7\"",
+  "etag": "W/\"0396adf52ad0ebfe243e506e95c8834ba6c66995eddd1b18aed4efbd75822734\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1921,6 +1921,15 @@
       ]
     },
     {
+      "key": "https://github.com/wqking/eventpp",
+      "name": "eventpp",
+      "url": "https://github.com/wqking/eventpp",
+      "description": "Event Dispatcher and callback list for C++. [Apache2]",
+      "section": [
+        "Concurrency"
+      ]
+    },
+    {
       "key": "https://github.com/RichieSams/FiberTaskingLib",
       "name": "FiberTaskingLib",
       "url": "https://github.com/RichieSams/FiberTaskingLib",
@@ -2555,6 +2564,15 @@
       "name": "st_tree",
       "url": "https://github.com/erikerlandson/st_tree",
       "description": "A fast and flexible c++ template class for tree data structures. [Apache-2.0]",
+      "section": [
+        "Containers"
+      ]
+    },
+    {
+      "key": "https://github.com/troydhanson/uthash",
+      "name": "uthash",
+      "url": "https://github.com/troydhanson/uthash",
+      "description": "C macros for hash tables and more. [BSD-3-Clause]",
       "section": [
         "Containers"
       ]
@@ -4064,9 +4082,9 @@
     },
     {
       "key": "https://github.com/axmolengine/axmol",
-      "name": "Axmol Engine",
+      "name": "Axmol",
       "url": "https://github.com/axmolengine/axmol",
-      "description": "A cross-platform game engine for desktop, mobile, and XBOX (UWP), derived from Cocos2d-x-4.0. [MIT] website",
+      "description": "Open-source C++ game engine with Lua for 2D and 3D games across mobile, desktop, WebAssembly, and Xbox (UWP). [MIT] website",
       "section": [
         "Game Engine"
       ]

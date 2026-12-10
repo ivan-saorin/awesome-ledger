@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"5137f800270add4f529f5a3c332783d9b45f9892b51c3c2b834414b2c9bdbeb8\"",
+  "etag": "W/\"ae8994c07f649ae1a7476c3a615056d8dc7f1c4375f0824705d1da1ecace540c\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -3212,6 +3212,15 @@
       "name": "Neurolint-CLI",
       "url": "https://github.com/Alcatecablee/Neurolint-CLI#readme",
       "description": "Deterministic code transformation tool using AST parsing and rule-based transformations. Automatically fixes 50+ issues including accessibility violations, hydration errors, React 19/Next.js 16 migrations, and configuration updates. Features 5-step fail-safe orchestration to ensure zero breaking changes. Specialized for React, Next.js, and TypeScript projects.",
+      "section": [
+        "Multiple languages"
+      ]
+    },
+    {
+      "key": "https://getnyx.io",
+      "name": "Nyx",
+      "url": "https://getnyx.io",
+      "description": "A local-first security scanner for Python, JavaScript, TypeScript, Go, Java, PHP, Ruby and Rust, with C and C++ in preview. It follows untrusted data across files and functions to find issues such as SQL injection and missing ownership checks, and can confirm eligible findings by running them in a sandbox. Review findings in a local browser UI, or export JSON or SARIF for CI. No cloud or account needed.",
       "section": [
         "Multiple languages"
       ]

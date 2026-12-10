@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"8c1312c59881d987f953d28e8b1c9a4e7c13ce22ace5c411c5bc5f6471284577\"",
+  "etag": "W/\"d35e9cb5d3c9ed1eda64c2ad59080010ea7dbd51879c7997812ef7447ccf3843\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1588,6 +1588,16 @@
       "name": "APKLab",
       "url": "https://github.com/APKLab/APKLab",
       "description": "plugin for VS Code to analyze APKs",
+      "section": [
+        "Tools",
+        "Reverse Engineering"
+      ]
+    },
+    {
+      "key": "https://github.com/Gyoonus/deoptfuscator",
+      "name": "Deoptfuscator",
+      "url": "https://github.com/Gyoonus/deoptfuscator",
+      "description": "Removes counter-based opaque predicates from Android apps, proving each removal safe; a Redex pass, a CLI and an MCP server for agents.",
       "section": [
         "Tools",
         "Reverse Engineering"
