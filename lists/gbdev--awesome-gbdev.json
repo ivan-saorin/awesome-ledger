@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"e1935865eb84a427c19cd4622260eb117638bb94bc4c21305c116d89d8796866\"",
+  "etag": "W/\"e1147c5f7a5e04ccf0597e5ee5f2828e606c55e1396dd9d70fc8061a31161ca4\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1297,6 +1297,17 @@
       ]
     },
     {
+      "key": "https://codeberg.org/ISSOtm/gb-rom-layout-explorer",
+      "name": "GB ROM layout explorer",
+      "url": "https://codeberg.org/ISSOtm/gb-rom-layout-explorer",
+      "description": "A Rust program that lets you explore your RGBDS ROM's layout interactively.",
+      "section": [
+        "Software Development",
+        "Tools",
+        "Development tools"
+      ]
+    },
+    {
       "key": "https://github.com/devdri/awake",
       "name": "awake",
       "url": "https://github.com/devdri/awake",
@@ -1344,7 +1355,29 @@
       "key": "https://github.com/rondnelson99/opcode_count",
       "name": "opcode_count",
       "url": "https://github.com/rondnelson99/opcode_count",
-      "description": "Generates statistics on which CPU instructions are run the most often using Python and Emulicious",
+      "description": "Generates statistics on which CPU instructions are run the most often using Python and Emulicious.",
+      "section": [
+        "Software Development",
+        "Tools",
+        "Development tools"
+      ]
+    },
+    {
+      "key": "https://github.com/gbdev/rgbenv",
+      "name": "rgbenv",
+      "url": "https://github.com/gbdev/rgbenv",
+      "description": "A version manager for RGBDS. Lets you switch between multiple versions of RGBDS to suit different projects.",
+      "section": [
+        "Software Development",
+        "Tools",
+        "Development tools"
+      ]
+    },
+    {
+      "key": "https://github.com/gbdev/rgbobj",
+      "name": "rgbobj",
+      "url": "https://github.com/gbdev/rgbobj",
+      "description": "A Rust program that allows examining RGBDS object files (\"RGB objects\") in a human-friendly manner.",
       "section": [
         "Software Development",
         "Tools",

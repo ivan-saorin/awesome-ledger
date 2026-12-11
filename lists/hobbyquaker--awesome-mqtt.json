@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"26e43602e896a5385015f868c91072c8e606af6f3d3e7afd7bc2a3e582d7f70a\"",
+  "etag": "W/\"53ecb76211fb1681610d8aae204993d522cf9d38c9fd7ae5a5992bcb34dd3bbd\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1011,6 +1011,15 @@
       ]
     },
     {
+      "key": "https://github.com/tethrio/rtu2mqtt",
+      "name": "rtu2mqtt",
+      "url": "https://github.com/tethrio/rtu2mqtt",
+      "description": "Reference design in portable C for an RS-485/Modbus RTU to MQTT gateway, with a flash store-and-forward queue tested with simulated power cuts and a minimal MQTT 3.1.1 QoS 1 client.",
+      "section": [
+        "Tools"
+      ]
+    },
+    {
       "key": "https://runmqtt.com/mqtt-acl-linter",
       "name": "RunMQTT MQTT Topic ACL Linter",
       "url": "https://runmqtt.com/mqtt-acl-linter",
@@ -1752,6 +1761,17 @@
       "name": "OpenMQTTGateway",
       "url": "https://github.com/1technophile/OpenMQTTGateway",
       "description": "MQTT gateway for ESP8266, ESP32, Sonoff RF Bridge or Arduino with bidirectional 433mhz/315mhz/868mhz, Infrared communications, BLE, beacons detection, mi flora, mi jia, LYWSD02, LYWSD03MMC, Mi Scale compatibility, SMS & LORA.",
+      "section": [
+        "Interfaces",
+        "Makers",
+        "Firmwares for ESP based Devices"
+      ]
+    },
+    {
+      "key": "https://github.com/Isno-Open/OpenProfalux",
+      "name": "OpenProfalux",
+      "url": "https://github.com/Isno-Open/OpenProfalux",
+      "description": "ESP32 and CC1101 firmware exposing sub-GHz roller shutters and gates (Somfy RTS, CAME, KeeLoq) over MQTT, with Home Assistant discovery.",
       "section": [
         "Interfaces",
         "Makers",

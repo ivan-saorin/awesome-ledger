@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"2c714e86b302c5895514a2009b1c1a42ebec3f7a137c28e6a12e1eead4c3f85c\"",
+  "etag": "W/\"728c95cd36365cf4dc2345cc3c0aa10397b030ce3cd1c0a07a21ae4ca8db47f3\"",
   "readme_path": "readme.md",
   "misses": 0,
   "entries": [
@@ -138,6 +138,16 @@
       "name": "Bringing the Web up to Speed with WebAssembly",
       "url": "https://github.com/WebAssembly/spec/blob/main/papers/pldi2017.pdf",
       "description": "Andreas Haas, Andreas Rossberg, Derek L. Schuff, Ben L. Titzer, Michael Holman, Dan Gohman, Luke Wagner, Alon Zakai, JF Bastien, 2017.",
+      "section": [
+        "Resources",
+        "Articles"
+      ]
+    },
+    {
+      "key": "https://dev.to/metacubegames/building-an-open-source-167m-block-3d-voxel-browser-mmo-with-c20wasm-react-three-fiber-and-go-216e",
+      "name": "Building an Open-Source 16.7M-Block 3D Voxel Browser MMO with C++20/WASM, React Three Fiber, and Go",
+      "url": "https://dev.to/metacubegames/building-an-open-source-167m-block-3d-voxel-browser-mmo-with-c20wasm-react-three-fiber-and-go-216e",
+      "description": "Metacube Games, 2026.",
       "section": [
         "Resources",
         "Articles"
@@ -377,7 +387,7 @@
       "key": "https://github.com/cri-middleware/SSPlayerForWgpu",
       "name": "SpriteStudio Player for wgpu",
       "url": "https://github.com/cri-middleware/SSPlayerForWgpu",
-      "description": "Rust player for SpriteStudio animations, shipped to the browser as a WebAssembly package that renders with WebGPU (an npm package and a <ss-player-webgpu> element). SpriteStudio is a 2D animation tool: an artist adds bones, mesh deformation and effects to their own illustrations.",
+      "description": "Rust player for SpriteStudio animations, shipped to the browser as a WebAssembly package that renders with WebGPU (an npm package and a <ss-player-webgpu> element).",
       "section": [
         "Projects",
         "Libraries"

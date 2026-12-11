@@ -1,8 +1,18 @@
 {
-  "etag": "W/\"7291508cdba25a06ae80325a21a04f9e9aa4c49f9cf236745925bafcdbe0fa67\"",
+  "etag": "W/\"ad2aee872eb277617565a1f10f7bd03b0114bba8db5820a1b5943977a1e8cd76\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
+    {
+      "key": "https://frontenddogma.com/topics/css",
+      "name": "CSS @ Frontend Dogma",
+      "url": "https://frontenddogma.com/topics/css/",
+      "description": "CSS news and news archive.",
+      "section": [
+        "Introduction",
+        "Complementary Resources"
+      ]
+    },
     {
       "key": "https://developer.mozilla.org/en-US/docs/Web/CSS",
       "name": "CSS - MDN - Mozilla",
@@ -34,20 +44,20 @@
       ]
     },
     {
-      "key": "https://github.com/w3c/csswg-drafts",
-      "name": "W3c/csswg-drafts",
-      "url": "https://github.com/w3c/csswg-drafts",
-      "description": "Mirror of CSS WG Editor Draft repository.",
+      "key": "https://github.com/w3c/css-houdini-drafts",
+      "name": "W3c/css-houdini-drafts",
+      "url": "https://github.com/w3c/css-houdini-drafts",
+      "description": "Mirror of Houdini WG Editor repository.",
       "section": [
         "CSS Working Group",
         "Editor's Draft :black_nib:"
       ]
     },
     {
-      "key": "https://github.com/w3c/css-houdini-drafts",
-      "name": "W3c/css-houdini-drafts",
-      "url": "https://github.com/w3c/css-houdini-drafts",
-      "description": "Mirror of Houdini WG Editor repository.",
+      "key": "https://github.com/w3c/csswg-drafts",
+      "name": "W3c/csswg-drafts",
+      "url": "https://github.com/w3c/csswg-drafts",
+      "description": "Mirror of CSS WG Editor Draft repository.",
       "section": [
         "CSS Working Group",
         "Editor's Draft :black_nib:"
@@ -81,6 +91,15 @@
       ]
     },
     {
+      "key": "https://lightningcss.dev",
+      "name": "Lightning CSS",
+      "url": "https://lightningcss.dev",
+      "description": "CSS parser, transformer, bundler, and minifier.",
+      "section": [
+        "Parsers :mag:"
+      ]
+    },
+    {
       "key": "https://github.com/brettstimmerman/mensch",
       "name": "Mensch",
       "url": "https://github.com/brettstimmerman/mensch",
@@ -108,24 +127,6 @@
       ]
     },
     {
-      "key": "https://github.com/reworkcss/rework",
-      "name": "Rework",
-      "url": "https://github.com/reworkcss/rework",
-      "description": "Plugin framework for CSS preprocessing in Node.js.",
-      "section": [
-        "Parsers :mag:"
-      ]
-    },
-    {
-      "key": "https://github.com/stylecow/stylecow",
-      "name": "Stylecow",
-      "url": "https://github.com/stylecow/stylecow",
-      "description": "Modern CSS for all browsers.",
-      "section": [
-        "Parsers :mag:"
-      ]
-    },
-    {
       "key": "https://github.com/less/less.js",
       "name": "LESS",
       "url": "https://github.com/less/less.js",
@@ -135,10 +136,28 @@
       ]
     },
     {
+      "key": "https://github.com/reworkcss/rework",
+      "name": "Rework",
+      "url": "https://github.com/reworkcss/rework",
+      "description": "Plugin framework for CSS preprocessing in Node.js.",
+      "section": [
+        "Preprocessors :pill:"
+      ]
+    },
+    {
       "key": "https://github.com/sass/sass",
       "name": "Sass",
       "url": "https://github.com/sass/sass",
       "description": "Mature, stable, and powerful professional-grade CSS extension language.",
+      "section": [
+        "Preprocessors :pill:"
+      ]
+    },
+    {
+      "key": "https://github.com/stylecow/stylecow",
+      "name": "Stylecow",
+      "url": "https://github.com/stylecow/stylecow",
+      "description": "Modern CSS for all browsers.",
       "section": [
         "Preprocessors :pill:"
       ]
@@ -157,15 +176,6 @@
       "name": "Stylus",
       "url": "http://learnboost.github.io/stylus/",
       "description": "Expressive, robust, feature-rich CSS language built for NodeJs.",
-      "section": [
-        "Preprocessors :pill:"
-      ]
-    },
-    {
-      "key": "https://vanilla-extract.style",
-      "name": "Vanilla Extract",
-      "url": "https://vanilla-extract.style/",
-      "description": "Generate static CSS using Typescript. Write type‑safe, locally scoped classes, variables and themes.",
       "section": [
         "Preprocessors :pill:"
       ]
@@ -252,15 +262,6 @@
       ]
     },
     {
-      "key": "https://gralig.com",
-      "name": "Gralig",
-      "url": "http://gralig.com/",
-      "description": "A modest, grayish CSS library.",
-      "section": [
-        "Frameworks :art:"
-      ]
-    },
-    {
       "key": "https://gethalfmoon.com",
       "name": "Halfmoon",
       "url": "https://www.gethalfmoon.com/",
@@ -310,15 +311,6 @@
       "name": "Milligram",
       "url": "http://milligram.io",
       "description": "A minimalist CSS framework.",
-      "section": [
-        "Frameworks :art:"
-      ]
-    },
-    {
-      "key": "https://numl.design",
-      "name": "Numl",
-      "url": "https://numl.design",
-      "description": "An HTML-based language and design system that lets you create responsive and accessible high-quality web interfaces with any look.",
       "section": [
         "Frameworks :art:"
       ]
@@ -441,15 +433,6 @@
       ]
     },
     {
-      "key": "https://github.com/ruilisi/css-checker",
-      "name": "CSS Checker",
-      "url": "https://github.com/ruilisi/css-checker",
-      "description": "Find and Reduce Similar & Duplicated CSS Scripts.",
-      "section": [
-        "Reset and Normalize"
-      ]
-    },
-    {
       "key": "https://github.com/jgthms/minireset.css",
       "name": "MiniReset.css",
       "url": "https://github.com/jgthms/minireset.css",
@@ -459,19 +442,19 @@
       ]
     },
     {
-      "key": "https://github.com/kennethormandy/normalize-opentype.css",
-      "name": "Normalize-OpenType",
-      "url": "https://github.com/kennethormandy/normalize-opentype.css",
-      "description": "Adds OpenType features—ligatures, kerning, and more—to Normalize.css.",
+      "key": "https://github.com/necolas/normalize.css",
+      "name": "Normalize",
+      "url": "https://github.com/necolas/normalize.css",
+      "description": "A set of CSS rules that provide better cross-browser consistency in the default styling of HTML elements.",
       "section": [
         "Reset and Normalize"
       ]
     },
     {
-      "key": "https://github.com/necolas/normalize.css",
-      "name": "Normalize",
-      "url": "https://github.com/necolas/normalize.css",
-      "description": "A set of CSS rules that provide better cross-browser consistency in the default styling of HTML elements.",
+      "key": "https://github.com/kennethormandy/normalize-opentype.css",
+      "name": "Normalize-OpenType",
+      "url": "https://github.com/kennethormandy/normalize-opentype.css",
+      "description": "Adds OpenType features—ligatures, kerning, and more—to Normalize.css.",
       "section": [
         "Reset and Normalize"
       ]
@@ -513,15 +496,6 @@
       ]
     },
     {
-      "key": "https://blog.bugsnag.com/bugsnags-css-architecture",
-      "name": "Bugsnag's CSS Architecture",
-      "url": "http://blog.bugsnag.com/bugsnags-css-architecture",
-      "description": "by Max Luster",
-      "section": [
-        "CSS Development at Large-Scale Websites"
-      ]
-    },
-    {
       "key": "https://medium.com/@shaunbent/css-at-bbc-sport-part-1-bab546184e66",
       "name": "CSS at BBC Sport",
       "url": "https://medium.com/@shaunbent/css-at-bbc-sport-part-1-bab546184e66",
@@ -535,24 +509,6 @@
       "name": "CSS AT HOOTSUITE",
       "url": "http://code.hootsuite.com/css-at-hootsuite/",
       "description": "by Steve Mynett",
-      "section": [
-        "CSS Development at Large-Scale Websites"
-      ]
-    },
-    {
-      "key": "https://markdotto.com/2014/07/23/githubs-css",
-      "name": "GitHub's CSS",
-      "url": "http://markdotto.com/2014/07/23/githubs-css/",
-      "description": "by Mark Otto",
-      "section": [
-        "CSS Development at Large-Scale Websites"
-      ]
-    },
-    {
-      "key": "https://dev.ghost.org/css-at-ghost",
-      "name": "How we do CSS at Ghost",
-      "url": "https://dev.ghost.org/css-at-ghost/",
-      "description": "by Paul Davis",
       "section": [
         "CSS Development at Large-Scale Websites"
       ]
@@ -702,15 +658,6 @@
       ]
     },
     {
-      "key": "https://rizzo.lonelyplanet.com/styleguide/design-elements/colours",
-      "name": "Design Elements",
-      "url": "http://rizzo.lonelyplanet.com/styleguide/design-elements/colours",
-      "description": "by lonely planet",
-      "section": [
-        "Style Guide"
-      ]
-    },
-    {
       "key": "https://github.com/microsoft/fluentui",
       "name": "Fluent UI",
       "url": "https://github.com/microsoft/fluentui",
@@ -738,28 +685,10 @@
       ]
     },
     {
-      "key": "https://ux.mailchimp.com/patterns",
-      "name": "Patterns",
-      "url": "https://ux.mailchimp.com/patterns",
-      "description": "by MailChimp",
-      "section": [
-        "Style Guide"
-      ]
-    },
-    {
       "key": "https://solid.buzzfeed.com",
       "name": "Solid",
       "url": "http://solid.buzzfeed.com/",
       "description": "by BuzzFeed",
-      "section": [
-        "Style Guide"
-      ]
-    },
-    {
-      "key": "https://starbucks.com/static/reference/styleguide",
-      "name": "Style Guide",
-      "url": "https://www.starbucks.com/static/reference/styleguide/",
-      "description": "by Starbucks",
       "section": [
         "Style Guide"
       ]
@@ -786,6 +715,15 @@
       "key": "https://github.com/jonathantneal/mdcss",
       "name": "mdcss",
       "url": "https://github.com/jonathantneal/mdcss",
+      "description": "",
+      "section": [
+        "Style Guide Generators :slot_machine:"
+      ]
+    },
+    {
+      "key": "https://github.com/SC5/sc5-styleguide",
+      "name": "Sc5-styleguide",
+      "url": "https://github.com/SC5/sc5-styleguide",
       "description": "",
       "section": [
         "Style Guide Generators :slot_machine:"
@@ -828,15 +766,6 @@
       ]
     },
     {
-      "key": "https://github.com/SC5/sc5-styleguide",
-      "name": "Sc5-styleguide",
-      "url": "https://github.com/SC5/sc5-styleguide",
-      "description": "",
-      "section": [
-        "Style Guide Generators :slot_machine:"
-      ]
-    },
-    {
       "key": "https://patternlab.io/resources.html",
       "name": "Atomic Design",
       "url": "http://patternlab.io/resources.html",
@@ -873,27 +802,9 @@
       ]
     },
     {
-      "key": "https://trykickoff.com/learn/css.html",
-      "name": "Kickoff CSS",
-      "url": "http://trykickoff.com/learn/css.html#namingscheme",
-      "description": "",
-      "section": [
-        "Naming conventions & Methodologies :bulb:"
-      ]
-    },
-    {
       "key": "https://maintainablecss.com",
       "name": "MaintainableCSS",
       "url": "http://maintainablecss.com",
-      "description": "",
-      "section": [
-        "Naming conventions & Methodologies :bulb:"
-      ]
-    },
-    {
-      "key": "https://ncss.io",
-      "name": "NCSS",
-      "url": "https://ncss.io",
       "description": "",
       "section": [
         "Naming conventions & Methodologies :bulb:"
@@ -912,15 +823,6 @@
       "key": "https://pointnorth.io",
       "name": "Point North",
       "url": "http://pointnorth.io/#base-browser-styling",
-      "description": "",
-      "section": [
-        "Naming conventions & Methodologies :bulb:"
-      ]
-    },
-    {
-      "key": "https://rscss.io",
-      "name": "RSCSS",
-      "url": "https://rscss.io/",
       "description": "",
       "section": [
         "Naming conventions & Methodologies :bulb:"
@@ -981,15 +883,6 @@
       ]
     },
     {
-      "key": "https://github.com/webpack/css-loader",
-      "name": "Css-loader",
-      "url": "https://github.com/webpack/css-loader",
-      "description": "",
-      "section": [
-        "CSS in JS"
-      ]
-    },
-    {
       "key": "https://github.com/cssinjs/jss",
       "name": "JSS",
       "url": "https://github.com/cssinjs/jss",
@@ -1017,18 +910,18 @@
       ]
     },
     {
-      "key": "https://github.com/zeit/styled-jsx",
-      "name": "Styled-jsx",
-      "url": "https://github.com/zeit/styled-jsx",
+      "key": "https://github.com/styled-components/styled-components",
+      "name": "Styled-components",
+      "url": "https://github.com/styled-components/styled-components",
       "description": "",
       "section": [
         "CSS in JS"
       ]
     },
     {
-      "key": "https://github.com/styled-components/styled-components",
-      "name": "Styled-components",
-      "url": "https://github.com/styled-components/styled-components",
+      "key": "https://github.com/zeit/styled-jsx",
+      "name": "Styled-jsx",
+      "url": "https://github.com/zeit/styled-jsx",
       "description": "",
       "section": [
         "CSS in JS"
@@ -1041,6 +934,33 @@
       "description": "",
       "section": [
         "CSS in JS"
+      ]
+    },
+    {
+      "key": "https://vanilla-extract.style",
+      "name": "Vanilla Extract",
+      "url": "https://vanilla-extract.style/",
+      "description": "Generate static CSS using Typescript. Write type‑safe, locally scoped classes, variables and themes.",
+      "section": [
+        "CSS in JS"
+      ]
+    },
+    {
+      "key": "https://github.com/filamentgroup/fixed-sticky",
+      "name": "Fixed-sticky",
+      "url": "https://github.com/filamentgroup/fixed-sticky",
+      "description": "A CSS position:sticky polyfill.",
+      "section": [
+        "CSS Polyfills"
+      ]
+    },
+    {
+      "key": "https://github.com/lojjic/PIE",
+      "name": "PIE",
+      "url": "https://github.com/lojjic/PIE",
+      "description": "Allows Internet Explorer to recognize and render various CSS3 box decoration properties.",
+      "section": [
+        "CSS Polyfills"
       ]
     },
     {
@@ -1062,28 +982,10 @@
       ]
     },
     {
-      "key": "https://github.com/filamentgroup/fixed-sticky",
-      "name": "Fixed-sticky",
-      "url": "https://github.com/filamentgroup/fixed-sticky",
-      "description": "A CSS position:sticky polyfill.",
-      "section": [
-        "CSS Polyfills"
-      ]
-    },
-    {
       "key": "https://github.com/keithclark/selectivizr",
       "name": "Selectivizr",
       "url": "https://github.com/keithclark/selectivizr",
       "description": "A JavaScript utility that emulates CSS3 pseudo-classes and attribute selectors in Internet Explorer 6-8.",
-      "section": [
-        "CSS Polyfills"
-      ]
-    },
-    {
-      "key": "https://github.com/lojjic/PIE",
-      "name": "PIE",
-      "url": "https://github.com/lojjic/PIE",
-      "description": "Allows Internet Explorer to recognize and render various CSS3 box decoration properties.",
       "section": [
         "CSS Polyfills"
       ]
@@ -1102,6 +1004,42 @@
       "name": "Can I use",
       "url": "https://caniuse.com/",
       "description": "Browser support for CSS, HTML5 and other front-end web technologies.",
+      "section": [
+        "Miscellaneous"
+      ]
+    },
+    {
+      "key": "https://codefronts.com",
+      "name": "CodeFronts",
+      "url": "https://codefronts.com/",
+      "description": "A free reference of hand-coded, copy-paste CSS components, layouts, and motion effects, each with a live in-browser playground.",
+      "section": [
+        "Miscellaneous"
+      ]
+    },
+    {
+      "key": "https://codepen.io",
+      "name": "CodePen",
+      "url": "https://codepen.io/",
+      "description": "Online HTML/CSS/JS editor with live preview for building and sharing front-end demos.",
+      "section": [
+        "Miscellaneous"
+      ]
+    },
+    {
+      "key": "https://github.com/ruilisi/css-checker",
+      "name": "CSS Checker",
+      "url": "https://github.com/ruilisi/css-checker",
+      "description": "Find and Reduce Similar & Duplicated CSS Scripts.",
+      "section": [
+        "Miscellaneous"
+      ]
+    },
+    {
+      "key": "https://github.com/webpack/css-loader",
+      "name": "Css-loader",
+      "url": "https://github.com/webpack/css-loader",
+      "description": "",
       "section": [
         "Miscellaneous"
       ]
@@ -1138,15 +1076,6 @@
       "name": "Flexbox Patterns",
       "url": "https://flexboxpatterns.com/",
       "description": "by cjcenizal",
-      "section": [
-        "Miscellaneous"
-      ]
-    },
-    {
-      "key": "https://ui.glass/generator",
-      "name": "Glassmorphism CSS Generator",
-      "url": "https://ui.glass/generator/",
-      "description": "Generate CSS for glassmorphism.",
       "section": [
         "Miscellaneous"
       ]
@@ -1206,19 +1135,19 @@
       ]
     },
     {
-      "key": "https://github.com/steambap/xpath-to-selector",
-      "name": "Xpath-to-selector",
-      "url": "https://github.com/steambap/xpath-to-selector",
-      "description": "Convert xpath to css selector.",
+      "key": "https://swatchatlas.com/oklch-converter",
+      "name": "SwatchAtlas OKLCH & WCAG Tools",
+      "url": "https://swatchatlas.com/oklch-converter/",
+      "description": "W3C CSS Color 4 OKLCH converter, 50-950 shade scale generator, and WCAG 2.2 contrast checker.",
       "section": [
         "Miscellaneous"
       ]
     },
     {
-      "key": "https://yourcolorpicker.com",
-      "name": "Your Color Picker",
-      "url": "https://yourcolorpicker.com",
-      "description": "Free browser-based tool for picking colors from images, converting between HEX, RGB, and HSL, and checking WCAG contrast ratios, with no uploads and offline support.",
+      "key": "https://github.com/steambap/xpath-to-selector",
+      "name": "Xpath-to-selector",
+      "url": "https://github.com/steambap/xpath-to-selector",
+      "description": "Convert xpath to css selector.",
       "section": [
         "Miscellaneous"
       ]
@@ -1233,19 +1162,19 @@
       ]
     },
     {
+      "key": "https://yourcolorpicker.com",
+      "name": "Your Color Picker",
+      "url": "https://yourcolorpicker.com",
+      "description": "Free browser-based tool for picking colors from images, converting between HEX, RGB, and HSL, and checking WCAG contrast ratios, with no uploads and offline support.",
+      "section": [
+        "Miscellaneous"
+      ]
+    },
+    {
       "key": "https://thecsspodcast.libsyn.com",
       "name": "CSS Podcast",
       "url": "https://thecsspodcast.libsyn.com/",
       "description": "Una Kravets and Adam Argyle,and development.",
-      "section": [
-        "Podcasts :radio:"
-      ]
-    },
-    {
-      "key": "https://goodstuff.fm/nbsp",
-      "name": "Non Breaking Space Show",
-      "url": "http://goodstuff.fm/nbsp",
-      "description": "Seeking out the best,and smartest creative people on digital art,and the accompanying blog,and UX.",
       "section": [
         "Podcasts :radio:"
       ]
@@ -1291,15 +1220,6 @@
       "name": "The Changelog",
       "url": "https://changelog.com/",
       "description": "The tagline for the Changelog says it all: “Open Source moves fast. Keep up.” This podcast,and more. It's everything web that matters.",
-      "section": [
-        "Podcasts :radio:"
-      ]
-    },
-    {
-      "key": "https://5by5.tv/webahead",
-      "name": "The Web Ahead",
-      "url": "http://5by5.tv/webahead/",
-      "description": "Conversations with world experts on changing technologies and future of the web.",
       "section": [
         "Podcasts :radio:"
       ]
@@ -1395,15 +1315,6 @@
       ]
     },
     {
-      "key": "https://twitter.com/donovanh",
-      "name": "Donovan Hutchinson",
-      "url": "https://twitter.com/donovanh",
-      "description": "Designer, developer, writer. Occasionally blogs at http://Hop.ie, and currently building @cssanimation.",
-      "section": [
-        "Twitter :satellite:"
-      ]
-    },
-    {
       "key": "https://twitter.com/dudleystorey",
       "name": "Dudley Storey",
       "url": "https://twitter.com/dudleystorey",
@@ -1444,24 +1355,6 @@
       "name": "Harry Roberts",
       "url": "https://twitter.com/csswizardry",
       "description": "Consultant Front-end Architect: @google, @Etsy, @kickstarter, @BBC, @Deloitte, @FT, more.",
-      "section": [
-        "Twitter :satellite:"
-      ]
-    },
-    {
-      "key": "https://twitter.com/heydonworks",
-      "name": "Heydon Pickering",
-      "url": "https://twitter.com/heydonworks",
-      "description": "Moderate consumer of rice. Also a UX designer, author, @smashingmag editor and programmer.",
-      "section": [
-        "Twitter :satellite:"
-      ]
-    },
-    {
-      "key": "https://twitter.com/snookca",
-      "name": "Jonathan Snook",
-      "url": "https://twitter.com/snookca",
-      "description": "Designer, Developer, Writer, Speaker. I make stuff on the web. I wrote SMACSS.",
       "section": [
         "Twitter :satellite:"
       ]
@@ -1516,15 +1409,6 @@
       "name": "Maxime Thirouin",
       "url": "https://twitter.com/MoOx",
       "description": "Freelance front-end vigilante, UI/UX developer.",
-      "section": [
-        "Twitter :satellite:"
-      ]
-    },
-    {
-      "key": "https://twitter.com/nex3",
-      "name": "Natalie Weizenbaum",
-      "url": "https://twitter.com/nex3",
-      "description": "Trans coder lady. Lead designer/developer of @SassCSS, working for @google on @dart_lang.",
       "section": [
         "Twitter :satellite:"
       ]
@@ -1705,16 +1589,6 @@
       ]
     },
     {
-      "key": "https://jqueryuk.com/2015/videos.php?s=mdo-ular-css",
-      "name": "Mdo-ular CSS",
-      "url": "http://jqueryuk.com/2015/videos.php?s=mdo-ular-css",
-      "description": "watch: 30:06 - Mark Otto @ jQuery UK.",
-      "section": [
-        "Videos :tv:",
-        "2015"
-      ]
-    },
-    {
       "key": "https://youtube.com/watch?v=6co781JgoqQ",
       "name": "CSS Architecture with SMACSS",
       "url": "https://www.youtube.com/watch?v=6co781JgoqQ",
@@ -1744,6 +1618,15 @@
       ]
     },
     {
+      "key": "https://shop.oreilly.com/product/0636920031123.do",
+      "name": "CSS Secrets",
+      "url": "http://shop.oreilly.com/product/0636920031123.do",
+      "description": "Better Solutions to Everyday Web Design Problems",
+      "section": [
+        "Books :books:"
+      ]
+    },
+    {
       "key": "https://shop.oreilly.com/product/0636920012726.do",
       "name": "CSS: The Definitive Guide, 4th Edition",
       "url": "http://shop.oreilly.com/product/0636920012726.do",
@@ -1757,15 +1640,6 @@
       "name": "CSS: The Missing Manual",
       "url": "http://shop.oreilly.com/product/0636920036357.do",
       "description": "Really Helpful in Advancing your Design Skills to a whole new Level",
-      "section": [
-        "Books :books:"
-      ]
-    },
-    {
-      "key": "https://shop.oreilly.com/product/0636920031123.do",
-      "name": "CSS Secrets",
-      "url": "http://shop.oreilly.com/product/0636920031123.do",
-      "description": "Better Solutions to Everyday Web Design Problems",
       "section": [
         "Books :books:"
       ]
@@ -1865,6 +1739,15 @@
       "name": "CSS Math Functions",
       "url": "https://stackdiary.com/css-math-functions/",
       "description": "Using CSS Math for responsive design.",
+      "section": [
+        "Tutorials :clapper:"
+      ]
+    },
+    {
+      "key": "https://deoit.js.org",
+      "name": "Deoit",
+      "url": "https://deoit.js.org",
+      "description": "Free browser-based code editor with interactive CSS lessons (flexbox, grid, animations, responsive design).",
       "section": [
         "Tutorials :clapper:"
       ]

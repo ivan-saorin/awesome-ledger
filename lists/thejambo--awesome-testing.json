@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"b3e3e31342103127f8fd63a89506a2d197ae6cdf9f8fc76223c21ae0e84c4a74\"",
+  "etag": "W/\"a5fda7d23f2be04ee755efae0f64be3aed8015f7890bb722f628ebbae05fdbc0\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -554,6 +554,26 @@
       ]
     },
     {
+      "key": "https://github.com/LeonEvo1103/surfaceloom",
+      "name": "SurfaceLoom",
+      "url": "https://github.com/LeonEvo1103/surfaceloom",
+      "description": "Experimental open-source (MIT) TypeScript framework (@surfaceloom/* on npm) for testing AI agent tool approvals and side effects in a real Playwright browser against a closed tool-call ledger and independent resource probes, with typed native desktop surfaces (macOS Accessibility, Windows UI Automation), a stdio/loopback MCP server for agent-triggered runs, and opt-in evidence-bound LLM-as-a-Judge checks.",
+      "section": [
+        "Software",
+        "AI & LLM Testing"
+      ]
+    },
+    {
+      "key": "https://agentiqa.com",
+      "name": "Agentiqa",
+      "url": "https://agentiqa.com/",
+      "description": "AI agent testing: connect an agent you built from the CLI, give it a task, and check what changed in the files and folders you name; checks you write can look for a false \"done\", wrong data, duplicate writes and partial writes. Free Community Edition with 20 runs a month.",
+      "section": [
+        "Software",
+        "AI & LLM Testing"
+      ]
+    },
+    {
       "key": "https://beeceptor.com",
       "name": "Beeceptor",
       "url": "https://beeceptor.com/",
@@ -848,6 +868,16 @@
       "name": "lookci",
       "url": "https://github.com/ychetra/lookci",
       "description": "Open-source (Apache-2.0) CLI and MCP server for visual review of real iOS and Android app screens. It captures screens with Maestro, diffs them against baselines a person accepted, and flags accessibility issues.",
+      "section": [
+        "Software",
+        "Visual Testing"
+      ]
+    },
+    {
+      "key": "https://paprika3d.com",
+      "name": "paprika3d",
+      "url": "https://paprika3d.com",
+      "description": "Headless Chrome visual inspection, screenshot diffing, stepped-clock playtesting, and frame-time profiling for Three.js, React Three Fiber, and WebGL pages (CLI & MCP server).",
       "section": [
         "Software",
         "Visual Testing"

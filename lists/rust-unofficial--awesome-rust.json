@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"0bb0a737eb57dcf1c462f98c38120414a4014bd0c403e42e8956f7f185c9e368\"",
+  "etag": "W/\"74c7b05c70100792479720e6dc9cc3f62bcf035282cc8cf5050f2e92990fdf53\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -823,6 +823,15 @@
       ]
     },
     {
+      "key": "https://github.com/zeroclaw-labs/zeroclaw",
+      "name": "zeroclaw-labs/zeroclaw",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "description": "Personal AI assistant that runs as a single binary on your own machine, with your own LLM keys or local models, reachable over 30+ chat channels, and asking for approval before risky actions",
+      "section": [
+        "Applications"
+      ]
+    },
+    {
       "key": "https://github.com/Zfinix/another",
       "name": "Zfinix/another",
       "url": "https://github.com/Zfinix/another",
@@ -886,6 +895,16 @@
       "name": "Glicol",
       "url": "https://github.com/chaosprint/glicol",
       "description": "Graph-oriented live coding language, for collaborative musicking in browsers.",
+      "section": [
+        "Applications",
+        "Audio and Music"
+      ]
+    },
+    {
+      "key": "https://github.com/jzbz/azzurro",
+      "name": "jzbz/azzurro",
+      "url": "https://github.com/jzbz/azzurro",
+      "description": "Open-source desktop controller for BluOS audio players (Bluesound, NAD, and PSB), built with Slint",
       "section": [
         "Applications",
         "Audio and Music"
@@ -1826,6 +1845,16 @@
       "name": "ModernRelay/omnigraph",
       "url": "https://github.com/ModernRelay/omnigraph",
       "description": "Typed property graph database that stores graphs on object storage (S3-compatible or local disk) in the Lance format, with Git-style branches and merges, schemas enforced on every write, and graph traversal, vector search and full-text search in one query.",
+      "section": [
+        "Applications",
+        "Database"
+      ]
+    },
+    {
+      "key": "https://github.com/monoscope-tech/timefusion",
+      "name": "monoscope-tech/timefusion",
+      "url": "https://github.com/monoscope-tech/timefusion",
+      "description": "Time-series database for observability data. Stores logs, traces and metrics as Delta Lake tables on S3-compatible storage and serves them over the PostgreSQL wire protocol. Built on Apache DataFusion.",
       "section": [
         "Applications",
         "Database"
@@ -4782,6 +4811,26 @@
       ]
     },
     {
+      "key": "https://github.com/jupyterj0nes/masstin",
+      "name": "jupyterj0nes/masstin",
+      "url": "https://github.com/jupyterj0nes/masstin",
+      "description": "[masstin] - Lateral movement tracker for anything: any evidence in, one timeline of every login, an interactive graph to explore, a statistical hunt for what the network had never done before, and the intrusion as an MP4 or GIF",
+      "section": [
+        "Applications",
+        "Security tools"
+      ]
+    },
+    {
+      "key": "https://github.com/jzbz/rpgp",
+      "name": "jzbz/rpgp",
+      "url": "https://github.com/jzbz/rpgp",
+      "description": "OpenPGP certificate and key manager built with Sequoia PGP and Slint, with smartcard support",
+      "section": [
+        "Applications",
+        "Security tools"
+      ]
+    },
+    {
       "key": "https://github.com/kpcyrd/authoscope",
       "name": "kpcyrd/authoscope",
       "url": "https://github.com/kpcyrd/authoscope",
@@ -7332,6 +7381,16 @@
       ]
     },
     {
+      "key": "https://github.com/jzbz/patina",
+      "name": "jzbz/patina",
+      "url": "https://github.com/jzbz/patina",
+      "description": "Desktop media player powered by mpv and Slint, with built-in Jellyfin and YouTube clients",
+      "section": [
+        "Applications",
+        "Video"
+      ]
+    },
+    {
       "key": "https://github.com/Michael-A-Kuykendall/muxide",
       "name": "Michael-A-Kuykendall/muxide",
       "url": "https://github.com/Michael-A-Kuykendall/muxide",
@@ -7356,6 +7415,16 @@
       "name": "open-subs/opensubs",
       "url": "https://github.com/open-subs/opensubs",
       "description": "Subtitle generator that runs in the browser: on-device Whisper transcription, with a Rust engine compiled to WebAssembly for subtitle segmentation, line breaking and styling",
+      "section": [
+        "Applications",
+        "Video"
+      ]
+    },
+    {
+      "key": "https://github.com/polblancoo/tubetui",
+      "name": "polblancoo/tubetui",
+      "url": "https://github.com/polblancoo/tubetui",
+      "description": "[tubetui] - YouTube and your local videos and music in the terminal, built with ratatui and mpv",
       "section": [
         "Applications",
         "Video"
