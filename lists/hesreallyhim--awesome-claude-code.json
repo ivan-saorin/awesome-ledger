@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"6a4995babd1967714ba3a5fb223370127e0502c2f357618fff7c97399cecf58b\"",
+  "etag": "W/\"a10d9f03660c67187da5a3139c72099eef7825e66485e2b97d23d9eb30090e29\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1670,6 +1670,15 @@
       ]
     },
     {
+      "key": "https://github.com/samber/cc-skills-golang",
+      "name": "Golang specialist",
+      "url": "https://github.com/samber/cc-skills-golang",
+      "description": "by Samuel Berthe - A well-designed, mature collection of skills for Golang (style, errors, concurrency, testing, performance, CI and common libraries), each accompanied by an eval suite with published results and token costs.",
+      "section": [
+        "Skills"
+      ]
+    },
+    {
       "key": "https://github.com/aklofas/kicad-happy",
       "name": "kicad-happy",
       "url": "https://github.com/aklofas/kicad-happy",
@@ -1755,6 +1764,15 @@
       "name": "claude-context-optimizer",
       "url": "https://github.com/egorfedorov/claude-context-optimizer",
       "description": "by Egor Fedorov - Claude Code plugin that tracks token usage, identifies wasted context, and saves money on unnecessary API costs, by tracking which information is actually being reused later. Visuals include heatmaps, ROI reports, budget alerts, efficiency scores, git-aware suggestions - all local, zero config. The design is still somewhat exploratory, but it shows promise.",
+      "section": [
+        "Memory & Context Persistence"
+      ]
+    },
+    {
+      "key": "https://github.com/BayramAnnakov/claude-reflect",
+      "name": "claude-reflect",
+      "url": "https://github.com/BayramAnnakov/claude-reflect",
+      "description": "by Bayram Annakov - A self-learning system that leverages hooks (including Claude Code mods) to automatically capture corrections, positive feedback, and preferences, and then syncs them to CLAUDE.md and AGENTS.md files. It also analyzes past sessions to generate new commands.",
       "section": [
         "Memory & Context Persistence"
       ]

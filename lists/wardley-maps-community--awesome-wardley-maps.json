@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"c248fe4ec355aa32392a8b65ba4dc33af7e3c824ed64ac7c3c5cc77fb8624059\"",
+  "etag": "W/\"78e69c2c3769f4e17b6c8f125aab1b159ff76f750b54e4f69c84093bd3f6197d\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1191,6 +1191,16 @@
       "name": "wmap",
       "url": "https://map.tranquil.systems/cli",
       "description": "A command line tool to render wmap formatted maps to PNG or SVG.",
+      "section": [
+        "Apps",
+        "Mapping"
+      ]
+    },
+    {
+      "key": "https://wardley-maps.modeler.miragon.io",
+      "name": "Miragon Wardley Maps Modeler",
+      "url": "https://wardley-maps.modeler.miragon.io",
+      "description": "Open-source (MIT) modeler that draws maps on a canvas and keeps them as plain-text .wmap / .owm files in the OnlineWardleyMaps format, so a map lives in a repository and diffs in pull requests. Runs in the browser without an account and offline, and in VS Code. Online documentation here, source on GitHub.",
       "section": [
         "Apps",
         "Mapping"

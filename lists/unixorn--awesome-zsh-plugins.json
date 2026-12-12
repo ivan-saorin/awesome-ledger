@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"136d80b158343b856649865c15b590dfb205eff7c126d84b45190b9cd4f23c26\"",
+  "etag": "W/\"5fa87f7ef76f80d7960c0a713e84024853a887e21636a2132dc5be7b4680d896\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -2204,6 +2204,15 @@
       ]
     },
     {
+      "key": "https://github.com/remithomas/claude-redflag",
+      "name": "claude-redflag",
+      "url": "https://github.com/remithomas/claude-redflag",
+      "description": "Underlines in red what needs your attention in Claude Code — auto mode included.",
+      "section": [
+        "Plugins"
+      ]
+    },
+    {
       "key": "https://github.com/LordMauldascha/claude-sandbox",
       "name": "claude-sandbox",
       "url": "https://github.com/LordMauldascha/claude-sandbox",
@@ -4107,6 +4116,15 @@
       "name": "ghost-zeus",
       "url": "https://github.com/fontno/ghost_zeus",
       "description": "Lets you use zeus with normal rails commands.",
+      "section": [
+        "Plugins"
+      ]
+    },
+    {
+      "key": "https://github.com/william-ricchiuti/Ghostty-Window-Tint",
+      "name": "ghostty-window-tint",
+      "url": "https://github.com/william-ricchiuti/Ghostty-Window-Tint",
+      "description": "Tints the Ghostty background, titlebar and cursor with a color for each project (the git root of the current directory). Includes an optional pane border shader.",
       "section": [
         "Plugins"
       ]
@@ -8234,15 +8252,6 @@
       ]
     },
     {
-      "key": "https://github.com/aranel616/rtm-reminder-zsh",
-      "name": "rtm-reminder",
-      "url": "https://github.com/aranel616/rtm-reminder-zsh",
-      "description": "Displays urgent Remember The Milk tasks after each command execution. Clean, non-intrusive, and terminal-only.",
-      "section": [
-        "Plugins"
-      ]
-    },
-    {
       "key": "https://github.com/Aireck2/zsh-run-scripts",
       "name": "run-scripts",
       "url": "https://github.com/Aireck2/zsh-run-scripts",
@@ -11280,6 +11289,15 @@
       "name": "zsh-z (ptavares)",
       "url": "https://github.com/ptavares/zsh-z",
       "description": "Installs and loads z.",
+      "section": [
+        "Plugins"
+      ]
+    },
+    {
+      "key": "https://github.com/MikeClintonAI/zsh-zeroshot",
+      "name": "zsh-zeroshot",
+      "url": "https://github.com/MikeClintonAI/zsh-zeroshot",
+      "description": "Rewrite quoted strings and command buffers inline in ZSH using ZeroShot writing lenses and optional local Ollama.",
       "section": [
         "Plugins"
       ]
@@ -14574,15 +14592,6 @@
       "name": "bref",
       "url": "https://github.com/mpostaire/bref-zsh-prompt",
       "description": "A simple prompt. It includes decorators to display git status asynchronously, a notification if the ssh session is remote, the battery level and the number of background jobs.",
-      "section": [
-        "Themes"
-      ]
-    },
-    {
-      "key": "https://github.com/Tailung42/bright_catppuccin_zsh_theme",
-      "name": "bright-catpuccin",
-      "url": "https://github.com/Tailung42/bright_catppuccin_zsh_theme",
-      "description": "A vibrant, modern ZSH prompt built on the beautiful Catppuccin Mocha palette with bright color vibes. Includes decorators for git status, python venv, conda env, smart path truncation, command execution time for long-running commands, optional username@hostname, smart path truncation, background jobs and command exit status.",
       "section": [
         "Themes"
       ]
@@ -18435,6 +18444,15 @@
       "name": "metalmajor",
       "url": "https://github.com/deblauwetom/metalmajor-zsh-theme",
       "description": "Includes git status decorations, shows exit code of last command if nonzero.",
+      "section": [
+        "Themes"
+      ]
+    },
+    {
+      "key": "https://github.com/piyushsarkar/zsh-meteor-theme",
+      "name": "meteor",
+      "url": "https://github.com/piyushsarkar/zsh-meteor-theme",
+      "description": "A sleek and minimal theme with decorators for current directory and git information.",
       "section": [
         "Themes"
       ]
@@ -23286,6 +23304,16 @@
       "name": "suvadu",
       "url": "https://github.com/AppachiTech/suvadu",
       "description": "Shell history in local SQLite with directory, exit code and AI agent commands, with a ZSH widget for Ctrl+R and Up-arrow recall.",
+      "section": [
+        "Other Resources",
+        "ZSH Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/samvallad33/vestige",
+      "name": "vestige",
+      "url": "https://github.com/samvallad33/vestige",
+      "description": "Deterministic Rust safety kernel and causal proof OS for terminal coding agents; enforces 102+ pre-execution shell rules locally under 10ms, blocks broken-fix regressions with Chesterton's Fence, and seals every gate stop and commit receipt into a BLAKE3 hash-chained audit ledger.",
       "section": [
         "Other Resources",
         "ZSH Tools"

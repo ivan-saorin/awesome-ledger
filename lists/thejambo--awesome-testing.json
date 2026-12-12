@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"a5fda7d23f2be04ee755efae0f64be3aed8015f7890bb722f628ebbae05fdbc0\"",
+  "etag": "W/\"a2cd8dab9e2dc28a97407f0b90a50c44de7c97f24005cfd0edf28eb9085d9386\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -198,6 +198,16 @@
       "name": "BestJSON JSON Diff",
       "url": "https://bestjson.com/json-diff",
       "description": "Free browser tool for comparing saved JSON API responses by structure, with explicit array-order and record-ID matching rules.",
+      "section": [
+        "Software",
+        "API Testing"
+      ]
+    },
+    {
+      "key": "https://500toolbox.com/tools/developer/json-formatter",
+      "name": "500Toolbox JSON Formatter",
+      "url": "https://www.500toolbox.com/tools/developer/json-formatter",
+      "description": "Free browser tool for formatting and validating JSON API payloads, with a tree view, exact error locations, auto repair and payload comparison. Processing is client-side.",
       "section": [
         "Software",
         "API Testing"
@@ -568,6 +578,16 @@
       "name": "Agentiqa",
       "url": "https://agentiqa.com/",
       "description": "AI agent testing: connect an agent you built from the CLI, give it a task, and check what changed in the files and folders you name; checks you write can look for a false \"done\", wrong data, duplicate writes and partial writes. Free Community Edition with 20 runs a month.",
+      "section": [
+        "Software",
+        "AI & LLM Testing"
+      ]
+    },
+    {
+      "key": "https://github.com/0xZeus1111/pi-coding-harness",
+      "name": "pi-coding-harness",
+      "url": "https://github.com/0xZeus1111/pi-coding-harness",
+      "description": "Constraints and verification layer that turns a coding agent's \"done\" into a machine verdict: exit-code gates as the only completion criterion, a human-confirmation gate that blocks source edits until a human replies, enforced red-green TDD, and read-only review subagents. Built for the pi harness, portable by design; zero dependencies, MIT.",
       "section": [
         "Software",
         "AI & LLM Testing"

@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"74b9032a2b1834e04249800e951bd99b28320c64f6a6ce26aa5a8d5484ce07f9\"",
+  "etag": "W/\"fd628092140dc6e16e4a06633f3b75c59b4c13bec4416f0f0dbb4e0bf2537dd7\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -218,6 +218,16 @@
       "name": "SubEthaEdit",
       "url": "https://subethaedit.net/",
       "description": "Powerful editor for writing, coding, and collaboration anytime, anywhere!",
+      "section": [
+        "Reading and Writing Tools",
+        "Text Editors"
+      ]
+    },
+    {
+      "key": "https://github.com/nks-hub/textida",
+      "name": "Textida",
+      "url": "https://github.com/nks-hub/textida",
+      "description": "Text editor for large files with hex, Markdown and structured data views.",
       "section": [
         "Reading and Writing Tools",
         "Text Editors"
@@ -2884,6 +2894,16 @@
       ]
     },
     {
+      "key": "https://github.com/nks-hub/webdev-console",
+      "name": "NKS WebDev Console",
+      "url": "https://github.com/nks-hub/webdev-console",
+      "description": "Local web development environment with Apache, per-site PHP versions, databases and local HTTPS.",
+      "section": [
+        "Developer Tools",
+        "Developer Utilities"
+      ]
+    },
+    {
       "key": "https://paintcodeapp.com",
       "name": "PaintCode",
       "url": "https://www.paintcodeapp.com/",
@@ -4952,6 +4972,24 @@
       ]
     },
     {
+      "key": "https://code.pzza.works",
+      "name": "PzzaCode",
+      "url": "https://code.pzza.works",
+      "description": "Open-source grid terminal manager that runs shells and coding agent CLIs in tmux-backed tiles, with git worktree tasks, diff review and remote devices over SSH.",
+      "section": [
+        "Terminal Apps"
+      ]
+    },
+    {
+      "key": "https://github.com/halinskiy/qeepl",
+      "name": "Qeepl",
+      "url": "https://github.com/halinskiy/qeepl",
+      "description": "Infinite canvas for terminals and coding agents (Claude Code, Codex), with notes as their task boards and terminals that survive restarts.",
+      "section": [
+        "Terminal Apps"
+      ]
+    },
+    {
       "key": "https://github.com/aralozaltin/sshfire",
       "name": "SSHFire",
       "url": "https://github.com/aralozaltin/sshfire",
@@ -4974,6 +5012,15 @@
       "name": "Tabby (formerly Terminus)",
       "url": "https://github.com/Eugeny/tabby",
       "description": "Free terminal tool, built with TypeScript, heavily inspired by Hyper.",
+      "section": [
+        "Terminal Apps"
+      ]
+    },
+    {
+      "key": "https://takocore.com",
+      "name": "Tako",
+      "url": "https://takocore.com",
+      "description": "Native macOS terminal with a session sidebar, tiled and floating panes, and search across every tab's history; its Rust engine also runs in an iOS SSH app.",
       "section": [
         "Terminal Apps"
       ]
@@ -7790,6 +7837,15 @@
       "name": "Quarters",
       "url": "https://quarters.amithgc.com",
       "description": "Open-source workspace for running terminal coding agents such as Claude Code, Codex, Gemini CLI and Aider across many projects at once, with one-click project switching, dev-server launching and remote access from your phone.",
+      "section": [
+        "AI Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/EveningStudy/verre",
+      "name": "Verre",
+      "url": "https://github.com/EveningStudy/verre",
+      "description": "Lightweight (~14 MB) open-source Rust and Tauri workspace for running Claude Code, Codex, and 20+ coding agent CLIs in one window with zero prompt injection, raw JSON logs, and Tailscale remote approvals.",
       "section": [
         "AI Tools"
       ]
@@ -11964,6 +12020,16 @@
       ]
     },
     {
+      "key": "https://paste-it.app",
+      "name": "Paste It!",
+      "url": "https://paste-it.app",
+      "description": "Local-first native clipboard manager with visual cards, Apple Vision screenshot OCR search, custom folders, Paste Stack, and an optional read-only local MCP server.",
+      "section": [
+        "Utilities",
+        "Clipboard Tools"
+      ]
+    },
+    {
       "key": "https://pasteapp.me",
       "name": "Paste",
       "url": "https://pasteapp.me",
@@ -14458,6 +14524,16 @@
       "name": "Deskmark",
       "url": "https://apps.apple.com/app/Deskmark/6755948110?platform=mac",
       "description": "Add watermarks to the desktop, ideal for recording videos.",
+      "section": [
+        "Utilities",
+        "General Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/smresponsibilities/diypets",
+      "name": "DIYPets",
+      "url": "https://github.com/smresponsibilities/diypets",
+      "description": "Cross-platform Rust desktop mascot engine with multi-pet herds, a sprite studio, and a built-in MCP server that lets coding agents trigger reactions, speech bubbles, and toys.",
       "section": [
         "Utilities",
         "General Tools"

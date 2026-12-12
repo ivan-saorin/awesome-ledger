@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"74c7b05c70100792479720e6dc9cc3f62bcf035282cc8cf5050f2e92990fdf53\"",
+  "etag": "W/\"63a849775fe13622e796dc304178ff97405bfa9584b37cc79cbce9c473942203\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -583,7 +583,7 @@
       "key": "https://github.com/sopaco/saga-reader",
       "name": "Saga Reader",
       "url": "https://github.com/sopaco/saga-reader",
-      "description": "A Blazing-Fast and Extremely-Lightweight Internet Reader driven by AI.Supports fetching of search engine information and RSS.",
+      "description": "A Blazing-Fast and Extremely-Lightweight Internet Reader driven by AI. Supports fetching of search engine information and RSS.",
       "section": [
         "Applications"
       ]
@@ -629,15 +629,6 @@
       "name": "SWC",
       "url": "https://github.com/swc-project/swc",
       "description": "super-fast TypeScript / JavaScript compiler",
-      "section": [
-        "Applications"
-      ]
-    },
-    {
-      "key": "https://github.com/TabbyML/tabby",
-      "name": "TabbyML/tabby",
-      "url": "https://github.com/TabbyML/tabby",
-      "description": "Self-hosted AI coding assistant, an open-source alternative to GitHub Copilot with GPU support and OpenAPI interface",
       "section": [
         "Applications"
       ]
@@ -1005,6 +996,16 @@
       "name": "rusty-amp",
       "url": "https://github.com/danylokravchenko/rusty-amp",
       "description": "A complete guitar amp and pedalboard rig with external plugins support that runs right in your terminal.",
+      "section": [
+        "Applications",
+        "Audio and Music"
+      ]
+    },
+    {
+      "key": "https://github.com/rzru/nightingale",
+      "name": "rzru/nightingale",
+      "url": "https://github.com/rzru/nightingale",
+      "description": "Karaoke player that turns songs from your music library into karaoke with neural network stem separation, timed lyrics and pitch scoring, as a desktop app or self-hosted server",
       "section": [
         "Applications",
         "Audio and Music"
@@ -3851,6 +3852,16 @@
       ]
     },
     {
+      "key": "https://github.com/alex09x/kyb",
+      "name": "alex09x/kyb",
+      "url": "https://github.com/alex09x/kyb",
+      "description": "[knowyourbusiness] - Shared memory for a fleet of AI coding agents: a Git-backed knowledge base with tasks, incidents and hybrid search over a CLI, an HTTP API and MCP",
+      "section": [
+        "Applications",
+        "Productivity"
+      ]
+    },
+    {
       "key": "https://github.com/AlexsJones/llmfit",
       "name": "AlexsJones/llmfit",
       "url": "https://github.com/AlexsJones/llmfit",
@@ -4641,16 +4652,6 @@
       ]
     },
     {
-      "key": "https://github.com/bountyyfi/lonkero",
-      "name": "bountyyfi/lonkero",
-      "url": "https://github.com/bountyyfi/lonkero",
-      "description": "Enterprise-grade web vulnerability scanner with 60+ attack modules for penetration testing and security assessments",
-      "section": [
-        "Applications",
-        "Security tools"
-      ]
-    },
-    {
       "key": "https://crates.io/crates/cargo-audit",
       "name": "cargo-audit",
       "url": "https://crates.io/crates/cargo-audit",
@@ -5215,16 +5216,6 @@
       "name": "bandwhich",
       "url": "https://github.com/imsnif/bandwhich",
       "description": "Terminal bandwidth utilization tool",
-      "section": [
-        "Applications",
-        "System tools"
-      ]
-    },
-    {
-      "key": "https://github.com/bolivian-peru/os-moda",
-      "name": "bolivian-peru/os-moda",
-      "url": "https://github.com/bolivian-peru/os-moda",
-      "description": "NixOS distribution where an AI agent has root through 91 typed MCP tools. 9 Rust daemons (system bridge, atomic SafeSwitch deploys with auto-rollback, hash-chained audit ledger, AES-256-GCM crypto wallets, Noise_XX + ML-KEM-768 P2P mesh, local STT/TTS, MCP server lifecycle, system learning, domain-allowlisted egress proxy) communicate over Unix sockets.",
       "section": [
         "Applications",
         "System tools"
@@ -7621,6 +7612,16 @@
       ]
     },
     {
+      "key": "https://github.com/JackUait/blok",
+      "name": "JackUait/blok",
+      "url": "https://github.com/JackUait/blok",
+      "description": "[blok-server] - Self-hosted document server for Blok, a Notion-style block editor: storage, uploads and live collaboration",
+      "section": [
+        "Applications",
+        "Web"
+      ]
+    },
+    {
       "key": "https://github.com/janreges/siteone-crawler",
       "name": "janreges/siteone-crawler",
       "url": "https://github.com/janreges/siteone-crawler",
@@ -8575,6 +8576,15 @@
       ]
     },
     {
+      "key": "https://github.com/y5ez3g/facadecode",
+      "name": "y5ez3g/facadecode",
+      "url": "https://github.com/y5ez3g/facadecode",
+      "description": "Agent collaboration framework that runs CLI coding agents such as Claude Code and Codex in their own PTYs, lets agents start, message and read each other over MCP, and links machines over SSH; includes a VS Code agent panel",
+      "section": [
+        "Development tools"
+      ]
+    },
+    {
       "key": "https://github.com/youdie006/sessionwiki",
       "name": "youdie006/sessionwiki",
       "url": "https://github.com/youdie006/sessionwiki",
@@ -8590,6 +8600,16 @@
       "description": "[lean-ctx] - Context runtime for AI coding agents: MCP server and shell hook that compresses tool and terminal output to reduce LLM token use; Tree-sitter parsing, session caching.",
       "section": [
         "Development tools"
+      ]
+    },
+    {
+      "key": "https://github.com/alex09x/mitts",
+      "name": "alex09x/mitts",
+      "url": "https://github.com/alex09x/mitts",
+      "description": "[mitts] - Rust build system with a machine-wide, content-addressed cache of compiled dependencies shared across projects, worktrees and branches; reads Cargo.toml and Cargo.lock",
+      "section": [
+        "Development tools",
+        "Build system"
       ]
     },
     {
