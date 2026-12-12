@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>The Awesome Ledger — android-security-awesome</title>
+<link>https://ivan-saorin.github.io/awesome-ledger/list/ashishb-android-security-awesome/</link>
+<description>New entries across the GitHub awesome ecosystem, diffed nightly.</description>
+<lastBuildDate>Thu, 10 Dec 2026 06:00:00 +0000</lastBuildDate>
+<item>
+<title>Deoptfuscator — via android-security-awesome</title>
+<link>https://github.com/Gyoonus/deoptfuscator</link>
+<guid isPermaLink="false">https://github.com/Gyoonus/deoptfuscator#2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<description>Removes counter-based opaque predicates from Android apps, proving each removal safe; a Redex pass, a CLI and an MCP server for agents.</description>
+</item>
+<item>
+<title>Privara Unmask — via android-security-awesome</title>
+<link>https://tajapps.com/unmask/</link>
+<guid isPermaLink="false">https://tajapps.com/unmask/#2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+<description>Online Android malware sandbox that detonates APKs on a sandboxed Android 17 phone and recovers the C2 server, with STIX/CSV/PDF reports, an API and an MCP connector. Not free (pay per result, free trial).</description>
+</item>
+<item>
+<title>Null Messenger — via android-security-awesome</title>
+<link>https://gitlab.com/YKupriyanov/NullMessenger</link>
+<guid isPermaLink="false">https://gitlab.com/YKupriyanov/NullMessenger#2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+<description>Open-source serverless, zero-storage RAM-only (4 KB mlock) ephemeral P2P messenger for Android over the BitTorrent Mainline DHT (BEP-44) with a built-in C++ OpenGL RAM keyboard, 20s message ash burn, 60s room coordinate teleportation, and 0.1ms accelerometer snatch-wipe.</description>
+</item>
+<item>
+<title>BakaBlocker — via android-security-awesome</title>
+<link>https://gitlab.com/YKupriyanov/BakaBlocker</link>
+<guid isPermaLink="false">https://gitlab.com/YKupriyanov/BakaBlocker#2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+<description>Open-source autonomous on-device Android debloater and 24/7 OEM spyware/telemetry shield (Background Jail) using a local Wireless ADB bridge without PC or Root.</description>
+</item>
+<item>
+<title>rasp — via android-security-awesome</title>
+<link>https://github.com/Ostorlab/rasp</link>
+<guid isPermaLink="false">https://github.com/Ostorlab/rasp#2026-11-25</guid>
+<pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
+<description>Open-source RASP runtime that protects a built APK or AAB without source changes: root, debugger, Frida and hook, emulator and app-cloning checks</description>
+</item>
+<item>
+<title>REA — via android-security-awesome</title>
+<link>https://github.com/morluto/rea</link>
+<guid isPermaLink="false">https://github.com/morluto/rea#2026-11-19</guid>
+<pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
+<description>Local CLI and MCP server for inspecting APK manifests, decompiled methods, and references with headless JADX.</description>
+</item>
+<item>
+<title>Detect-Any — via android-security-awesome</title>
+<link>https://github.com/lotty520/Detect-Any</link>
+<guid isPermaLink="false">https://github.com/lotty520/Detect-Any#2026-11-19</guid>
+<pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
+<description>open-source Android environment integrity detection: root/Zygisk/hook/Frida/emulator/cloud-phone detection with 142 evidence-graded checks, hardware attestation, and a hot-updatable signature DB.</description>
+</item>
+<item>
+<title>TeleGapper — via android-security-awesome</title>
+<link>https://github.com/Mobile-IoT-Security-Lab/TeleGapper</link>
+<guid isPermaLink="false">https://github.com/Mobile-IoT-Security-Lab/TeleGapper#2026-11-18</guid>
+<pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
+<description>An open-source black-box dynamic analysis framework for analyzing Telegram Mini Apps on Android, capturing network traffic, and checking data-flow disclosures against privacy policies.</description>
+</item>
+<item>
+<title>LLMObfuscDetection — via android-security-awesome</title>
+<link>https://github.com/Mobile-IoT-Security-Lab/LLMObfuscDetection</link>
+<guid isPermaLink="false">https://github.com/Mobile-IoT-Security-Lab/LLMObfuscDetection#2026-11-18</guid>
+<pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
+<description>An open-source framework for detecting and classifying Android code obfuscation techniques using Large Language Models.</description>
+</item>
+<item>
+<title>MobShield — via android-security-awesome</title>
+<link>https://github.com/Inforaam/MobShield-Android</link>
+<guid isPermaLink="false">https://github.com/Inforaam/MobShield-Android#2026-11-07</guid>
+<pubDate>Sat, 7 Nov 2026 06:00:00 +0000</pubDate>
+<description>Modular, open-source RASP library for Android with weighted, tunable threat scoring for root, hooking frameworks (Frida, Xposed), debuggers, emulators and app tampering. Detect-only by default; no telemetry.</description>
+</item>
+<item>
+<title>FlutterGuard — via android-security-awesome</title>
+<link>https://github.com/anasfik/FlutterGuard</link>
+<guid isPermaLink="false">https://github.com/anasfik/FlutterGuard#2026-11-07</guid>
+<pubDate>Sat, 7 Nov 2026 06:00:00 +0000</pubDate>
+<description>Offline on-device scanner for released Flutter APKs: manifest policy, libraries, endpoints, exposed strings and dependency clues, with local reports.</description>
+</item>
+<item>
+<title>WPAForge — via android-security-awesome</title>
+<link>https://github.com/wlmosv-png/wpaforge</link>
+<guid isPermaLink="false">https://github.com/wlmosv-png/wpaforge#2026-11-01</guid>
+<pubDate>Sun, 1 Nov 2026 06:00:00 +0000</pubDate>
+<description>Wi-Fi audit tool for rooted Android that builds candidates from the target SSID and hints and verifies each one against a real association; includes WPS PIN and split-halving attacks, LAN recon and offline .cap/.hc22000 checks.</description>
+</item>
+<item>
+<title>Lab-RATS-v1.6 — via android-security-awesome</title>
+<link>https://github.com/K4N3CO/Lab-RATS-v1.6</link>
+<guid isPermaLink="false">https://github.com/K4N3CO/Lab-RATS-v1.6#2026-11-01</guid>
+<pubDate>Sun, 1 Nov 2026 06:00:00 +0000</pubDate>
+<description>A lightweight Java-based Android Remote Administration Tool featuring a modern web interface for remote device interaction and administrative testing.</description>
+</item>
+<item>
+<title>SecureCheck — via android-security-awesome</title>
+<link>https://github.com/muhammedalikcb/securecheck</link>
+<guid isPermaLink="false">https://github.com/muhammedalikcb/securecheck#2026-10-14</guid>
+<pubDate>Wed, 14 Oct 2026 06:00:00 +0000</pubDate>
+<description>Open-source app that runs root, Frida, Xposed, tampering, Play Integrity, SSL pinning and other runtime checks, handy for testing bypass techniques against a known target</description>
+</item>
+<item>
+<title>Damn Vulnerable Mobile App (DVMA) — via android-security-awesome</title>
+<link>https://github.com/cpeoples/dvma</link>
+<guid isPermaLink="false">https://github.com/cpeoples/dvma#2026-09-25</guid>
+<pubDate>Fri, 25 Sep 2026 06:00:00 +0000</pubDate>
+</item>
+</channel>
+</rss>
