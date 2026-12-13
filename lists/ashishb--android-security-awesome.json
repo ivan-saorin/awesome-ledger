@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"d35e9cb5d3c9ed1eda64c2ad59080010ea7dbd51879c7997812ef7447ccf3843\"",
+  "etag": "W/\"5e9800413b4042f256668ee0c393806bfa814bb17fbd2d43e9780ae555257d54\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -668,6 +668,16 @@
       "name": "REA",
       "url": "https://github.com/morluto/rea",
       "description": "Local CLI and MCP server for inspecting APK manifests, decompiled methods, and references with headless JADX.",
+      "section": [
+        "Tools",
+        "Static Analysis Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/moAbdulqader/dexsect",
+      "name": "DexSect",
+      "url": "https://github.com/moAbdulqader/dexsect",
+      "description": "Open-source, cross-platform Android APK/XAPK unpacking, catalog-driven static reverse-engineering, and binary inspection toolkit with zero mandatory Python dependencies.",
       "section": [
         "Tools",
         "Static Analysis Tools"

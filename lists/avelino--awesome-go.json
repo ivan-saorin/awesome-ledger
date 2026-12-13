@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"cf60d5d950a11289b4424458c99065e46d02efc44ff6d3d1aac0414e22bfd24f\"",
+  "etag": "W/\"543149ff695adb285cce7eb186fbb4aacef586af8cc82d9cc11bbcde3cee4a7e\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1322,15 +1322,6 @@
       "name": "gilbert",
       "url": "https://go-gilbert.github.io",
       "description": "Build system and task runner for Go projects.",
-      "section": [
-        "Build Automation"
-      ]
-    },
-    {
-      "key": "https://github.com/kcmvp/gob",
-      "name": "gob",
-      "url": "https://github.com/kcmvp/gob",
-      "description": "Gradle/Maven like build tool for Go projects.",
       "section": [
         "Build Automation"
       ]
@@ -15469,6 +15460,15 @@
       ]
     },
     {
+      "key": "https://github.com/null-enjoyer/maws",
+      "name": "maws",
+      "url": "https://github.com/null-enjoyer/maws",
+      "description": "High-performance, low-memory WebSockets in pure Go, with native epoll support, net/http integration and permessage-deflate.",
+      "section": [
+        "Networking"
+      ]
+    },
+    {
       "key": "https://github.com/hashicorp/mdns",
       "name": "mdns",
       "url": "https://github.com/hashicorp/mdns",
@@ -18280,6 +18280,15 @@
       "name": "RoadRunner",
       "url": "https://github.com/spiral/roadrunner",
       "description": "High-performance PHP application server, load-balancer and process manager.",
+      "section": [
+        "Server Applications"
+      ]
+    },
+    {
+      "key": "https://github.com/afreidah/s3-orchestrator",
+      "name": "s3-orchestrator",
+      "url": "https://github.com/afreidah/s3-orchestrator",
+      "description": "Storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.",
       "section": [
         "Server Applications"
       ]
@@ -25024,6 +25033,15 @@
       ]
     },
     {
+      "key": "https://github.com/Azure/go-workflow",
+      "name": "go-workflow",
+      "url": "https://github.com/Azure/go-workflow",
+      "description": "Library to organize steps with dependencies into a DAG and run them concurrently, with per-step retry, timeout and callbacks.",
+      "section": [
+        "Workflow Frameworks"
+      ]
+    },
+    {
       "key": "https://github.com/RealZimboGuy/gopherflow",
       "name": "GopherFlow",
       "url": "https://github.com/RealZimboGuy/gopherflow",
@@ -26145,16 +26163,6 @@
       "name": "Dockerfile-Generator",
       "url": "https://github.com/ozankasikci/dockerfile-generator",
       "description": "A go library and an executable that produces valid Dockerfiles using various input channels.",
-      "section": [
-        "Software Packages",
-        "DevOps Tools"
-      ]
-    },
-    {
-      "key": "https://github.com/benzjeremy/docklite",
-      "name": "docklite",
-      "url": "https://github.com/benzjeremy/docklite",
-      "description": "Lightweight Portainer alternative for Docker container management with real-time SSE metrics.",
       "section": [
         "Software Packages",
         "DevOps Tools"
@@ -27861,16 +27869,6 @@
       ]
     },
     {
-      "key": "https://github.com/benzjeremy/spotify-screensaver",
-      "name": "spotify-screensaver",
-      "url": "https://github.com/benzjeremy/spotify-screensaver",
-      "description": "Desktop screensaver for Spotify with digital OLED clock, canvas audio visualizer, and MPRIS controls.",
-      "section": [
-        "Software Packages",
-        "Other Software"
-      ]
-    },
-    {
       "key": "https://github.com/pressly/sup",
       "name": "Stack Up",
       "url": "https://github.com/pressly/sup",
@@ -27945,16 +27943,6 @@
       "name": "tsuru",
       "url": "https://tsuru.io/",
       "description": "Extensible and open source Platform as a Service software.",
-      "section": [
-        "Software Packages",
-        "Other Software"
-      ]
-    },
-    {
-      "key": "https://github.com/benzjeremy/untis-go",
-      "name": "untis-go",
-      "url": "https://github.com/benzjeremy/untis-go",
-      "description": "Fast, native WebUntis desktop client for students and teachers. Sidebar navigation, timetables, homework, absences & messages. AES-256-GCM encrypted credentials, SQLite cache-first, random port security.",
       "section": [
         "Software Packages",
         "Other Software"

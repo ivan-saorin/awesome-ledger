@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"a9d4aac0f77ac7157ec6d1cea8cb8b554cfeb23fa7ddeeac0ba0bf924ef930e3\"",
+  "etag": "W/\"d98cacdd35eb137228ec7275c174978cd963eb33b9a5e4ac214db248aff8713d\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -359,6 +359,15 @@
       "name": "Evebox",
       "url": "https://github.com/jasonish/evebox",
       "description": "Web Based Event Viewer (GUI) for Suricata EVE Events in Elastic Search.",
+      "section": [
+        "Analysis Tools"
+      ]
+    },
+    {
+      "key": "https://github.com/MRFrazer25/Auto-Defender",
+      "name": "AutoDefender",
+      "url": "https://github.com/MRFrazer25/Auto-Defender",
+      "description": "Monitors Suricata EVE logs, explains alerts with a local Ollama model and proposes drop rules for attacking IPs for a person to approve.",
       "section": [
         "Analysis Tools"
       ]

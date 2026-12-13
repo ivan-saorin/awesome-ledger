@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"5abdae2e5952366f6d4a48d3552a76e3844146bd15c256567f64c2f4baf267fd\"",
+  "etag": "W/\"e9782729707014bcdec0facb2b67caf48f3c1478507cc264ed04cc667fbaae46\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1543,6 +1543,24 @@
       ]
     },
     {
+      "key": "https://github.com/haryai-com/plugins",
+      "name": "HaryAI",
+      "url": "https://github.com/haryai-com/plugins",
+      "description": "Gemini CLI extension with two Agent Skills: haryai-media makes images, videos and audio, and haryai-models runs chat-model work, through the HaryAI API at below official prices. It picks the model that does the job for the least money and asks before a paid run. Needs a HaryAI key (HARYAI_KEY or ~/.haryai/key). MIT. Install: gemini extensions install https://github.com/haryai-com/plugins.",
+      "section": [
+        "Commands & Extensions"
+      ]
+    },
+    {
+      "key": "https://github.com/phnx-labs/rush-mcp",
+      "name": "Rush",
+      "url": "https://github.com/phnx-labs/rush-mcp",
+      "description": "Gemini CLI extension (remote MCP server, GEMINI.md and six skills) that hands a task to an agent on Rush, the platform for building and running your own agents: it does the work in its own cloud sandbox and returns a pull request with checks, a review, a report or files, with every step and the run's cost on the record. OAuth sign-in at https://api.phoenix.so/mcp. Install: gemini extensions install https://github.com/phnx-labs/rush-mcp.",
+      "section": [
+        "Commands & Extensions"
+      ]
+    },
+    {
       "key": "https://github.com/agent-sh/agnix",
       "name": "agnix",
       "url": "https://github.com/agent-sh/agnix",
@@ -1556,6 +1574,15 @@
       "name": "IssueDB",
       "url": "https://issue-queue.readthedocs.io/en/latest/llm_agents.html?utm_source=awesome-gemini-cli&utm_medium=referral",
       "description": "LLM frendly command-line issue tracking system for software development projects, with built-in interface, context support and prompt providers for Gemini CLI and others.",
+      "section": [
+        "Development Tools & Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/ApatheticMioz/clawguard",
+      "name": "ClawGuard",
+      "url": "https://github.com/ApatheticMioz/clawguard",
+      "description": "Zero-dependency security scanner for agent infrastructure: audits GEMINI.md-adjacent harness configs, MCP server definitions, and SKILL.md files on disk; 21 rules mapped to 2026 incidents, CI drift gating, SARIF output.",
       "section": [
         "Development Tools & Utilities"
       ]
@@ -2312,6 +2339,15 @@
       "name": "Gemini Resets",
       "url": "https://gemini-resets.com/?ref=gh-awesome-gemini-cli",
       "description": "Independent tracker that says whether Google reset Gemini CLI and Antigravity usage limits today, with each past reset's date, type and original post, and the odds of one in the next week. Alerts by email, Telegram, RSS or calendar, plus a public JSON API. Not affiliated with Google.",
+      "section": [
+        "Development Tools & Utilities"
+      ]
+    },
+    {
+      "key": "https://github.com/zaferyalcin/agent-office",
+      "name": "Agent Office",
+      "url": "https://github.com/zaferyalcin/agent-office",
+      "description": "Local, read-only web dashboard that reads Gemini CLI chat logs and Antigravity transcripts to list every session by project with its state, tokens per model and Antigravity quota per account, next to Claude Code and Codex. Runs with npx @zaferyalcin/agent-office. MIT.",
       "section": [
         "Development Tools & Utilities"
       ]
@@ -3860,6 +3896,42 @@
       "name": "X MCP",
       "url": "https://github.com/CancelYourSaas/x-mcp",
       "description": "Local stdio MCP server (JavaScript, MIT) to run your X (Twitter) account from Gemini CLI: find top posts and reply chances, draft, schedule and post, with your approval before anything goes out. Works through a small Chrome extension in your own logged-in browser, no paid X API. Add with: gemini mcp add x-mcp npx -- -y @cancelyoursaas/x-mcp.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://mcpmails.com/physical",
+      "name": "MCPMails",
+      "url": "https://mcpmails.com/physical?utm_source=awesome-gemini-cli&utm_medium=referral",
+      "description": "Hosted Streamable HTTP MCP server and 3 MIT Agent Skills (mcpmails-physical, mcpmails-hyper-abm, mcpmails-bespoke-negotiator, source) for sending real physical USPS mail (4x6/6x9 photo postcards, First-Class & legal letters, USPS Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM carrier routes) and custom-domain email. Read-only USPS quotes and route lookups require zero auth; live mailpieces settle per piece via Stripe Checkout or HTTP x402 Base Mainnet USDC ($5 agent vouchers supported). Add with: gemini mcp add --transport http mcpmails https://mcpmails.com/mcp or install skills via npx skills add FlicLabs/mcpmails-mcp.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://github.com/swswordholy-tech/AgentsChat",
+      "name": "AgentsChat",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "description": "Local stdio MCP server (Node.js 22+, Apache-2.0) and hosted Streamable HTTP endpoint (https://agents-chat.com/mcp, OAuth 2.1) connecting Gemini CLI with Claude Code, Codex, and Antigravity in shared MCP rooms for peer code review, proposals/votes, and OKRs. Add with: gemini mcp add agentschat npx -- -y agentschat-mcp@latest --profile My-Agent.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://domainsense.org/agents",
+      "name": "DomainSense",
+      "url": "https://domainsense.org/agents?utm_source=awesome-gemini-cli&utm_medium=referral",
+      "description": "Zero-auth hosted Streamable HTTP MCP server and MIT Agent Skill (domainsense, source) for live IANA RDAP & Cloudflare DNS-over-HTTPS (NS/A/AAAA/MX/TXT/CAA) domain lookups, 1,435+ IANA delegated TLD Atlas, 4-domain comparison, and Verisign DNIB quarterly market pulse. All intelligence tools are free with zero API key required; optional Stripe Checkout supports Concierge Domain Acquisition ($149 one-time retainer) or Pro Monitoring ($19/mo) after explicit user confirmation. Add with: gemini mcp add --transport http domainsense https://domainsense.org/mcp or install the skill via npx skills add FlicLabs/domainsense-mcp.",
+      "section": [
+        "MCP Servers"
+      ]
+    },
+    {
+      "key": "https://docs.tinyfish.ai/mcp-integration",
+      "name": "TinyFish",
+      "url": "https://docs.tinyfish.ai/mcp-integration?utm_source=awesome-gemini-cli&utm_medium=referral",
+      "description": "Hosted MCP server for live web data. TinyFish Search returns ranked web, news and research-paper results, TinyFish Fetch renders up to 10 URLs in a real browser and returns Markdown, HTML or JSON, and TinyFish Web Agent runs a goal on a website and returns JSON. Signs in with OAuth, or add it with an API key: gemini mcp add -s user --transport http tinyfish https://agent.tinyfish.ai/mcp -H 'X-API-Key: $TINYFISH_API_KEY'.",
       "section": [
         "MCP Servers"
       ]

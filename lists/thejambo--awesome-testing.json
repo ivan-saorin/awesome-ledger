@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"a2cd8dab9e2dc28a97407f0b90a50c44de7c97f24005cfd0edf28eb9085d9386\"",
+  "etag": "W/\"8275446e05c115217825cf803f3c0dbbf4941183c793f7f49f303a0433f36689\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1778,6 +1778,16 @@
       "name": "inbox-otp",
       "url": "https://github.com/stavares843/inbox-otp",
       "description": "Open-source (MIT) library that waits for the email a test triggered in a local Mailpit or MailHog, or an IMAP mailbox, and returns the one-time code or link, with a Playwright fixture and Cypress commands.",
+      "section": [
+        "Software",
+        "Test Data Management"
+      ]
+    },
+    {
+      "key": "https://github.com/pacocartones/market-data-sanity-checker",
+      "name": "market-data-sanity-checker",
+      "url": "https://github.com/pacocartones/market-data-sanity-checker",
+      "description": "Open-source (MIT) CLI, TypeScript library and GitHub Action that tests daily market data fixtures and feeds (OHLCV, splits, dividends, fundamentals) against 39 rules, scores them 0-100 with evidence, and exits non-zero when a gate fails.",
       "section": [
         "Software",
         "Test Data Management"

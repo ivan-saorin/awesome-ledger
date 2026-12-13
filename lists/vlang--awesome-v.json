@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"38b98453094d757dab82e8bcfdeeb1967299c01311466e1cbe979b020fe93916\"",
+  "etag": "W/\"b9641fa5e59c0f04a12243957f0e1354b810e5cd0f99a7acb0fba146fbb17ce5\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1044,6 +1044,16 @@
       ]
     },
     {
+      "key": "https://github.com/vlang-science/langchainv",
+      "name": "langchainv",
+      "url": "https://github.com/vlang-science/langchainv",
+      "description": "Composable language model application framework for V, targeting LangChainGo feature parity.",
+      "section": [
+        "Libraries",
+        "Artificial intelligence"
+      ]
+    },
+    {
       "key": "https://github.com/larpon/miniaudio",
       "name": "miniaudio",
       "url": "https://github.com/larpon/miniaudio",
@@ -1584,9 +1594,9 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vsl/tree/main/vcl",
+      "key": "https://github.com/vlang-science/vsl/tree/main/vcl",
       "name": "vsl.vcl",
-      "url": "https://github.com/vlang/vsl/tree/main/vcl#readme",
+      "url": "https://github.com/vlang-science/vsl/tree/main/vcl#readme",
       "description": "VCL is a high level way of writing programs with OpenCL using V. These are highly opinionated OpenCL bindings for V. It tries to make GPU computing easy, with some sugar abstraction, V's concurrency and channels.",
       "section": [
         "Libraries",
@@ -1594,9 +1604,9 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vsl/tree/main/plot",
+      "key": "https://github.com/vlang-science/vsl/tree/main/plot",
       "name": "vsl.plot",
-      "url": "https://github.com/vlang/vsl/tree/main/plot#readme",
+      "url": "https://github.com/vlang-science/vsl/tree/main/plot#readme",
       "description": "Plotting module for VSL with 85+ examples. Create line charts, scatter plots, 3D surfaces, bar charts, box plots, histograms, heatmaps, and more.",
       "section": [
         "Libraries",
@@ -1744,6 +1754,16 @@
       ]
     },
     {
+      "key": "https://github.com/vlang-science/vql",
+      "name": "vql",
+      "url": "https://github.com/vlang-science/vql",
+      "description": "V Quantum Library: pure-V quantum circuits, state-vector/density-matrix/Clifford simulators, QIS metrics, and QEC.",
+      "section": [
+        "Libraries",
+        "Quantum computing"
+      ]
+    },
+    {
       "key": "https://github.com/erdetn/vplot",
       "name": "vplot",
       "url": "https://github.com/erdetn/vplot",
@@ -1754,9 +1774,9 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vsl",
+      "key": "https://github.com/vlang-science/vsl",
       "name": "vsl",
-      "url": "https://github.com/vlang/vsl",
+      "url": "https://github.com/vlang-science/vsl",
       "description": "A Scientific Library with a great variety of different modules. Although most modules offer pure-V definitions, it also provides modules that wrap known C libraries among other backends that allow high performance computing as an alternative. Also provides opinionated wrappers for OpenBLAS, LAPACKE, MPI, OpenCL among other libraries.",
       "section": [
         "Libraries",
@@ -1764,9 +1784,9 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vsl/tree/main/fft",
+      "key": "https://github.com/vlang-science/vsl/tree/main/fft",
       "name": "vsl.fft",
-      "url": "https://github.com/vlang/vsl/tree/main/fft#readme",
+      "url": "https://github.com/vlang-science/vsl/tree/main/fft#readme",
       "description": "Fast Fourier Transform module for VSL. Includes real and complex FFT with multiple backend options.",
       "section": [
         "Libraries",
@@ -1774,9 +1794,9 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vsl/tree/main/ml",
+      "key": "https://github.com/vlang-science/vsl/tree/main/ml",
       "name": "vsl.ml",
-      "url": "https://github.com/vlang/vsl/tree/main/ml#readme",
+      "url": "https://github.com/vlang-science/vsl/tree/main/ml#readme",
       "description": "Machine Learning module for VSL with K-means, KNN, linear/logistic regression, SVM, decision trees, random forest, and more.",
       "section": [
         "Libraries",
@@ -1784,9 +1804,9 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vsl/tree/main/quaternion",
+      "key": "https://github.com/vlang-science/vsl/tree/main/quaternion",
       "name": "vsl.quaternion",
-      "url": "https://github.com/vlang/vsl/tree/main/quaternion#readme",
+      "url": "https://github.com/vlang-science/vsl/tree/main/quaternion#readme",
       "description": "Quaternion math module for VSL. Supports 3D rotations, spherical linear interpolation (slerp), and Julia fractal generation.",
       "section": [
         "Libraries",
@@ -1804,9 +1824,9 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vtl",
+      "key": "https://github.com/vlang-science/vtl",
       "name": "vtl",
-      "url": "https://github.com/vlang/vtl",
+      "url": "https://github.com/vlang-science/vtl",
       "description": "The V Tensor Library is a numerical computing library supporting n-dimensional data structure, backed by VSL.",
       "section": [
         "Libraries",
@@ -1814,9 +1834,9 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vtl/tree/main/autograd",
+      "key": "https://github.com/vlang-science/vtl/tree/main/autograd",
       "name": "vtl.autograd",
-      "url": "https://github.com/vlang/vtl/tree/main/autograd#readme",
+      "url": "https://github.com/vlang-science/vtl/tree/main/autograd#readme",
       "description": "Automatic differentiation module for VTL. Enables gradient computation for machine learning and optimization.",
       "section": [
         "Libraries",
@@ -1824,9 +1844,9 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vtl/tree/main/datasets",
+      "key": "https://github.com/vlang-science/vtl/tree/main/datasets",
       "name": "vtl.datasets",
-      "url": "https://github.com/vlang/vtl/tree/main/datasets#readme",
+      "url": "https://github.com/vlang-science/vtl/tree/main/datasets#readme",
       "description": "Datasets module for VTL providing built-in datasets for ML benchmarking and tutorials.",
       "section": [
         "Libraries",
@@ -1834,10 +1854,40 @@
       ]
     },
     {
-      "key": "https://github.com/vlang/vtl/tree/main/nn",
+      "key": "https://github.com/vlang-science/vtl/tree/main/nn",
       "name": "vtl.nn",
-      "url": "https://github.com/vlang/vtl/tree/main/nn#readme",
+      "url": "https://github.com/vlang-science/vtl/tree/main/nn#readme",
       "description": "Neural Networks module for VTL. Build and train deep learning models with layers, activations, and optimizers.",
+      "section": [
+        "Libraries",
+        "Scientific computing"
+      ]
+    },
+    {
+      "key": "https://github.com/vlang-science/vdl",
+      "name": "vdl",
+      "url": "https://github.com/vlang-science/vdl",
+      "description": "V Data Library: columnar Series/DataFrames, Arrow IPC, Parquet subset, lazy queries, and vector tables in pure V.",
+      "section": [
+        "Libraries",
+        "Scientific computing"
+      ]
+    },
+    {
+      "key": "https://github.com/vlang-science/vsciml",
+      "name": "vsciml",
+      "url": "https://github.com/vlang-science/vsciml",
+      "description": "Scientific Machine Learning (PINNs, Neural ODEs, FNO/DeepONet, SINDy, UQ) in pure V on top of VSL and VTL.",
+      "section": [
+        "Libraries",
+        "Scientific computing"
+      ]
+    },
+    {
+      "key": "https://github.com/vlang-science/vsim",
+      "name": "vsim",
+      "url": "https://github.com/vlang-science/vsim",
+      "description": "Physics, robotics, optimal control, and RL simulation in pure V (simulation-only default safety gate).",
       "section": [
         "Libraries",
         "Scientific computing"
@@ -2304,6 +2354,16 @@
       ]
     },
     {
+      "key": "https://github.com/vlang-science/vpqc",
+      "name": "vpqc",
+      "url": "https://github.com/vlang-science/vpqc",
+      "description": "V Post-Quantum Cryptography: pure-V FIPS 203 ML-KEM, FIPS 204/205, X25519+ML-KEM-768 hybrid, and NIST IR 8547 migration tooling.",
+      "section": [
+        "Libraries",
+        "Utility"
+      ]
+    },
+    {
       "key": "https://github.com/einar-hjortdal/blobly",
       "name": "blobly",
       "url": "https://github.com/einar-hjortdal/blobly",
@@ -2744,6 +2804,16 @@
       "section": [
         "Other",
         "GitHub templates"
+      ]
+    },
+    {
+      "key": "https://github.com/vlang-science/studio",
+      "name": "studio",
+      "url": "https://github.com/vlang-science/studio",
+      "description": "",
+      "section": [
+        "Other",
+        "IDEs with V"
       ]
     },
     {

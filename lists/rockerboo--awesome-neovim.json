@@ -1,5 +1,5 @@
 {
-  "etag": "W/\"329b26d97436230fc43c9a8a9f37c35a27dfa1c34685407b28d1d12cb11bfc02\"",
+  "etag": "W/\"eb17d0e264e7707899f0dcce994d97052ae0d7918d1b45d256729ff86ae10307\"",
   "readme_path": "README.md",
   "misses": 0,
   "entries": [
@@ -1681,6 +1681,15 @@
       "name": "~foosoft/boomer.nvim",
       "url": "https://git.sr.ht/~foosoft/boomer.nvim",
       "description": "Minimalist agent chat buffer for Codex and ACP agents such as Copilot CLI, Gemini CLI, and Claude Agent.",
+      "section": [
+        "AI"
+      ]
+    },
+    {
+      "key": "https://github.com/therestlesscat/agent-review.nvim",
+      "name": "therestlesscat/agent-review.nvim",
+      "url": "https://github.com/therestlesscat/agent-review.nvim",
+      "description": "PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.",
       "section": [
         "AI"
       ]
@@ -3804,6 +3813,15 @@
       "name": "Irdis/swimd",
       "url": "https://github.com/Irdis/swimd",
       "description": "A fast C-based fuzzy file finder with SIMD acceleration, Git integration, and file watching.",
+      "section": [
+        "Fuzzy Finder"
+      ]
+    },
+    {
+      "key": "https://github.com/hebercosfer/telescope-controlk.nvim",
+      "name": "hebercosfer/telescope-controlk.nvim",
+      "url": "https://github.com/hebercosfer/telescope-controlk.nvim",
+      "description": "Qt Creator-style locator: one Telescope picker with prefixes for files, symbols, CMake targets and more.",
       "section": [
         "Fuzzy Finder"
       ]
@@ -6248,6 +6266,16 @@
       "name": "j4flmao/themeforge_nvim",
       "url": "https://github.com/j4flmao/themeforge_nvim",
       "description": "Visual theme workbench to preview, blend, and tune editor colors without editing config files.",
+      "section": [
+        "Colorscheme",
+        "Colorscheme Creation"
+      ]
+    },
+    {
+      "key": "https://github.com/cosmicbuffalo/tweaker.nvim",
+      "name": "cosmicbuffalo/tweaker.nvim",
+      "url": "https://github.com/cosmicbuffalo/tweaker.nvim",
+      "description": "Tweak highlight groups live from a floating window, then bake your overrides into a standalone colorscheme.",
       "section": [
         "Colorscheme",
         "Colorscheme Creation"
@@ -13356,7 +13384,7 @@
       "key": "https://github.com/artart222/CodeArt",
       "name": "artart222/CodeArt",
       "url": "https://github.com/artart222/CodeArt",
-      "description": "A fast general-purpose IDE written entirely in Lua with an installer for Linux/Windows/macOS and built-in :CodeArtUpdate command for updating it.",
+      "description": "A batteries-included IDE with language packs, a setup wizard, and rollbackable updates.",
       "section": [
         "Pre-made Configuration"
       ]
@@ -13645,6 +13673,15 @@
       "name": "sazardev/leader",
       "url": "https://github.com/sazardev/leader",
       "description": "A fast, opinionated configuration with its own GPU window (Rust + wgpu), Zed-like menus, project sessions and an inline AI agent.",
+      "section": [
+        "Pre-made Configuration"
+      ]
+    },
+    {
+      "key": "https://github.com/Ralpberry-Labs/neovim-starter-config",
+      "name": "Ralpberry-Labs/neovim-starter-config",
+      "url": "https://github.com/Ralpberry-Labs/neovim-starter-config",
+      "description": "Small, documented starter configuration in Lua using the built-in vim.pack, native LSP with Mason, blink.cmp, Telescope and Tree-sitter, with every line explained.",
       "section": [
         "Pre-made Configuration"
       ]
